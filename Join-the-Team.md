@@ -1,4 +1,10 @@
-# UI/UX Designer
+Welcome to the Access the Data product development team. This guide will help you get up to date on what you need to know to get started as a project team member. 
+
+***
+# Who are you? 
+Find the role you are interested in and the steps to take to getting onboarded. 
+
+## UI/UX Designer
 
 1. Read the Project Introduction
 2. Review the Product One Sheet to get a sense of the business cases and functionality.
