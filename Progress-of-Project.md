@@ -8,8 +8,8 @@ This will be done in 3 phases:
 We are currently building V1 
 
 ### Minimum Requirements to Launch V1
-**Stakeholders:**
-The stakeholders for the informational website are the EmpowerLA stakeholder, potential workshop attendees who are interested in taking the workshop, and funders. 
+**Target User:**
+The users for the informational website are the EmpowerLA stakeholder, potential workshop attendees who are interested in taking the workshop, and potential funders. 
 
 **Website Elements:**
   * Information Architecture
