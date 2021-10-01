@@ -1,23 +1,32 @@
+### MVP Breakdown
 Access the Data is currently iteratively developing the MVP for the website. 
 This will be done in 3 phases: 
-1. **MVP V1**: Informational website that will be launched before workshops.
+1. **MVP V1**: An informational website that will be launched before workshops.
 2. **MVP V2**: V1 updated after workshops are launched to host recordings and associated resources
 3. **MVP V3**: V2 redesign after workshop attendee feedback 
 
-### Minimum Requirements to Launch V1
+We are currently building V1 
 
-* Website Elements
+### Minimum Requirements to Launch V1
+**Stakeholders:**
+The stakeholders for the informational website are the EmpowerLA stakeholder, potential workshop attendees who are interested in taking the workshop, and funders. 
+
+**Website Elements:**
   * Information Architecture
   * Website Copy
-  * High Fidelity Wireframes 
-* Brand  
+  * Low and High Fidelity Wireframes 
+
+**Brand:**  
   * Logo
   * Colors
   * Typography
-* Front-End Style
+
+**Front-End Style:**
   * Navigation Bar
   * Buttons
   * Footer
+  * Content Element Spacing
+
 
 
 
