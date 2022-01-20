@@ -13,11 +13,10 @@
 - What do each of the [311 Request Types](https://311-data.org/faq) mean?
 - How can I find out more about [LA city 311 services](https://www.lacity.org/myla311/myla311-frequently-asked-questions)
 
-# Data Used in the workshop
+## Source Data Used in the workshop
 
-Raw User Data 
-311 data for year of 2021
-https://data.lacity.org/City-Infrastructure-Service-Requests/MyLA311-Service-Request-Data-2021/97z7-y5bt
+## Data provided by the city
+[311 data for year of 2021](https://data.lacity.org/City-Infrastructure-Service-Requests/MyLA311-Service-Request-Data-2021/97z7-y5bt)
 
 
 ## Additional information 
