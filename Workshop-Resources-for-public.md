@@ -1,11 +1,13 @@
 # 311-data Workshop Resources for public
+(we are attempting to parse the [valuable resources from this document](https://docs.google.com/document/d/1ETtQ45YuzQIlAsIX3A69KaLx9awsqucBRfqkgzn4hJI/edit#) into this page)
 
 ## Read about the workshop
+- To Be written
 
 ## Hack for 311 tools
 - HFLA 311 data website https://www.311-data.org
 
-### General questions 
+## General questions 
 - Where can I place 311 requests to  the city [LA city 311 service](https://www.lacity.org/myla311
 * How do I [search for 311 requests](https://311-data.org/faq) in my Neighborhood Council?
 * What do each of the [311 Request Types](https://311-data.org/faq) mean?
