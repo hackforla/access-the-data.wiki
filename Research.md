@@ -13,9 +13,9 @@
   - Method: Group Zoom Meeting
   - [Recording](https://us02web.zoom.us/rec/play/leNuXbwzIN1Lvwdf3IsF3UKycyL0K1d_x2QPlP9cOwKgUUusAdDTVjaqQViVJj20zSO72gTdpyf307VR.gnekG0MJVAW2A-rR)
   - Questions
-  - [Slides](https://docs.google.com/presentation/d/1qL1MBNrRB3XBPbRmYI66-ekxZOAK-V4aiJLOv7ON2Hs/preview)
-  - [Notes](https://docs.google.com/document/d/1HlWS5TNYHgLNo57g05dQEvQ7pKju-WidlHMBMkCbmQI/edit)
-  - Insights or Recommendations
+  - [Presentation Slides](https://docs.google.com/presentation/d/1qL1MBNrRB3XBPbRmYI66-ekxZOAK-V4aiJLOv7ON2Hs/preview)
+  - [Raw Notes](https://docs.google.com/document/d/1HlWS5TNYHgLNo57g05dQEvQ7pKju-WidlHMBMkCbmQI/edit)
+  - Julien's Recommendations
     - The website should 
       - not be overloaded with information.
       - feel like a place that was designed for the intended user.
