@@ -9,7 +9,7 @@
 - 2021-10-15, [Julien](ATD-Expert-Interview-Julien-from-empowerLA), Los Angeles Department of Neighborhood Empowerment
 
 #### Usability Testing
-- Usability Testing for Low/Mid Fidelity Prototypes #88
+- Usability Testing for Low/Mid Fidelity Prototypes [#88](https://github.com/hackforla/access-the-data/issues/88)
 
 
 ### Audience Personas
