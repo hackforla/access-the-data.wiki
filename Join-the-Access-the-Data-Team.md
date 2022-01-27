@@ -13,3 +13,4 @@
 ## Resources
 - Figma
 - Google Drive
+- [Website Copy draft](https://docs.google.com/document/d/1b92A3mBuK65hRkWF_ouXRFi31tiFwY7koerVtio84xs/edit)
