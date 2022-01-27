@@ -1,7 +1,7 @@
 # Access the Data Market and User Research
 
 ## Market Research
-- 
+- [Competitive Analysis](https://docs.google.com/spreadsheets/d/1_cx15yObwAl3KZYJjDgqjXd7Njw2D05BfcSc1eGZDtU/edit#gid=1172277014)
 
 ## User Research
 
