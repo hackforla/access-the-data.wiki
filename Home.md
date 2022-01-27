@@ -2,7 +2,8 @@
 Welcome to the access-the-data wiki!
 
 ## Are you a volunteer or looking for resources
-- Looking for resources? Read our Workshop Resources Overview
+- Looking for resources? View our [Workshop Resources Overview](Workshop-Resources-Overview)
+
 
 ## Read about our project
 - [Project One Sheet](https://www.hackforla.org/assets/pdfs/Access-the-Data-One-Sheet.pdf)
