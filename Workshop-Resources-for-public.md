@@ -15,9 +15,15 @@
 
 ## Source Data Used in the workshop
 
+
+
+
 ## Data provided by the city
 [311 data for year of 2021](https://data.lacity.org/City-Infrastructure-Service-Requests/MyLA311-Service-Request-Data-2021/97z7-y5bt)
 
 
 
 * How do I compare 311 performances of two NCs?
+
+
+If you are looking for a deeper dive on data see our [Workshop Resources fo Data Hackers](Workshop-Resources-for-Data-Hackers)
