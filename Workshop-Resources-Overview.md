@@ -1,6 +1,6 @@
 # Access the Data Workshop Overview page
 
-## 311 Data Workshop
+## [311 Data Workshop](Workshop-Resources:-311-Data)
 [insert descriptive sentence here]
 * Date and Time
 * More details
