@@ -18,9 +18,9 @@
   - Julien's Recommendations
     - The website should 
       - not be overloaded with information.
-      - feel like a place that was designed for the intended user.
-      - a place that shows you how to access data
-      - if data is not readily accessible, it should teach the user how to access that data. Including advocating for a collaborative approach with the city (e.g., teaching users how to contact a local city’s Chief Data Officer vs a [CPRA request](https://www.nfoic.org/california-foia-laws/).
+      - feel like it was designed for the intended user.
+      - shows you how to access data
+      - teaches users that if data is not readily accessible, how to advocate using a collaborative approach with the city (e.g., teaching users how to contact a local city’s Chief Data Officer vs jumping straight to a [CPRA request](https://www.nfoic.org/california-foia-laws/).
       - allow users to find what they’re looking for within 3 clicks.
       - communicate to users that they should be careful about drawing (improper) solutions from data sets.
 
