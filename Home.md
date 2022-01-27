@@ -1,7 +1,7 @@
 # Access the Data Wiki
 Welcome to the access-the-data wiki!
 
-## Are you a volunteer or Workshop Participant
+## Are you a volunteer or Workshop Participant?
 
 ### Workshop Participant
 * Looking for resources: View our [Workshop Resources Overview](Workshop-Resources-Overview)
