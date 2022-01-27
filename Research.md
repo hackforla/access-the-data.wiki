@@ -5,13 +5,14 @@
 
 ## User Research
 
-### Audience Personas
-
 #### Expert Interviews
 - 2021-10-15, [Julien](ATD-Expert-Interview-Julien-from-empowerLA), Los Angeles Department of Neighborhood Empowerment
 
+#### Usability Testing
+- Usability Testing for Low/Mid Fidelity Prototypes #88
 
 
+### Audience Personas
 #### Graphical representation of user persona and our engagement strategy
 <img width="963" alt="Screen Shot 2021-11-30 at 2 49 54 PM" src="https://user-images.githubusercontent.com/22307660/144140771-e5cc7859-1e00-4ea4-81db-74012aae7a72.png">
 
