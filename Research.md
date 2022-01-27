@@ -8,8 +8,8 @@
 ### Audience Personas
 
 #### Expert Interviews
-- [Julien](ATD-Expert-Interview-Julien-from-empowerLA), Los Angeles Department of Neighborhood Empowerment
-  - Date: 2021-10-15
+- 2021-10-15, [Julien](ATD-Expert-Interview-Julien-from-empowerLA), Los Angeles Department of Neighborhood Empowerment
+
 
 
 #### Graphical representation of user persona and our engagement strategy
