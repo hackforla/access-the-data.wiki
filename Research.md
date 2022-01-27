@@ -13,6 +13,6 @@
 
 
 ## Audience Personas
-### Graphical representation of user persona and our engagement strategy
+### Graphical representation of primary user personas and our engagement strategy
 <img width="963" alt="Screen Shot 2021-11-30 at 2 49 54 PM" src="https://user-images.githubusercontent.com/22307660/144140771-e5cc7859-1e00-4ea4-81db-74012aae7a72.png">
 
