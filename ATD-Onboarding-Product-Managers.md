@@ -6,4 +6,4 @@
 
 
 ## Resources 
-[Role Identification Requirements and Recruitment Issues](https://github.com/hackforla/access-the-data/issues/4)
+[Role Identification Requirements and Individual Recruitment Issues](https://github.com/hackforla/access-the-data/labels/feature%20recruitment)
