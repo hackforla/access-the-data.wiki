@@ -4,3 +4,4 @@ Welcome to the access-the-data wiki!
 ## Read about our project
 - [Project One Sheet](https://www.hackforla.org/assets/pdfs/Access-the-Data-One-Sheet.pdf)
 - [Project-Roadmap](Project-Roadmap)
+- [Milestones](https://github.com/hackforla/access-the-data/milestones?direction=asc&sort=title&state=open)
