@@ -9,7 +9,7 @@ Welcome to the access-the-data wiki!
 
 ### Volunteer
 * Read about the project below
-
+* Follow the steps on the [Join the Access the Data Team](https://github.com/hackforla/access-the-data/wiki/Join-the-Access-the-Data-Team) page
 
 
 ## Read about our project
