@@ -4,11 +4,11 @@
 - Meeting Times
 - Onboarding Steps (general)
 - Onboarding Steps by Role
-  - Research
-  - Design
-  - Developers
-  - Product Managers
-  - Content Writers
+  - [Research](ATD-Onboarding-Research)
+  - [Design](ATD-Onboarding-Design)
+  - [Developers](ATD-Onboarding-Developers)
+  - [Product Managers](ATD-Onboarding-Product-Managers)
+  - [Content Writers](ATD-Onboarding-Content-Writers)
 
 ## Resources
 - Figma
