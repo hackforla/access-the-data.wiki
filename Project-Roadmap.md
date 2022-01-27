@@ -27,7 +27,8 @@ The users for the informational website are the EmpowerLA stakeholder, potential
   * Footer
   * Content Element Spacing
 
-
+### How we got here
+- Card Sort [#77](https://github.com/hackforla/access-the-data/issues/77)
 
 
 
