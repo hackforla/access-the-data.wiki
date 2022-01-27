@@ -14,13 +14,19 @@
 - How can I find out more about [LA city 311 services](https://www.lacity.org/myla311/myla311-frequently-asked-questions)
 
 ## Source Data Used in the workshop
-
-
+- 
 
 
 ## Data provided by the city
 [311 data for year of 2021](https://data.lacity.org/City-Infrastructure-Service-Requests/MyLA311-Service-Request-Data-2021/97z7-y5bt)
 
 
-
+## Header?
 * How do I compare 311 performances of two NCs?
+
+## Interesting Stats
+311 Service launch for the city:
+
+
+## Additional resources for Background
+[How Los Angeles taps its 311 call data to bring more power to the people — and build more trust with city hall](https://www.civisanalytics.com/blog/government/how-los-angeles-taps-its-311-call-data-to-bring-more-power-to-the-people-and-build-more-trust-with-city-hall/)
