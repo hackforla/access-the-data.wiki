@@ -1,8 +1,15 @@
 # Access the Data Wiki
 Welcome to the access-the-data wiki!
 
-## Are you a volunteer or looking for resources
-- Looking for resources? View our [Workshop Resources Overview](Workshop-Resources-Overview)
+## Are you a volunteer or Workshop Participant
+
+### Workshop Participant
+* Looking for resources: View our [Workshop Resources Overview](Workshop-Resources-Overview)
+* Want to know more about our project, check out the links below
+
+### Volunteer
+* Read about the project below
+
 
 
 ## Read about our project
