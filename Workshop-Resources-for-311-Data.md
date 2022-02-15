@@ -31,6 +31,7 @@ How has 311 data been used to identify community health
 - [311 service requests as indicators of neighborhood distress and opioid use disorder](https://www.nature.com/articles/s41598-020-76685-z#Abs1)
 - [The Promises and Pitfalls of 311 Data](https://arwhite.mit.edu/sites/default/files/documents/promises311data_RR2_unblinded_June2016.pdf) Explores "the potential uses of 311 data in the social sciences, particularly as a measure of political and civic participation. In addition, we examine the potential
 for using this data as a measure of citizens’ propensity to participate in politics."
+- [Using 311 data to develop an algorithm to identify urban blight for public health improvement](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7347128/)
 
 ## Interesting Stats
 311 Service launch for the city:
@@ -40,6 +41,10 @@ for using this data as a measure of citizens’ propensity to participate in pol
 ### Los Angeles
 - [How Los Angeles taps its 311 call data to bring more power to the people — and build more trust with city hall](https://www.civisanalytics.com/blog/government/how-los-angeles-taps-its-311-call-data-to-bring-more-power-to-the-people-and-build-more-trust-with-city-hall/)
 - [Modernizing 311 in Los Angeles](https://datasmart.ash.harvard.edu/news/article/modernizing-311-in-los-angeles-959)
+
+## Ways 311 Data System Can Be Improved 
+- [Untangling 311 Request Data](https://govex.jhu.edu/wiki/untangling-311-request-data/)
+
 
 ### Other Cities
 #### New York
