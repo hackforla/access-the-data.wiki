@@ -25,7 +25,7 @@
 * How do I compare 311 performances of two NCs?
 
 
-## Case Studies
+## Case Studies (Applications of 311 Data)
 How has 311 data been used to identify community health
 - [Using 311 data to develop an algorithm to identify urban blight for public health improvement](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7347128/)
 - [311 service requests as indicators of neighborhood distress and opioid use disorder](https://www.nature.com/articles/s41598-020-76685-z#Abs1)
