@@ -4,8 +4,9 @@
 ## Read about the workshop
 - To Be written
 
-## Hack for 311 tools
+## Hack for 311 tools 
 - HFLA 311 data website https://www.311-data.org
+- HFLA [311 data website user personas](https://docs.google.com/document/d/1DU6tN1xrBimskMpmKaCGntfJA6UxVwVaq0wa2lniqB0/edit) 
 
 ## General questions 
 - Where can I place 311 requests to  the city [LA city 311 service](https://www.lacity.org/myla311)
