@@ -8,7 +8,7 @@
 - HFLA 311 data website https://www.311-data.org
 
 ## General questions 
-- Where can I place 311 requests to  the city [LA city 311 service](https://www.lacity.org/myla311
+- Where can I place 311 requests to  the city [LA city 311 service](https://www.lacity.org/myla311)
 - How do I [search for 311 requests](https://311-data.org/faq) in my Neighborhood Council?
 - What do each of the [311 Request Types](https://311-data.org/faq) mean?
 - How can I find out more about [LA city 311 services](https://www.lacity.org/myla311/myla311-frequently-asked-questions)
