@@ -3,7 +3,7 @@
 ## Other links
 - See [Workshop Resources for public](Workshop-Resources-for-public) for additional assets
 
-A [repository ](https://github.com/hackforla/access-the-data-workshop-311-analysis) to discover, clean, analyze, and generate stories from the data. 
+A [github repository ](https://github.com/hackforla/access-the-data-workshop-311-analysis) to discover, clean, analyze, and generate stories from the data. 
 
 ## 
 
