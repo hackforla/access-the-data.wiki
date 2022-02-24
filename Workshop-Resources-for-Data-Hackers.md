@@ -11,4 +11,7 @@
 ## Case Studies
 [Structure of 311 service requests as a signature of urban location](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0186314)
 
+## Data Visualization Tools 
+- [Example of a workflow](https://github.com/hackforla/access-the-data-graffiti-viz) going from raw data to multiple visualizations for graffiti removal requests
+
 See our [Workshop Resources Overview](Workshop-Resources-Overview)
