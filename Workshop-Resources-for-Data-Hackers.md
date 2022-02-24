@@ -12,7 +12,7 @@
 [Structure of 311 service requests as a signature of urban location](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0186314)
 
 ## Data Visualization Tools 
-- Repositories with examples of a workflows going from raw data to multiple visualizations for 
+- Repositories with data, python code, and a launch binder notebook showing the workflow from raw data to multiple visualizations for the following request types. 
   - [Graffiti removal requests](https://github.com/hackforla/access-the-data-graffiti-viz)
   - [LA sanitation request types](https://github.com/hackforla/lasan) 
 
