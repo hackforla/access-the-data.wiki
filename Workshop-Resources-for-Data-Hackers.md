@@ -13,5 +13,6 @@
 
 ## Data Visualization Tools 
 - [Example of a workflow](https://github.com/hackforla/access-the-data-graffiti-viz) going from raw data to multiple visualizations for graffiti removal requests
+- [Example of a workflow](https://github.com/hackforla/lasan) going from raw data to multiple visualizations for LA sanitation request types. 
 
 See our [Workshop Resources Overview](Workshop-Resources-Overview)
