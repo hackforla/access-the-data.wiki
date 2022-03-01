@@ -25,7 +25,7 @@ How has 311 data been used to identify community health
 for using this data as a measure of citizens’ propensity to participate in politics."
 - [Structure of 311 service requests as a signature of urban location](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0186314)
 
-## Ways to Explore 311Data 
+### Ways to Explore 311Data 
 - [Dialing back on the dumping](https://xtown.la/2021/12/20/bulky-item-requests/)
   - Explore the relationship between changing numbers in bulky item pick ups versus illegal dumping (are they correlated?)
 
