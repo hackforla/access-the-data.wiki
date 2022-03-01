@@ -8,7 +8,7 @@
 ### 311 Workshop Resources
 - [Tools & Datasets](311Data-Tools-&-Datasets)
 
-### Workshop Participants
+### 311 Workshop Participants
 - [Data Amateurs](Workshop-Resources-for-Data-Amateurs)
 - [Data Pros/Hackers](Workshop-Resources-for-Data-Hackers)
 
