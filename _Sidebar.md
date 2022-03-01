@@ -3,12 +3,12 @@
 - [Workshop Details](Workshop-Resources-Overview)
 - [All Content Reference Page](Workshop-Resources-for-311-Data)
 
-### 311 Workshop Resources
-- [Tools & Datasets](311Data-Tools-&-Datasets)
-
-### 311 Workshop Participants
+### Workshop Participants
 - [Data Amateurs](Workshop-Resources-for-Data-Amateurs)
 - [Data Pros/Hackers](Workshop-Resources-for-Data-Hackers)
+
+### 311 Workshop Resources
+- [Tools & Datasets](311Data-Tools-&-Datasets)
 
 ### 311 More Information 
 - [FAQ](FAQ)
