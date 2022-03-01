@@ -36,8 +36,6 @@ How has 311 data been used to identify community health
 for using this data as a measure of citizens’ propensity to participate in politics."
 - [Structure of 311 service requests as a signature of urban location](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0186314)
 
-## Interesting Stats
-311 Service launch for the city:
 
 ## Additional resources for Background/History
 ### Los Angeles
