@@ -5,6 +5,9 @@
 ### Workshop Details 
 - [Workshop Overview](Workshop-Resources-Overview)
 
+### Workshop Resources
+- [
+
 ### Workshop Participants
 - [Data Amateurs]()
 - [Data Hackers](Workshop-Resources-for-Data-Hackers)
