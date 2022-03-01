@@ -5,8 +5,8 @@
 ### Workshop Details 
 - [Workshop Overview](Workshop-Resources-Overview)
 
-### Workshop Resources
-- [
+### 311 Workshop Resources
+- [Research Papers](Research-Papers-Using-311Data) 
 
 ### Workshop Participants
 - [Data Amateurs]()
