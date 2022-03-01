@@ -4,6 +4,9 @@
 ## Read about the workshop
 - To Be written
 
+## Source Data Used in the workshop
+- 
+
 ## Hack for 311 tools 
 - HFLA 311 data website https://www.311-data.org
 - HFLA [311 data website user personas](https://docs.google.com/document/d/1DU6tN1xrBimskMpmKaCGntfJA6UxVwVaq0wa2lniqB0/edit) 
@@ -14,8 +17,6 @@
 - What do each of the [311 Request Types](https://311-data.org/faq) mean?
 - How can I find out more about [LA city 311 services](https://www.lacity.org/myla311/myla311-frequently-asked-questions)
 
-## Source Data Used in the workshop
-- 
 
 
 ## Data provided by the city
