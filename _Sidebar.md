@@ -9,7 +9,7 @@
 
 
 ### Workshop Participants
-- [Data Amateurs] ()
+- [Data Amateurs](Workshop-Resources-for-Data-Amateurs)
 - [Data Pros/Hackers](Workshop-Resources-for-Data-Hackers)
 
 ### Volunteers
