@@ -45,7 +45,7 @@ for using this data as a measure of citizens’ propensity to participate in pol
 ## Events that Impact the data
 A timeline of events that impact the data sets (Recommend creating a timeline for this) Launch of website app, mobile app, and pandemic
 
-## General questions 
+## General questions/FAQ 
 - Where can I place 311 requests to  the city [LA city 311 service](https://www.lacity.org/myla311)
 - How do I [search for 311 requests](https://311-data.org/faq) in my Neighborhood Council?
 - What do each of the [311 Request Types](https://311-data.org/faq) mean?
