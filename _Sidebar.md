@@ -1,5 +1,5 @@
 ## Access the Data
-- [Overview](Home)
+- [Project Overview](Home)
 
 ### Workshop Participants
 - [Workshop Resources Overview](Workshop-Resources-Overview)
