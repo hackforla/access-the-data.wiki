@@ -42,6 +42,9 @@ for using this data as a measure of citizens’ propensity to participate in pol
 ## 311 Data System Potential Improvements
 - [Untangling 311 Request Data](https://govex.jhu.edu/wiki/untangling-311-request-data/)
 
+## Events that Impact the data
+A timeline of events that impact the data sets (Recommend creating a timeline for this) Launch of website app, mobile app, and pandemic
+
 ## General questions 
 - Where can I place 311 requests to  the city [LA city 311 service](https://www.lacity.org/myla311)
 - How do I [search for 311 requests](https://311-data.org/faq) in my Neighborhood Council?
