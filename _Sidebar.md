@@ -7,6 +7,7 @@
 
 ### 311 Workshop Resources
 - [Research Papers](Research-Papers-Using-311Data) 
+- [Request Systems Background](311-Request-System-Background)
 
 ### Workshop Participants
 - [Data Amateurs]()
