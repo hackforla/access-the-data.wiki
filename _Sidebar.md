@@ -9,5 +9,5 @@
 
 ### Volunteers
 - [Join the ATD Team](Join-the-Access-the-Data-Team)
-- [Research](Prior-and-Ongoing-Research)
+- [User Research](Prior-and-Ongoing-Research)
 
