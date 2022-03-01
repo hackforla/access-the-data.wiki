@@ -1,9 +1,7 @@
 ## Access the Data
 - [Project Overview](Home)
 - [All Content Reference Page](Workshop-Resources-for-311-Data)
-
-### Workshop Details 
-- [Workshop Overview](Workshop-Resources-Overview)
+- [Workshop Details](Workshop-Resources-Overview)
 
 ### 311 Workshop Resources
 - [Tools & Datasets](311Data-Tools-&-Datasets)
