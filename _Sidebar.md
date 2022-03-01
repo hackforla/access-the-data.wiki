@@ -2,10 +2,12 @@
 - [Project Overview](Home)
 - [All Content](Workshop-Resources-for-311-Data)
 
-### Workshop Participants
+### Workshop Details 
 - [Workshop Resources Overview](Workshop-Resources-Overview)
-  - [Data Hackers](Workshop-Resources-for-Data-Hackers)
-  - [Data Amateurs]()
+
+### Workshop Participants
+- [Data Hackers](Workshop-Resources-for-Data-Hackers)
+- [Data Amateurs]()
 
 ### Volunteers
 - [Join the ATD Team](Join-the-Access-the-Data-Team)
