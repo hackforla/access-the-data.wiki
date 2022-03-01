@@ -1,5 +1,6 @@
 ## Access the Data
 - [Project Overview](Home)
+- Resource Dump (Workshop-Resources-for-311-Data)
 
 ### Workshop Participants
 - [Workshop Resources Overview](Workshop-Resources-Overview)
