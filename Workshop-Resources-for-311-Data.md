@@ -17,15 +17,12 @@
 - How do I [search for 311 requests](https://311-data.org/faq) in my Neighborhood Council?
 - What do each of the [311 Request Types](https://311-data.org/faq) mean?
 - How can I find out more about [LA city 311 services](https://www.lacity.org/myla311/myla311-frequently-asked-questions)
-
+- How do I compare 311 performances of two NCs?
 
 
 ## Data provided by the city
 [311 data for year of 2021](https://data.lacity.org/City-Infrastructure-Service-Requests/MyLA311-Service-Request-Data-2021/97z7-y5bt)
 
-
-## Header?
-* How do I compare 311 performances of two NCs?
 
 ## Use Data to Uncover the Rest of the Story 
 - [Dialing back on the dumping](https://xtown.la/2021/12/20/bulky-item-requests/)
