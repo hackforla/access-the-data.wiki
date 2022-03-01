@@ -8,7 +8,7 @@
 - [Data Pros/Hackers](Workshop-Resources-for-Data-Hackers)
 
 ### 311 Workshop Resources
-- [Resources - Needs more descriptive title](Workshop-Resources)
+- [Resources - needs more descriptive title](Workshop-Resources)
 - [Tools & Datasets](311Data-Tools-&-Datasets)
 
 ### 311 More Information 
