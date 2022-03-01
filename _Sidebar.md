@@ -3,7 +3,7 @@
 - [All Content](Workshop-Resources-for-311-Data)
 
 ### Workshop Details 
-- [Workshop Resources Overview](Workshop-Resources-Overview)
+- [Workshop Overview](Workshop-Resources-Overview)
 
 ### Workshop Participants
 - [Data Amateurs]()
