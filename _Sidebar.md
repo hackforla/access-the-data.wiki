@@ -10,7 +10,7 @@
 - [Data Amateurs](Workshop-Resources-for-Data-Amateurs)
 - [Data Pros/Hackers](Workshop-Resources-for-Data-Hackers)
 
-### 311 Further Information 
+### 311 More Information 
 - [FAQ](FAQ)
 - [Research Papers](Research-Papers-Using-311Data) 
 - [Request System Background](311-Request-System-Background)
