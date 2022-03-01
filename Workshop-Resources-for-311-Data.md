@@ -7,7 +7,10 @@
 - List of learnings 
 
 ## Workshop Resources
-- 
+- [Dialing back on the dumping](https://xtown.la/2021/12/20/bulky-item-requests/)
+  - Explore the relationship between changing numbers in bulky item pick ups versus illegal dumping (are they correlated?)
+- [Identify Neighborhood Council and City Council One Sheet](https://docs.google.com/document/d/1Xv5Ph8abS2vCEIUEKQXO-p1_ze0vhWTlpmlcEtFHV_o/edit)
+- [311 Data Origin and Request Types One Sheet](https://docs.google.com/document/d/1-WzGxAbqRENZByrrPepChhGxBRAkmNF5YbpTwyd6Oi8/edit)
 
 ## 311Data Tools 
 Under here we would add other 311 tools including those created by others or the city
@@ -24,10 +27,7 @@ How has 311 data been used to identify community health
 - [The Promises and Pitfalls of 311 Data](https://arwhite.mit.edu/sites/default/files/documents/promises311data_RR2_unblinded_June2016.pdf) Explores "the potential uses of 311 data in the social sciences, particularly as a measure of political and civic participation. In addition, we examine the potential
 for using this data as a measure of citizens’ propensity to participate in politics."
 - [Structure of 311 service requests as a signature of urban location](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0186314)
-
-### Ways to Explore 311Data 
-- [Dialing back on the dumping](https://xtown.la/2021/12/20/bulky-item-requests/)
-  - Explore the relationship between changing numbers in bulky item pick ups versus illegal dumping (are they correlated?)
+- [Using Machine Learning to Predict Los Angeles 311 Service Requests’ Estimated Time of Completion (ETC)](https://medium.com/@vbopardi_49658/using-machine-learning-to-predict-los-angeles-311-service-requests-estimated-time-of-completion-5829223679e4)
 
 ## 311 Request System Background
 ### Los Angeles
