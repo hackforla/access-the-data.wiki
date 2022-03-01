@@ -4,6 +4,7 @@
 ### Workshop Participants
 - [Workshop Resources Overview](Workshop-Resources-Overview)
   - [Data Hackers](Workshop-Resources-for-Data-Hackers)
+  - [Data Amateurs] ()
 
 ### Volunteers
 - [Join the ATD Team](Join-the-Access-the-Data-Team)
