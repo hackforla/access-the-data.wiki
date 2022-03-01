@@ -17,11 +17,7 @@ Under here we would add other 311 tools including those created by others or the
 ## 311Data Dataset
 [311 data for year of 2021](https://data.lacity.org/City-Infrastructure-Service-Requests/MyLA311-Service-Request-Data-2021/97z7-y5bt)
 
-## Use Data to Uncover the Rest of the Story 
-- [Dialing back on the dumping](https://xtown.la/2021/12/20/bulky-item-requests/)
-  - Explore the relationship between changing numbers in bulky item pick ups versus illegal dumping (are they correlated?)
-
-## Applications of 311Data
+## Research Papers using 311Data
 How has 311 data been used to identify community health
 - [Using 311 data to develop an algorithm to identify urban blight for public health improvement](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7347128/)
 - [311 service requests as indicators of neighborhood distress and opioid use disorder](https://www.nature.com/articles/s41598-020-76685-z#Abs1)
@@ -29,6 +25,9 @@ How has 311 data been used to identify community health
 for using this data as a measure of citizens’ propensity to participate in politics."
 - [Structure of 311 service requests as a signature of urban location](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0186314)
 
+## Ways to Explore 311Data 
+- [Dialing back on the dumping](https://xtown.la/2021/12/20/bulky-item-requests/)
+  - Explore the relationship between changing numbers in bulky item pick ups versus illegal dumping (are they correlated?)
 
 ## Additional resources for Background/History
 ### Los Angeles
