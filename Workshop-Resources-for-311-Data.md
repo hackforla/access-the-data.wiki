@@ -38,7 +38,7 @@ for using this data as a measure of citizens’ propensity to participate in pol
 #### New York
 [Justice Data Brief: Understanding New York City’s 311 Data](https://datacollaborativeforjustice.org/wp-content/uploads/2019/03/DCJ-Justice-Data-Brief-NYC-311-Calls.pdf)
 
-## Ways 311 Data System Can Be Improved 
+## 311 Data System Potential Improvements
 - [Untangling 311 Request Data](https://govex.jhu.edu/wiki/untangling-311-request-data/)
 
 ## General questions 
