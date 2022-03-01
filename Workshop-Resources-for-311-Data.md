@@ -3,6 +3,7 @@
 
 ## Read about the workshop
 - To Be written
+- List of learnings 
 - Include the problem, solution, and impact
 
 ## Source Data Used in the workshop
