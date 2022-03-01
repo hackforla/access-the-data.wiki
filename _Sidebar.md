@@ -7,9 +7,6 @@
 
 ### 311 Workshop Resources
 
-### 311 Further Information 
-- [Research Papers](Research-Papers-Using-311Data) 
-- [Request Systems Background](311-Request-System-Background)
 
 ### Workshop Participants
 - [Data Amateurs]()
@@ -19,3 +16,6 @@
 - [Join the ATD Team](Join-the-Access-the-Data-Team)
 - [User Research](Prior-and-Ongoing-Research)
 
+### 311 Further Information 
+- [Research Papers](Research-Papers-Using-311Data) 
+- [Request Systems Background](311-Request-System-Background)
