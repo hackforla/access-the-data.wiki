@@ -6,7 +6,7 @@
 - [Workshop Overview](Workshop-Resources-Overview)
 
 ### 311 Workshop Resources
-
+- [Tools & Datasets](311Data-Tools-&-Datasets)
 
 ### Workshop Participants
 - [Data Amateurs](Workshop-Resources-for-Data-Amateurs)
