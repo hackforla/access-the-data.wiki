@@ -29,7 +29,7 @@ for using this data as a measure of citizens’ propensity to participate in pol
 - [Dialing back on the dumping](https://xtown.la/2021/12/20/bulky-item-requests/)
   - Explore the relationship between changing numbers in bulky item pick ups versus illegal dumping (are they correlated?)
 
-## Additional resources for Background/History
+## 311 Request System Background
 ### Los Angeles
 - [How Los Angeles taps its 311 call data to bring more power to the people — and build more trust with city hall](https://www.civisanalytics.com/blog/government/how-los-angeles-taps-its-311-call-data-to-bring-more-power-to-the-people-and-build-more-trust-with-city-hall/)
 - [Modernizing 311 in Los Angeles](https://datasmart.ash.harvard.edu/news/article/modernizing-311-in-los-angeles-959)
