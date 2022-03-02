@@ -7,6 +7,10 @@
 - [Data Amateurs](Workshop-Resources-for-Data-Amateurs)
 - [Data Pros/Hackers](Workshop-Resources-for-Data-Hackers)
 
+### Volunteers
+- [Join the ATD Team](Join-the-Access-the-Data-Team)
+- [User Research](Prior-and-Ongoing-Research)
+
 ### 311 Workshop Resources
 - [Resources](Workshop-Resources)
 - [Tools & Datasets](311Data-Tools-&-Datasets)
@@ -15,7 +19,3 @@
 - [FAQ](FAQ)
 - [Research Papers](Research-Papers-Using-311Data) 
 - [Request System Background](311-Request-System-Background)
-
-### Volunteers
-- [Join the ATD Team](Join-the-Access-the-Data-Team)
-- [User Research](Prior-and-Ongoing-Research)
