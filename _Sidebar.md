@@ -11,11 +11,9 @@
 - [Join the ATD Team](Join-the-Access-the-Data-Team)
 - [User Research](Prior-and-Ongoing-Research)
 
-### 311Data Workshop Resources
-- [Resources](Workshop-Resources)
+### Workshop Resources
+- [Resources - more descriptive](Workshop-Resources)
 - [Tools & Datasets](311Data-Tools-&-Datasets)
-
-### 311Data More Information 
 - [FAQ](FAQ)
 - [Research Papers](Research-Papers-Using-311Data) 
 - [Request System Background](311-Request-System-Background)
