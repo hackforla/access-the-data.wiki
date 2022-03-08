@@ -14,7 +14,7 @@
 
 ### Workshop Resources
 
-#### [Workshop Details](Workshop-Resources-Overview)
+#### [Offered Workshops](Workshop-Resources-Overview)
 #### 311Data
 - [Resources - more descriptive](Workshop-Resources)
 - [Tools & Datasets](311Data-Tools-&-Datasets)
