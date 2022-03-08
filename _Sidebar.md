@@ -11,7 +11,8 @@
 - [Join the ATD Team](Join-the-Access-the-Data-Team)
 - [User Research](Prior-and-Ongoing-Research)
 
-### 311Data Workshop Resources
+### Workshop Resources
+#### 311Data
 - [Resources - more descriptive](Workshop-Resources)
 - [Tools & Datasets](311Data-Tools-&-Datasets)
 - [FAQ](FAQ)
