@@ -2,7 +2,6 @@
 
 ### About
 - [Project Overview](Home)
-- [Workshop Details](Workshop-Resources-Overview)
 - [All Content Reference Page](Workshop-Resources-for-311-Data)
 
 ### Workshop Participants
@@ -14,6 +13,8 @@
 - [User Research](Prior-and-Ongoing-Research)
 
 ### Workshop Resources
+
+#### [Workshop Details](Workshop-Resources-Overview)
 #### 311Data
 - [Resources - more descriptive](Workshop-Resources)
 - [Tools & Datasets](311Data-Tools-&-Datasets)
