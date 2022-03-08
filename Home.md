@@ -1,11 +1,6 @@
 # Access the Data Wiki
 Welcome to the access-the-data wiki!
 
-## Workshop Overview
-- To Be written
-- Include the problem, solution, and impact
-- List of learnings 
-
 ## Are you a volunteer or Workshop Participant?
 
 ### Workshop Participant
