@@ -4,10 +4,6 @@
 - [Project Overview](Home)
 - [All Content Reference Page](Workshop-Resources-for-311-Data)
 
-### Volunteers
-- [Join the ATD Team](Join-the-Access-the-Data-Team)
-- [User Research](Prior-and-Ongoing-Research)
-
 ### Workshop 
 
 #### [All Workshops](Workshop-Resources-Overview)
@@ -22,3 +18,7 @@
 - [FAQ](FAQ)
 - [Research Papers](Research-Papers-Using-311Data) 
 - [Request System Background](311-Request-System-Background)
+
+### Volunteers
+- [Join the ATD Team](Join-the-Access-the-Data-Team)
+- [User Research](Prior-and-Ongoing-Research)
