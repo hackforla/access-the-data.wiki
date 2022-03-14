@@ -10,11 +10,11 @@
 
 ### Workshop Resources
 
+#### [All Workshops](Workshop-Resources-Overview)
+
 #### Workshop Participants
 - [Data Amateurs](Workshop-Resources-for-Data-Amateurs)
 - [Data Pros/Hackers](Workshop-Resources-for-Data-Hackers)
-
-#### [All Workshops](Workshop-Resources-Overview)
 
 #### 311Data
 - [Resources - more descriptive](Workshop-Resources)
