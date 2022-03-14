@@ -12,7 +12,7 @@
 
 #### [All Workshops](Workshop-Resources-Overview)
 
-#### Workshop Participants
+#### Participants
 - [Data Amateurs](Workshop-Resources-for-Data-Amateurs)
 - [Data Pros/Hackers](Workshop-Resources-for-Data-Hackers)
 
