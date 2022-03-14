@@ -8,7 +8,7 @@
 - [Join the ATD Team](Join-the-Access-the-Data-Team)
 - [User Research](Prior-and-Ongoing-Research)
 
-### Workshop Resources
+### Workshop 
 
 #### [All Workshops](Workshop-Resources-Overview)
 
