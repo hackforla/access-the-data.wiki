@@ -2,6 +2,7 @@
 
 ### About
 - [Project Overview](Home)
+- [User Research](Prior-and-Ongoing-Research)
 - [All Content Reference Page](Workshop-Resources-for-311-Data)
 
 ### Workshop 
@@ -21,4 +22,3 @@
 
 ### Volunteers
 - [Join the ATD Team](Join-the-Access-the-Data-Team)
-- [User Research](Prior-and-Ongoing-Research)
