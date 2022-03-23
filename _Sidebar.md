@@ -23,4 +23,4 @@
 
 ### Volunteer
 - [Join the ATD Team](Join-the-Access-the-Data-Team)
-- [Join Data Science Community] 
+- [Join the Data Science Community] 
