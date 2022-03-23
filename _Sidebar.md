@@ -17,8 +17,8 @@
 #### 311Data
 - [FAQ](FAQ)
 - [Workshop Materials](Workshop-Resources)
-- [Tools & Datasets](311Data-Tools-&-Datasets)
 - [Research Papers](Research-Papers-Using-311Data) 
+- [Tools & Datasets](311Data-Tools-&-Datasets)
 - [Request System Background](311-Request-System-Background)
 
 ### Volunteer
