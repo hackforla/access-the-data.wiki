@@ -4,3 +4,6 @@
 for using this data as a measure of citizens’ propensity to participate in politics."
 - [Structure of 311 service requests as a signature of urban location](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0186314)
 - [Using Machine Learning to Predict Los Angeles 311 Service Requests’ Estimated Time of Completion (ETC)](https://medium.com/@vbopardi_49658/using-machine-learning-to-predict-los-angeles-311-service-requests-estimated-time-of-completion-5829223679e4)
+
+## 311 Data System Potential Improvements
+- [Untangling 311 Request Data](https://govex.jhu.edu/wiki/untangling-311-request-data/)
