@@ -21,6 +21,6 @@
 - [Research Papers](Research-Papers-Using-311Data) 
 - [Request System Background](311-Request-System-Background)
 
-### Volunteers
+### Volunteer
 - [Join the ATD Team](Join-the-Access-the-Data-Team)
 - [Join Data Science Community] 
