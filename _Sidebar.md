@@ -2,7 +2,6 @@
 
 ### About
 - [Project Overview](Home)
-- [User Research](Prior-and-Ongoing-Research)
 - [Contact Us]
 - [All Content Reference Page](Workshop-Resources-for-311-Data)
 
