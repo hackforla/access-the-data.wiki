@@ -11,7 +11,11 @@
 ### [Research Plan](https://docs.google.com/document/d/1YINoBN6qJoKNi85yjUJDJmhR_4qlcXWyVqnIjqSMzoI) (including Audience Identification documentation)
 
 ### Scripts
-[Data Expert Persona Screener Survey](https://docs.google.com/document/d/1qkKsD78xLcQ-iOE2uctssOInJS87HUCetleawxeiB9k/edit)
+- [Data Expert Persona Screener Survey](https://docs.google.com/document/d/1qkKsD78xLcQ-iOE2uctssOInJS87HUCetleawxeiB9k/edit)
+- Still need interview script if we intend to interview people
+
+### Recruitment Strategy 
+https://github.com/hackforla/access-the-data/issues/147
 
 ### Interview recordings & Transcripts
 
