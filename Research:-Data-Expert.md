@@ -26,3 +26,7 @@ https://github.com/hackforla/access-the-data/issues/147
 ### Presentation of Findings	
 
 ### Action Items Spreadsheet
+
+
+---
+This page is a subset of our [Research Overview](https://github.com/hackforla/access-the-data/wiki/ATD-Team-Research-Plans) page
