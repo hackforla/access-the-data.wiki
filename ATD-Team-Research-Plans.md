@@ -9,3 +9,7 @@ https://github.com/hackforla/access-the-data/issues/154
 
 ### Community Activist
 https://github.com/hackforla/access-the-data/issues/157
+
+
+
+Add you research plans here and use this template
