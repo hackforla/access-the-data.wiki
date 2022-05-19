@@ -14,7 +14,7 @@
 ### Scripts
 - [Data Expert Persona Screener Survey draft](https://docs.google.com/document/d/1qkKsD78xLcQ-iOE2uctssOInJS87HUCetleawxeiB9k/edit)
 - [Data Expert Persona Screener Survey form](https://docs.google.com/forms/d/1Y5EVtnXi3lCpklEnU1IMAxl9FyFKGnwmaJTyqcplK1A/)
-- Still need interview script if we intend to interview people
+- [Data Expert Persona Interview Script](https://github.com/hackforla/access-the-data/issues/176)
 
 ### Recruitment Strategy 
 https://github.com/hackforla/access-the-data/issues/147
