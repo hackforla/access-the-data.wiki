@@ -1,10 +1,13 @@
 # Website User Flows and Wireflows
 
 ## Research Date: 
+May 2022 (start date)
 
 ## Current Status
+Ongoing 
 
 ## Outstanding task items
+Progress recorded here: https://github.com/hackforla/access-the-data/issues/145
 
 ## Assets
 https://github.com/hackforla/access-the-data/issues/145
