@@ -3,7 +3,7 @@
 ### Personas
 
 ![](https://user-images.githubusercontent.com/42043303/164570269-791a8c64-002c-40c8-85f4-b6f1855944e7.png)
-See details in [Redefining Personas](https://docs.google.com/presentation/d/16bvi9JqPdgcwQXplbuo64ZHLfRbV1LonTrXbb9tzIoM/edit?usp=sharing)
+* See details in [Redefining Personas](https://docs.google.com/presentation/d/16bvi9JqPdgcwQXplbuo64ZHLfRbV1LonTrXbb9tzIoM/edit?usp=sharing)
 
 * [Data-Expert](https://github.com/hackforla/access-the-data/wiki/Research:-Data-Expert)
 * [Data Enthusiast](https://github.com/hackforla/access-the-data/wiki/Research:-Data-Enthusiast)
