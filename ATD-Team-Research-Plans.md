@@ -1,17 +1,17 @@
 # ATD Team Research Plans Overview
 
-### Personas
+## Personas
 
 ![](https://user-images.githubusercontent.com/42043303/164570269-791a8c64-002c-40c8-85f4-b6f1855944e7.png)
 * See [Research Plan: Data Enthusiast Persona (Survey) #154](https://github.com/hackforla/access-the-data/issues/154) for thought process
 
-## Research on Personas
+### Research on Personas
 * [Data-Expert](https://github.com/hackforla/access-the-data/wiki/Research:-Data-Expert)
 * [Data Enthusiast](https://github.com/hackforla/access-the-data/wiki/Research:-Data-Enthusiast)
 * Community Activist
 https://github.com/hackforla/access-the-data/issues/157
 
-### Tools
+## Tools
 Sample recruitment message
 **Recruitment message (copy/paste to Slack to see animated emojis):**
 
