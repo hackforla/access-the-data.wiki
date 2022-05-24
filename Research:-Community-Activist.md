@@ -1,0 +1,40 @@
+# Community Activist
+
+## Research Date: 
+
+## Current Status
+We are currently collecting screener survey responses (as of 24.05.2022).
+
+## Outstanding task items
+*  Diversify recruitment strategy
+*  Revise and review interview guide
+*  Conduct User interviews
+*  Synthesize insights
+*  Present insights
+
+## Assets
+### Research Plan
+* [Research Plan GoogleDoc](https://docs.google.com/document/d/1yayDQm-WFxm63PKHfuXBRQJSAAyU2f1xFPt3n1dBjpg/edit)
+* [User Personas - Issue #90](https://github.com/hackforla/access-the-data/issues/90)
+
+### Recruitment Strategy
+* [Recruitment Strategy - Issue #147](https://github.com/hackforla/access-the-data/issues/147)
+* [Recruitment Strategy - GoogleDoc](https://docs.google.com/document/d/1AJtclpyQv8PLpr00IbZFZdXcSCCf4VbdHsh3JR6oEDU/edit)
+* [Community Leaders Contact List Spreadsheet](https://docs.google.com/spreadsheets/d/1lE-0M2Fc9Njf71aG9wrlE5gXhyWh_hV1AnXEtKnu558/edit#gid=0)
+* [Email Signatures](https://docs.google.com/document/d/1DYj5weYdvgz_PqsnpLM-WFQdED5YyPXDkWKmgEuXvY0/edit)
+
+### Scripts
+* [Sample Questions for Informational Interviews](https://docs.google.com/document/d/1zDYKc1m3r5GwK3jHmF6V_vq8GpqX-hmp1mfNk3fCuYc/edit)
+* [Community Activist Persona Screener Survey - Draft of Questions](https://docs.google.com/document/d/1PTEBRiPYWQarMyXMwCxGZy_OqW4qu5MSGfqCX7kZSxM/edit)
+* [Community Activist Persona Screener Survey - Link to GoogleForm](https://docs.google.com/forms/d/e/1FAIpQLSd-lHSN9DLLzvpCtm05zKGkbHRQ2LoIvbZjJ9ilOcgV0-Xeqg/viewform)
+
+### Interview recordings & Transcripts
+* [Informational Interview Notes - Chris R.](https://docs.google.com/document/d/1SyqoEeXFAyb3rfMfe3wMRdcVoVMtDgTAzx2ezQT5mKQ/edit)
+
+### Synthesis (Miro or Figjam)
+
+### Presentation of Findings	
+
+### Action Items Spreadsheet
+---
+This page is a subset of our [Research Overview](https://github.com/hackforla/access-the-data/wiki/ATD-Team-Research-Plans) page
