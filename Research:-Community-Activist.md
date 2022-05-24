@@ -15,7 +15,8 @@ We are currently collecting screener survey responses (as of 24.05.2022).
 ## Assets
 ### Research Plan
 * [Research Plan GoogleDoc](https://docs.google.com/document/d/1yayDQm-WFxm63PKHfuXBRQJSAAyU2f1xFPt3n1dBjpg/edit)
-* [User Personas - Issue #90](https://github.com/hackforla/access-the-data/issues/90)
+* [Redefined User Personas](https://docs.google.com/presentation/d/16bvi9JqPdgcwQXplbuo64ZHLfRbV1LonTrXbb9tzIoM/edit#slide=id.g121f2c2b04e_0_70)
+* [Prior and Ongoing Research](https://github.com/hackforla/access-the-data/wiki/Prior-and-Ongoing-Research)
 
 ### Recruitment Strategy
 * [Recruitment Strategy - Issue #147](https://github.com/hackforla/access-the-data/issues/147)
