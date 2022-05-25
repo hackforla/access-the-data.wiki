@@ -8,8 +8,7 @@
 ### Research on Personas
 * [Data-Expert](https://github.com/hackforla/access-the-data/wiki/Research:-Data-Expert)
 * [Data Enthusiast](https://github.com/hackforla/access-the-data/wiki/Research:-Data-Enthusiast)
-* Community Activist
-https://github.com/hackforla/access-the-data/issues/157
+* Community Activist (https://github.com/hackforla/access-the-data/wiki/Research:-Community-Activist)
 
 ## Tools
 Sample recruitment message
