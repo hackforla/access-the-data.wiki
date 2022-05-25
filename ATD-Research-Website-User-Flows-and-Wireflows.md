@@ -12,6 +12,13 @@ Progress recorded here: https://github.com/hackforla/access-the-data/issues/145
 ## Assets
 https://github.com/hackforla/access-the-data/issues/145
 
+RESOURCE LIBRARY - BEST PRACTICES
+https://github.com/hackforla/access-the-data/issues/145#issuecomment-1136754188
+
+
+REFERENCE MATERIALS - WORK COMPLETED WITHIN ATD 
+https://github.com/hackforla/access-the-data/issues/145#issuecomment-1136755068
+
 ### Research Plan (including Audience Identification documentation)
 
 ### Scripts
