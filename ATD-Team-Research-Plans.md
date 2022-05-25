@@ -6,8 +6,7 @@
 * See [Research Plan: Data Enthusiast Persona (Survey) #154](https://github.com/hackforla/access-the-data/issues/154) for thought process
 
 ### Research on Personas
-* [Data-Expert](https://github.com/hackforla/access-the-data/wiki/Research:-Data-Expert)
-* [Data Expert Interview Script](https://docs.google.com/document/d/1x1oVsE6weOIgK1Da9u_SXagvTr8mBcZTwn4fhg551j8/edit)
+* [Data-Expert](https://github.com/hackforla/access-the-data/wiki/Research:-Data-Expert) { [Data Expert Screener Survey Form](https://docs.google.com/forms/d/1Y5EVtnXi3lCpklEnU1IMAxl9FyFKGnwmaJTyqcplK1A/edit); [Data Expert Interview Script](https://docs.google.com/document/d/1x1oVsE6weOIgK1Da9u_SXagvTr8mBcZTwn4fhg551j8/edit)}
 * [Data Enthusiast](https://github.com/hackforla/access-the-data/wiki/Research:-Data-Enthusiast)
 * [Community Activist](https://github.com/hackforla/access-the-data/wiki/Research:-Community-Activist)
 
