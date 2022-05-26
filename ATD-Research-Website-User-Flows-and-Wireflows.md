@@ -10,6 +10,8 @@ Ongoing
 Progress recorded here: https://github.com/hackforla/access-the-data/issues/145
 
 ## Assets
+
+GITHUB
 https://github.com/hackforla/access-the-data/issues/145
 
 RESOURCE LIBRARY - BEST PRACTICES
