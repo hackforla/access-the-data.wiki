@@ -22,8 +22,9 @@ The Community Activist Persona is the person who knows nothing about data and ha
 * [Prior and Ongoing Research](https://github.com/hackforla/access-the-data/wiki/Prior-and-Ongoing-Research)
 
 ### Recruitment Strategy
-* [Recruitment Strategy - Issue #147](https://github.com/hackforla/access-the-data/issues/147)
-* [Recruitment Strategy - GoogleDoc](https://docs.google.com/document/d/1AJtclpyQv8PLpr00IbZFZdXcSCCf4VbdHsh3JR6oEDU/edit)
+* [Screener Survey Recruitment - Issue #184](https://github.com/hackforla/access-the-data/issues/184)
+* [Recruitment Strategy for Persona 1 - Issue #147](https://github.com/hackforla/access-the-data/issues/147) (closed)
+* [Recruitment Strategy - GoogleDoc for Persona 1](https://docs.google.com/document/d/1AJtclpyQv8PLpr00IbZFZdXcSCCf4VbdHsh3JR6oEDU/edit)
 * [Community Leaders Contact List Spreadsheet](https://docs.google.com/spreadsheets/d/1lE-0M2Fc9Njf71aG9wrlE5gXhyWh_hV1AnXEtKnu558/edit#gid=0)
 * [Email Signatures](https://docs.google.com/document/d/1DYj5weYdvgz_PqsnpLM-WFQdED5YyPXDkWKmgEuXvY0/edit)
 
