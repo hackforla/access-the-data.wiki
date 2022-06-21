@@ -25,6 +25,7 @@ GOOGLE DRIVE
 https://drive.google.com/drive/folders/1NICDxn54gv1uYYFsDY2A0EDBwjDpR_jK?usp=sharing
 
 ### Research Plan (including Audience Identification documentation)
+https://docs.google.com/document/d/1hQVuxEsFuMSZH58-TL5yAKG8LLjGVX-chgD5ngoCASg/edit
 
 ### Scripts
 
