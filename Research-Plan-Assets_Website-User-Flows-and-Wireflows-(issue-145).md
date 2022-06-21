@@ -1,0 +1,38 @@
+# Website User Flows and Wireflows
+
+## Research Date: 
+June 2022 (start date)
+
+## Current Status
+Ongoing 
+
+## Outstanding task items
+Progress recorded here: 
+https://github.com/hackforla/access-the-data/issues/145
+https://github.com/hackforla/access-the-data/issues/191
+https://github.com/hackforla/access-the-data/issues/192
+
+## Assets
+
+GITHUB
+https://github.com/hackforla/access-the-data/issues/145
+https://github.com/hackforla/access-the-data/issues/191
+https://github.com/hackforla/access-the-data/issues/192
+
+GOOGLE DRIVE 
+https://drive.google.com/drive/folders/1NICDxn54gv1uYYFsDY2A0EDBwjDpR_jK
+
+### Research Plan (including Audience Identification documentation)
+
+
+### Scripts
+
+### Interview recordings & Transcripts
+
+### Synthesis (Miro or Figjam)
+
+### Presentation of Findings	
+
+### Action Items Spreadsheet
+---
+This page is a subset of our [Research Overview](https://github.com/hackforla/access-the-data/wiki/ATD-Team-Research-Plans) page
