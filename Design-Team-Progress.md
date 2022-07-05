@@ -1,9 +1,9 @@
-**Current Pages finalized:**
+#**Current Pages finalized:**
 * Home
 * About 
 * Contact Us
 
-**Pages that need to be completed:**
+#**Pages that need to be completed:**
 * Data Novice
 * Data Pro
 * Join the ATD Team 
