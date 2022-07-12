@@ -40,6 +40,7 @@ The Community Activist Persona is the person who knows nothing about data and ha
 * [Community Activist Persona Screener Survey - Link to GoogleForm](https://docs.google.com/forms/d/e/1FAIpQLSd-lHSN9DLLzvpCtm05zKGkbHRQ2LoIvbZjJ9ilOcgV0-Xeqg/viewform)
 
 ### Scripts
+* [Community Activist Interview Script - Issue #197](https://github.com/hackforla/access-the-data/issues/197)
 * [Other Persona Scripts for Reference - Google Drive folder](https://drive.google.com/drive/u/0/folders/1Wr3qoQ56T9WefQ5yTbbSPvHSZt9RMW0k)
 * [Sample Questions for Informational Interviews](https://docs.google.com/document/d/1zDYKc1m3r5GwK3jHmF6V_vq8GpqX-hmp1mfNk3fCuYc/edit)
 
