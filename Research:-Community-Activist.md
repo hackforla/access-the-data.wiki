@@ -3,9 +3,12 @@
 ## Research Date: 
 
 ## Current Status
-2022.05.24: We are currently collecting screener survey responses.
+2022.05.24
+* We are currently collecting screener survey responses.
 
-2022.07.12: Sent out many recruitment emails and not getting hardly any responses.
+2022.07.12
+* Sent out many recruitment emails and not getting hardly any responses.
+* Interview script writing is underway.
 
 ## Outstanding task items
 *  Diversify recruitment strategy
