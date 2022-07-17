@@ -10,7 +10,7 @@
 * Join the Science Community
 
 # **Finalized assets**
-*Logo: https://github.com/hackforla/access-the-data/issues/52
-*Carousel: https://github.com/hackforla/access-the-data/issues/96
-*Header and Footer: https://github.com/hackforla/access-the-data/issues/119
-*Test Fields: https://github.com/hackforla/access-the-data/issues/123
+* Logo: https://github.com/hackforla/access-the-data/issues/52
+* Carousel: https://github.com/hackforla/access-the-data/issues/96
+* Header and Footer: https://github.com/hackforla/access-the-data/issues/119
+* Test Fields: https://github.com/hackforla/access-the-data/issues/123
