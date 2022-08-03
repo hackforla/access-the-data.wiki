@@ -1,4 +1,0 @@
-- [Identify Neighborhood Council and City Council One Sheet](https://docs.google.com/document/d/1Xv5Ph8abS2vCEIUEKQXO-p1_ze0vhWTlpmlcEtFHV_o/edit)
-- [311 Data Origin and Request Types One Sheet](https://docs.google.com/document/d/1-WzGxAbqRENZByrrPepChhGxBRAkmNF5YbpTwyd6Oi8/edit)
-- [Dialing back on the dumping](https://xtown.la/2021/12/20/bulky-item-requests/)
-  - Explore the relationship between changing numbers in bulky item pick ups versus illegal dumping (are they correlated?)
