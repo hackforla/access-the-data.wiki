@@ -26,6 +26,7 @@ https://github.com/hackforla/access-the-data/issues/147
 - [R.B. Interview recording] (https://drive.google.com/drive/u/0/folders/1Huind_V-ycMp5IjRUUJ-qdIsfhThC2Dq)
 
 ### Synthesis (Miro or Figjam)
+Affinity map https://www.figma.com/file/K1KJbdWBh4fwse0JzunBVN/Affinity-diagram-(Data-Expert)?node-id=0%3A1
 
 ### Presentation of Findings	
 
