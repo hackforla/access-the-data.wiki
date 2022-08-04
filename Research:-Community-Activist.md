@@ -47,6 +47,8 @@ The Community Activist Persona is the person who knows nothing about data and ha
 * [Other Persona Scripts for Reference - Google Drive folder](https://drive.google.com/drive/u/0/folders/1Wr3qoQ56T9WefQ5yTbbSPvHSZt9RMW0k)
 * [Sample Questions for Informational Interviews](https://docs.google.com/document/d/1zDYKc1m3r5GwK3jHmF6V_vq8GpqX-hmp1mfNk3fCuYc/edit)
 
+Interview script: https://docs.google.com/document/d/19T9jE_Fd4nkppnUUchV29mqOjJcg6vBbXmDRCHP1iHg/edit
+
 ### Interview recordings & Transcripts
 * [Informational Interview Notes - Chris R.](https://docs.google.com/document/d/1SyqoEeXFAyb3rfMfe3wMRdcVoVMtDgTAzx2ezQT5mKQ/edit)
 
