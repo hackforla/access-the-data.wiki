@@ -1,3 +1,6 @@
+# **Figma procedures**
+*When editing components (buttons, header, footer, etc.)Please change them in the components tab only.  
+
 # **Current Pages finalized:**
 * Home
 * About 
