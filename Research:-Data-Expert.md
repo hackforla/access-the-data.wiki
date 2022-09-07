@@ -26,6 +26,9 @@ https://github.com/hackforla/access-the-data/issues/147
 - [(https://drive.google.com/drive/u/0/folders/14WQu2RwTbbjjSS8udqFZR2H6nZD5IqA8)
 ### Synthesis (Miro or Figjam)
 - [Affinity map](https://www.figma.com/file/K1KJbdWBh4fwse0JzunBVN/Affinity-diagram-(Data-Expert)?node-id=0%3A1)
+- [Issue #201: Data Expert Persona Synthesis: Affinity Map](https://github.com/hackforla/access-the-data/issues/201)
+- [Issue #201: Data Expert Persona Synthesis: Affinity Map](https://github.com/hackforla/access-the-data/issues/201)
+
 
 ### Presentation of Findings	
 
