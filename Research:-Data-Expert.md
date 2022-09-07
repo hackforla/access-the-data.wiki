@@ -16,11 +16,12 @@ Researcher created a research plan for the Data Expert Persona with the research
 > Understand how data experts would like to use their data expertise to give back to their community.  Identify potential data expert users and better understand how they would like to work with open source data. 
 - [Research Plan Doc](https://docs.google.com/document/d/1YINoBN6qJoKNi85yjUJDJmhR_4qlcXWyVqnIjqSMzoI) (including Audience Identification documentation)
 - [Issue #163: Research Plan: Data Expert Persona](https://github.com/hackforla/access-the-data/issues/163)
-- [Issue #176: Data Expert Persona Interview Script](https://github.com/hackforla/access-the-data/issues/176)
+
 ### Scripts
 - [Data Expert Persona Screener Survey draft](https://docs.google.com/document/d/1qkKsD78xLcQ-iOE2uctssOInJS87HUCetleawxeiB9k/edit)
 - [Data Expert Persona Screener Survey form](https://docs.google.com/forms/d/1Y5EVtnXi3lCpklEnU1IMAxl9FyFKGnwmaJTyqcplK1A/)
 - [Data Expert Persona Interview Questions](https://docs.google.com/document/d/1x1oVsE6weOIgK1Da9u_SXagvTr8mBcZTwn4fhg551j8/edit)
+- [Issue #176: Data Expert Persona Interview Script](https://github.com/hackforla/access-the-data/issues/176)
 - [Data Expert Persona Interview Email Template](https://docs.google.com/document/d/1q8t4WT73o2dLHfeVlZwuanXnMhSRZoLdrSpJl-WTMn0/edit)
 
 ### Recruitment Strategy 
