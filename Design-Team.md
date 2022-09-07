@@ -8,7 +8,7 @@
 * About 
 * Contact Us
 
-# **Current Pages that need clean up:**
+# **Stuff that need clean up:**
 * Contact Us - Desktop version
 * Did the previous UX writer only update text for Desktop pages? If so, need to update Mobile text to match changes
 * Components (Figma page) - Carousel cards needs to be cleaned up and their text updated with what the previous UX writer created
