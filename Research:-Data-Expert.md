@@ -12,7 +12,7 @@ Detailed Personas
 ## Assets
 
 ### 
-Researcher created a research plan for the Data Expert Persona with the research objective: 
+UX Researcher created a research plan for the Data Expert Persona with the research objective: 
 > Understand how data experts would like to use their data expertise to give back to their community.  Identify potential data expert users and better understand how they would like to work with open source data. 
 - [Research Plan Doc](https://docs.google.com/document/d/1YINoBN6qJoKNi85yjUJDJmhR_4qlcXWyVqnIjqSMzoI) (including Audience Identification documentation)
 - [Issue #163: Research Plan: Data Expert Persona](https://github.com/hackforla/access-the-data/issues/163)
