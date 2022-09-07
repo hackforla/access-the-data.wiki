@@ -23,10 +23,10 @@ https://github.com/hackforla/access-the-data/issues/147
 - [Access the Data Email Signature](https://docs.google.com/document/d/1DYj5weYdvgz_PqsnpLM-WFQdED5YyPXDkWKmgEuXvY0/edit)
 
 ### Interview recordings & Transcripts
-- [R.B. Interview recording] (https://drive.google.com/drive/u/0/folders/1Huind_V-ycMp5IjRUUJ-qdIsfhThC2Dq)
+- [R.B. Interview recording](https://drive.google.com/drive/u/0/folders/1Huind_V-ycMp5IjRUUJ-qdIsfhThC2Dq)
 
 ### Synthesis (Miro or Figjam)
-Affinity map https://www.figma.com/file/K1KJbdWBh4fwse0JzunBVN/Affinity-diagram-(Data-Expert)?node-id=0%3A1
+- [Affinity map](https://www.figma.com/file/K1KJbdWBh4fwse0JzunBVN/Affinity-diagram-(Data-Expert)?node-id=0%3A1)
 
 ### Presentation of Findings	
 
