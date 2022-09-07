@@ -1,10 +1,13 @@
 # Data Expert
 
-## Research Date: 
+## Research Date 
+September 7, 2022
 
 ## Current Status
+Synthesizing interviews 
 
 ## Outstanding task items
+Detailed Personas 
 
 ## Assets
 
