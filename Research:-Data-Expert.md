@@ -15,12 +15,12 @@
 ### Scripts
 - [Data Expert Persona Screener Survey draft](https://docs.google.com/document/d/1qkKsD78xLcQ-iOE2uctssOInJS87HUCetleawxeiB9k/edit)
 - [Data Expert Persona Screener Survey form](https://docs.google.com/forms/d/1Y5EVtnXi3lCpklEnU1IMAxl9FyFKGnwmaJTyqcplK1A/)
-- [Data Expert Persona Interview Questions] (https://docs.google.com/document/d/1x1oVsE6weOIgK1Da9u_SXagvTr8mBcZTwn4fhg551j8/edit)
-- [Data Expert Persona Interview Email Template] (https://docs.google.com/document/d/1q8t4WT73o2dLHfeVlZwuanXnMhSRZoLdrSpJl-WTMn0/edit)
-- [Access the Data Email Signature] (https://docs.google.com/document/d/1DYj5weYdvgz_PqsnpLM-WFQdED5YyPXDkWKmgEuXvY0/edit)
+- [Data Expert Persona Interview Questions](https://docs.google.com/document/d/1x1oVsE6weOIgK1Da9u_SXagvTr8mBcZTwn4fhg551j8/edit)
+- [Data Expert Persona Interview Email Template](https://docs.google.com/document/d/1q8t4WT73o2dLHfeVlZwuanXnMhSRZoLdrSpJl-WTMn0/edit)
 
 ### Recruitment Strategy 
 https://github.com/hackforla/access-the-data/issues/147
+- [Access the Data Email Signature](https://docs.google.com/document/d/1DYj5weYdvgz_PqsnpLM-WFQdED5YyPXDkWKmgEuXvY0/edit)
 
 ### Interview recordings & Transcripts
 - [R.B. Interview recording] (https://drive.google.com/drive/u/0/folders/1Huind_V-ycMp5IjRUUJ-qdIsfhThC2Dq)
