@@ -8,10 +8,15 @@
 * About 
 * Contact Us
 
+# **Current Pages that need clean up:**
+* Contact Us - Desktop version
+* Did the previous UX writer only update text for Desktop pages? If so, need to update Mobile text to match changes
+* Components (Figma page) - Carousel cards needs to be cleaned up and their text updated with what the previous UX writer created
+
 # **Pages that need to be completed:**
 * Data Novice
 * Data Pro
-* Join the ATD Team 
+* Join the ATD Team - match theme of finalized pages; made more attractive (maybe using graphics)
 * Join the Science Community
 
 # **Finalized assets**
