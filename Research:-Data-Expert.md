@@ -25,9 +25,11 @@ https://github.com/hackforla/access-the-data/issues/147
 ### Interview recordings & Transcripts
 - [(all) Interview Recordings](https://drive.google.com/drive/u/0/folders/14WQu2RwTbbjjSS8udqFZR2H6nZD5IqA8)
 ### Synthesis (Miro or Figjam)
-- [Affinity map](https://www.figma.com/file/K1KJbdWBh4fwse0JzunBVN/Affinity-diagram-(Data-Expert)?node-id=0%3A1)
+- [Affinity map in Figma File](https://www.figma.com/file/K1KJbdWBh4fwse0JzunBVN/Affinity-diagram-(Data-Expert)?node-id=0%3A1)
 - [Issue #201: Data Expert Persona Synthesis: Affinity Map](https://github.com/hackforla/access-the-data/issues/201)
+- [Empathy Map Figma File](https://www.figma.com/file/f8BlTmLSRx8Ti0ZyGUfI9K/Data-Expert)
 - [Issue #204: Data Expert Persona Synthesis: Empathy Map](https://github.com/hackforla/access-the-data/issues/204)
+- [Detailed Persona Figma File](https://www.figma.com/file/IQCYJ4KyZ0lpJBbwZuPTcn/Data-Expert)
 - [Issue #205: Data Expert Persona Synthesis: Detailed Persona](https://github.com/hackforla/access-the-data/issues/205)
 
 
