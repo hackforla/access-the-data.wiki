@@ -37,12 +37,13 @@ If participant fit the target audience, the research team reached out to them vi
 ### Interview recordings & Transcripts
 We schedule 6 interviews and conducted 5. Records can be found in our Google Drive: 
 - [(all) Interview Recordings](https://drive.google.com/drive/u/0/folders/14WQu2RwTbbjjSS8udqFZR2H6nZD5IqA8)
+
 Completed interviews with recordings can be found below: 
-- [C Interview  Recordings and Transcript](https://drive.google.com/drive/u/1/folders/15Q1GPOYu8V4SP2NTJcj8Je1utERvw2If)
-- [R Interview Recording and Transcript](https://drive.google.com/drive/u/1/folders/1Huind_V-ycMp5IjRUUJ-qdIsfhThC2Dq)
-- [H Interview Recording and Transcript](https://drive.google.com/file/d/14aa4rkFnQL01X6IuOSTzCYiC82Te6qJy/view?usp=sharing)
-- [J Interview Recording and Transcript](https://drive.google.com/file/d/1mUkqPY_8EI1CIyrLlvWv-psEihQRq0dv/view?usp=sharing)
-- [M Interview Recording and Transcript](https://drive.google.com/file/d/1J64BJYBC4JF9kBcdLfJ7FWiWkI2iaJom/view?usp=sharing)
+1. - [6/23/2022: C Interview  Recordings and Transcript](https://drive.google.com/drive/u/1/folders/15Q1GPOYu8V4SP2NTJcj8Je1utERvw2If)
+2. - [6/13/2022: R Interview Recording and Transcript](https://drive.google.com/drive/u/1/folders/1Huind_V-ycMp5IjRUUJ-qdIsfhThC2Dq)
+3. - [7/8/2022: H Interview Recording](https://drive.google.com/file/d/14aa4rkFnQL01X6IuOSTzCYiC82Te6qJy/view?usp=sharing)
+4. - [6/25/2022: J Interview Recording and Transcript](https://drive.google.com/file/d/1mUkqPY_8EI1CIyrLlvWv-psEihQRq0dv/view?usp=sharing)
+5. - [5/31/2022: M Interview Recording and Transcript](https://drive.google.com/file/d/1J64BJYBC4JF9kBcdLfJ7FWiWkI2iaJom/view?usp=sharing)
 
 ### Synthesis (Miro or Figjam)
 - [Affinity map in Figma File](https://www.figma.com/file/K1KJbdWBh4fwse0JzunBVN/Affinity-diagram-(Data-Expert)?node-id=0%3A1)
