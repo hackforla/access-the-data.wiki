@@ -6,18 +6,19 @@ Access the Data ideally wants to help people access open data to help strengthen
 ## Personas
 ATD has determined 3 main potential personas that we are aiming to build for based on community interest and data literacy level. 
 * **Data Expert:** Someone who has a high level of data literacy but may or may not apply their data skills in a community context. 
-* **Data Amateur/Enthusiast:** Someone who knows something about data and is interested in learning more and may or may not want to apply their data skills in a community context. 
 * **Community Activist:** Someone who is active in their community but may or may not be data literate 
+* **Data Amateur/Enthusiast:** Someone who knows something about data and is interested in learning more and may or may not want to apply their data skills in a community context. 
 
 The visualization below shows how these 3 personas fit with each other on the axis data literacy level and community involvement level. 
+
 ![](https://user-images.githubusercontent.com/42043303/164570269-791a8c64-002c-40c8-85f4-b6f1855944e7.png)
 * See [Research Plan: Data Enthusiast Persona (Survey) #154](https://github.com/hackforla/access-the-data/issues/154) for thought process
 
 ### Research on Personas
 ATD has created research plans for all 3 identified personas. We are currently completing the Data Expert and Community Activist Persona and have paused the Data Enthusiast persona. 
 * [**Ongoing:** Data-Expert](https://github.com/hackforla/access-the-data/wiki/Research:-Data-Expert)
-* [**Paused:** Data Enthusiast](https://github.com/hackforla/access-the-data/wiki/Research:-Data-Enthusiast)
 * [**Ongoing:** Community Activist](https://github.com/hackforla/access-the-data/wiki/Research:-Community-Activist)
+* [**Paused:** Data Enthusiast](https://github.com/hackforla/access-the-data/wiki/Research:-Data-Enthusiast)
 
 ## Tools
 Sample recruitment message
