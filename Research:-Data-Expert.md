@@ -30,7 +30,8 @@ If participant fit the target audience, the research team reached out to them vi
 - [Access the Data Email Signature](https://docs.google.com/document/d/1DYj5weYdvgz_PqsnpLM-WFQdED5YyPXDkWKmgEuXvY0/edit)
 
 ### Scripts
-Created script for Data Expert interviews used by all researchers conducting interviews. 
+Created script for Data Expert interviews used by all researchers conducting interviews. Script aimed to support an open-ended and conversational interview. It includes introduction that requested permission to record interview, questions, sub questions that reference survey responses with logic to why were asking the questions and how to dig deeper and closing statements.  
+
 - [Data Expert Persona Interview Questions](https://docs.google.com/document/d/1x1oVsE6weOIgK1Da9u_SXagvTr8mBcZTwn4fhg551j8/edit)
 - [Issue #176: Data Expert Persona Interview Script](https://github.com/hackforla/access-the-data/issues/176)
 
