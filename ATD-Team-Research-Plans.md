@@ -15,10 +15,10 @@ The visualization below shows how these 3 personas fit with each other on the ax
 * See [Research Plan: Data Enthusiast Persona (Survey) #154](https://github.com/hackforla/access-the-data/issues/154) for thought process
 
 ### Research on Personas
-ATD has created research plans for all 3 identified personas. We are currently completing the Data Expert and Community Activist Persona and have paused the Data Enthusiast persona. 
+ATD has identified Data Expert and Community Activist Personas to be our primary personas and have created and executed research plans for them. Below you can find links to the research being done for each persona. 
 * [**Ongoing:** Data-Expert](https://github.com/hackforla/access-the-data/wiki/Research:-Data-Expert)
 * [**Ongoing:** Community Activist](https://github.com/hackforla/access-the-data/wiki/Research:-Community-Activist)
-* [**Paused:** Data Enthusiast](https://github.com/hackforla/access-the-data/wiki/Research:-Data-Enthusiast)
+
 
 ## Tools
 Sample recruitment message
