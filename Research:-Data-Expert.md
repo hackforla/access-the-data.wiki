@@ -17,11 +17,6 @@ UX Researcher created a research plan for the Data Expert Persona with the resea
 - [Research Plan Document](https://docs.google.com/document/d/1YINoBN6qJoKNi85yjUJDJmhR_4qlcXWyVqnIjqSMzoI) (including Audience Identification documentation)
 - [Issue #163: Research Plan: Data Expert Persona](https://github.com/hackforla/access-the-data/issues/163)
 
-### Scripts
-
-- [Data Expert Persona Interview Questions](https://docs.google.com/document/d/1x1oVsE6weOIgK1Da9u_SXagvTr8mBcZTwn4fhg551j8/edit)
-- [Issue #176: Data Expert Persona Interview Script](https://github.com/hackforla/access-the-data/issues/176)
-
 
 ### Recruitment Strategy 
 Recruitment for the Data Expert persona was done in Hack for LA's Data Science Community of Practice by reaching out to the CoP lead and asking to make an announcement for interviews at the beginning of the weekly meeting. 
@@ -33,6 +28,11 @@ We provided a screener survey for potential interviewees to fill out to get cont
 If participant fit the target audience, the research team reached out to them via email to set up interviews. Template for email responses for all researchers who were to conduct interviews can be found below: 
 - [Data Expert Persona Interview Email Template](https://docs.google.com/document/d/1q8t4WT73o2dLHfeVlZwuanXnMhSRZoLdrSpJl-WTMn0/edit)
 - [Access the Data Email Signature](https://docs.google.com/document/d/1DYj5weYdvgz_PqsnpLM-WFQdED5YyPXDkWKmgEuXvY0/edit)
+
+### Scripts
+Created script for Data Expert interviews used by all researchers conducting interviews. 
+- [Data Expert Persona Interview Questions](https://docs.google.com/document/d/1x1oVsE6weOIgK1Da9u_SXagvTr8mBcZTwn4fhg551j8/edit)
+- [Issue #176: Data Expert Persona Interview Script](https://github.com/hackforla/access-the-data/issues/176)
 
 ### Interview recordings & Transcripts
 We schedule 6 interviews and conducted 5. Records can be found in our Google Drive: 
