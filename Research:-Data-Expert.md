@@ -47,13 +47,19 @@ Completed interviews with recordings can be found below:
 5. [7/8/2022: H Interview Recording](https://drive.google.com/file/d/14aa4rkFnQL01X6IuOSTzCYiC82Te6qJy/view?usp=sharing)
 
 ### Synthesis (Miro or Figjam)
+An researcher went through all recorded interviews and analyzed the data and determined 3 phases of analysis with 3 different tools.  
+ 
+First phase of analysis was done through an Affinity Map to look at all the data points and group them into clusters to determine themes and categories. 
 - [Affinity map in Figma File](https://www.figma.com/file/K1KJbdWBh4fwse0JzunBVN/Affinity-diagram-(Data-Expert)?node-id=0%3A1)
 - [Issue #201: Data Expert Persona Synthesis: Affinity Map](https://github.com/hackforla/access-the-data/issues/201)
+
+Second phase of analysis was developing an empathy map to start capture the behavior and attitude of the persona and how they communicate by defining what they would say, think, do and feel. 
 - [Empathy Map Figma File](https://www.figma.com/file/f8BlTmLSRx8Ti0ZyGUfI9K/Data-Expert)
 - [Issue #204: Data Expert Persona Synthesis: Empathy Map](https://github.com/hackforla/access-the-data/issues/204)
+
+Last phase of the synthesis is the persona. 
 - [Detailed Persona Figma File](https://www.figma.com/file/IQCYJ4KyZ0lpJBbwZuPTcn/Data-Expert)
 - [Issue #205: Data Expert Persona Synthesis: Detailed Persona](https://github.com/hackforla/access-the-data/issues/205)
-
 
 ### Presentation of Findings	
 
