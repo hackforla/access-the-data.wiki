@@ -26,17 +26,24 @@ UX Researcher created a research plan for the Data Expert Persona with the resea
 ### Recruitment Strategy 
 Recruitment for the Data Expert persona was done in Hack for LA's Data Science Community of Practice by reaching out to the CoP lead and asking to make an announcement for interviews at the beginning of the weekly meeting. 
 
-We provided a screener survey for potential interviewees to fill out to get background information on them and to see if they fit our targeted audience.
+We provided a screener survey for potential interviewees to fill out to get contact information, background information on individuals and to see if they fit our targeted audience.
 - [Data Expert Persona Screener Survey Draft](https://docs.google.com/document/d/1qkKsD78xLcQ-iOE2uctssOInJS87HUCetleawxeiB9k/edit)
 - [Data Expert Persona Screener Survey Form](https://docs.google.com/forms/d/1Y5EVtnXi3lCpklEnU1IMAxl9FyFKGnwmaJTyqcplK1A/)
 
+If participant fit the target audience, the research team reached out to them via email to set up interviews. Template for email responses for all researchers who were to conduct interviews can be found below: 
 - [Data Expert Persona Interview Email Template](https://docs.google.com/document/d/1q8t4WT73o2dLHfeVlZwuanXnMhSRZoLdrSpJl-WTMn0/edit)
-
-https://github.com/hackforla/access-the-data/issues/147
 - [Access the Data Email Signature](https://docs.google.com/document/d/1DYj5weYdvgz_PqsnpLM-WFQdED5YyPXDkWKmgEuXvY0/edit)
 
 ### Interview recordings & Transcripts
+We schedule 6 interviews and conducted 5. Records can be found in our Google Drive: 
 - [(all) Interview Recordings](https://drive.google.com/drive/u/0/folders/14WQu2RwTbbjjSS8udqFZR2H6nZD5IqA8)
+Completed interviews with recordings can be found below: 
+- [C Interview  Recordings and Transcript](https://drive.google.com/drive/u/1/folders/15Q1GPOYu8V4SP2NTJcj8Je1utERvw2If)
+- [R Interview Recording and Transcript](https://drive.google.com/drive/u/1/folders/1Huind_V-ycMp5IjRUUJ-qdIsfhThC2Dq)
+- [H Interview Recording and Transcript](https://drive.google.com/file/d/14aa4rkFnQL01X6IuOSTzCYiC82Te6qJy/view?usp=sharing)
+- [J Interview Recording and Transcript](https://drive.google.com/file/d/1mUkqPY_8EI1CIyrLlvWv-psEihQRq0dv/view?usp=sharing)
+- [M Interview Recording and Transcript](https://drive.google.com/file/d/1J64BJYBC4JF9kBcdLfJ7FWiWkI2iaJom/view?usp=sharing)
+
 ### Synthesis (Miro or Figjam)
 - [Affinity map in Figma File](https://www.figma.com/file/K1KJbdWBh4fwse0JzunBVN/Affinity-diagram-(Data-Expert)?node-id=0%3A1)
 - [Issue #201: Data Expert Persona Synthesis: Affinity Map](https://github.com/hackforla/access-the-data/issues/201)
