@@ -4,16 +4,17 @@
 - [Project Overview](Home)
 
 ### Products 
-- #### Website 
-- #### Personas
-- #### Data Catalog
+- Website 
+- Personas
+- Data Catalog
 
 ### Team Assets and Tools 
-- #### Research 
-- #### Design
-- #### Copy 
-- #### Product Management 
-- #### Development 
+- Research 
+- Copy 
+- Design
+- Development 
+- Product Management 
+- Research 
 
 ### Volunteer
 - [Join the ATD Team](Join-the-Access-the-Data-Team)
