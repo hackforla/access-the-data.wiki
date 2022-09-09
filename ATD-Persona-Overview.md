@@ -1,4 +1,4 @@
-# ATD Team Research Plans Overview
+# ATD Persona Overview
 
 ## Hypothesis of Users 
 Access the Data ideally wants to help people access open data to help strengthen community centered work. Ideally, we imagine elevating community focused people's knowledge about accessing and using data to the level that data savvy people have. 
