@@ -6,4 +6,5 @@ Access the Data has opportunities in UX research, UX design, UX writing, front e
 
 ## Read about our project
 Read our [Project One Sheet](https://docs.google.com/document/d/17yzHv1Jx5Vf_QAHtgBZ0slU3no9BXneEB8GJscyKlpE/edit) to understand more about our mission and goals. 
+
 Our product managers write monthly project blogs to keep our team up to date on what's going on. You can find the [[AtD Blogs]] here.
