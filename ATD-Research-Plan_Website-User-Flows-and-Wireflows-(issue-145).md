@@ -26,11 +26,6 @@ https://drive.google.com/drive/folders/1NICDxn54gv1uYYFsDY2A0EDBwjDpR_jK
 Research plan: Website User Flows and Wireflows
 https://docs.google.com/document/d/1hQVuxEsFuMSZH58-TL5yAKG8LLjGVX-chgD5ngoCASg/edit
 
-Research Plan: Competitive Usability Evaluation of User Flows
-
-
-Research Plan: Gap Analysis for current User Flows
-
 ### Scripts
 
 ### Interview recordings & Transcripts
