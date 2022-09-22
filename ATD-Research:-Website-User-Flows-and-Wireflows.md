@@ -4,7 +4,12 @@
 May 2022 (start date)
 
 ## Current Status
-Ongoing 
+
+* The product (ATD website) is currently undergoing a redesign with the incorporation of CKAN type Data Cataloguing. Design team is updating the information architecture and low-fi/hi-fi wireframes on the website.
+
+* The user personas are also being developed further into a second iteration: the two personas being data expert and data novice (also called community activist) 
+
+* This issue is on hold as the design team updates the information architecture and wireframes of the website.
 
 ## Outstanding task items
 Progress recorded here: https://github.com/hackforla/access-the-data/issues/145
