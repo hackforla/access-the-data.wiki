@@ -14,17 +14,18 @@
 
 ### Learn how to use Clarity, a behavioral analysis tool that helps you understand user experience, to make your website work better.
 
-[Clarity Documentation](https://learn.microsoft.com/en-us/clarity/) 
-[Getting Started with GA Integration](https://learn.microsoft.com/en-us/clarity/ga-integration)
-[Google Analytics Dashboard](https://learn.microsoft.com/en-us/clarity/ga-dashboard)
+* [Clarity Documentation](https://learn.microsoft.com/en-us/clarity/) 
+* [Getting Started with GA Integration](https://learn.microsoft.com/en-us/clarity/ga-integration)
+* [Google Analytics Dashboard](https://learn.microsoft.com/en-us/clarity/ga-dashboard)
+* [Give Google Analytics a boost with Clarity, by CLARITY STAFF in Clarity Blog](https://clarity.microsoft.com/blog/give-google-analytics-a-boost-with-clarity/)
 
 ### Other Guides
 
-https://docs.microsoft.com/en-us/clarity/ga-integration#how-to-find-and-add-your-account-id-on-google-analytics
+[How to find and add your account-id on google-analytics](https://docs.microsoft.com/en-us/clarity/ga-integration#how-to-find-and-add-your-account-id-on-google-analytics)
 
-https://support.google.com/tagmanager/answer/6103696?hl=en
+[Tag manager](https://support.google.com/tagmanager/answer/6103696?hl=en)
 
-https://blog.hootsuite.com/how-to-set-up-google-analytics/
+[Set up google-analytics](https://blog.hootsuite.com/how-to-set-up-google-analytics/)
 
 
 ## Instructions 
