@@ -21,20 +21,16 @@
 
 ### Other Guides
 
-[How to find and add your account-id on google-analytics](https://docs.microsoft.com/en-us/clarity/ga-integration#how-to-find-and-add-your-account-id-on-google-analytics)
-
-[Tag manager](https://support.google.com/tagmanager/answer/6103696?hl=en)
-
-[Set up google-analytics](https://blog.hootsuite.com/how-to-set-up-google-analytics/)
+* [How to find and add your account-id on google-analytics](https://docs.microsoft.com/en-us/clarity/ga-integration#how-to-find-and-add-your-account-id-on-google-analytics)
+* [Tag manager](https://support.google.com/tagmanager/answer/6103696?hl=en)
+* [Set up google-analytics](https://blog.hootsuite.com/how-to-set-up-google-analytics/)
 
 
 ## Instructions 
 
 * Make Access the Data as a Team member (such that PMs and Leads can also access the data analytics) using the accessthedata.org email ID 
 
-(OR) 
-
-* Create the MS Clarity account for tracking using the accessthedata.org email ID 
+* (OR) Create the MS Clarity account for tracking using the accessthedata.org email ID 
 
 * For Clarity_Playback_URL, use the following information: 
 GA360_test 
