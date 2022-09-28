@@ -1,4 +1,3 @@
-
 # MS Clarity 101 
 
 * MS Clarity is a tool utilized to track behavioral data analytics on a digital product, including heat-mapping 
