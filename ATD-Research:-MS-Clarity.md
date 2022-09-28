@@ -2,13 +2,9 @@
 # ATD Research: MS Clarity 101 
 
 
-***
-
 * Here are the links and resources that will assist in setting-up MS Clarity for digital products (websites/apps). 
 * MS Clarity is a tool utilized to track behavioral data analytics on a digital product, including heat-mapping 
 
-
-***
 
 ## Guides for MS Clarity Integration
 
