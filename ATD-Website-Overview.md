@@ -19,19 +19,19 @@
 * Join the ATD Team - match theme of finalized pages; made more attractive (maybe using graphics)
 * Join the Science Community
 
+# **UX Writing resources:**
+* Brand voice chart: https://docs.google.com/document/d/1f1WgIvEZzmxIosjiMT7OHCF7ANOw6IQ5wo-gBfCSkjU/edit
+* Brand voice examples: https://docs.google.com/presentation/d/19PzFZeXkp7jeL8SVWPPfLZBiFkSEle5ykI9AZBn2sVs/edit
+* Glossary of terms: https://docs.google.com/document/d/1D1UZvIPaN2UlQbezxVlBv2EY34FburAguWZTs4l4x5w/edit?skip_itp2_check=true#heading=h.zhzdncpseyfb
+* Brand voice tone: https://docs.google.com/document/d/1KcGc7irajdTEVOeq7difE3mXtrl-AwDGwMUSkjFEiys/edit?usp=sharing
+* UX Writing Google Drive folder: https://drive.google.com/drive/folders/1FEw4g-wnc2mjD8T9ol8XExjsm_6zAZTu?usp=sharing
+
 # **Finalized assets**
 * Logo: https://github.com/hackforla/access-the-data/issues/52
 * Carousel: https://github.com/hackforla/access-the-data/issues/96
 * Header and Footer: https://github.com/hackforla/access-the-data/issues/119
 * Test Fields: https://github.com/hackforla/access-the-data/issues/123
 * Spacing: https://github.com/hackforla/access-the-data/issues/124
-
-# **UX Writing resources**
-* Brand voice chart: https://docs.google.com/document/d/1f1WgIvEZzmxIosjiMT7OHCF7ANOw6IQ5wo-gBfCSkjU/edit
-* Brand voice examples: https://docs.google.com/presentation/d/19PzFZeXkp7jeL8SVWPPfLZBiFkSEle5ykI9AZBn2sVs/edit
-* Glossary of terms: https://docs.google.com/document/d/1D1UZvIPaN2UlQbezxVlBv2EY34FburAguWZTs4l4x5w/edit?skip_itp2_check=true#heading=h.zhzdncpseyfb
-* Brand voice tone: https://docs.google.com/document/d/1KcGc7irajdTEVOeq7difE3mXtrl-AwDGwMUSkjFEiys/edit?usp=sharing
-* UX Writing Google Drive folder: https://drive.google.com/drive/folders/1FEw4g-wnc2mjD8T9ol8XExjsm_6zAZTu?usp=sharing
 
 # **Ongoing Projects**
 * Reworking call to action buttons for accessibility standards
