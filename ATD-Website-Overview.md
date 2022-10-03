@@ -20,6 +20,7 @@
 * Join the Science Community
 
 # **UX Writing resources:**
+The below resources can assist the ATD team in developing consistent and accurate UX Writing
 * Brand voice chart: https://docs.google.com/document/d/1f1WgIvEZzmxIosjiMT7OHCF7ANOw6IQ5wo-gBfCSkjU/edit
 * Brand voice examples: https://docs.google.com/presentation/d/19PzFZeXkp7jeL8SVWPPfLZBiFkSEle5ykI9AZBn2sVs/edit
 * Glossary of terms: https://docs.google.com/document/d/1D1UZvIPaN2UlQbezxVlBv2EY34FburAguWZTs4l4x5w/edit?skip_itp2_check=true#heading=h.zhzdncpseyfb
