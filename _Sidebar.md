@@ -11,7 +11,7 @@
 ### Team Assets and Tools 
 - [Research](https://github.com/hackforla/access-the-data/wiki/Research-Guides)
 - Copy 
-- Design
+- [Design](https://github.com/hackforla/access-the-data/wiki/Design-Guides)
 - Development 
 - Product Management 
 
