@@ -14,7 +14,6 @@
 - Design
 - Development 
 - Product Management 
-- Research 
 
 ### Volunteer
 - [Join the ATD Team](Join-the-Access-the-Data-Team)
