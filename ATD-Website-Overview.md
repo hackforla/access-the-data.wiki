@@ -4,6 +4,8 @@
 * Place all work into the specific colored boxes labeled current.  
 
 # **Current Pages finalized:**
+[Figma for Desktop](https://www.figma.com/file/nS5IqnutUT2FuPwwJObHaY/Access-the-Data-Main-Figma?node-id=2%3A16) \
+[Figma for Mobile](https://www.figma.com/file/nS5IqnutUT2FuPwwJObHaY/Access-the-Data-Main-Figma?node-id=2%3A14)
 * Home
 * About 
 * Contact Us
@@ -14,7 +16,6 @@
 * Components (Figma page) - Carousel cards needs to be cleaned up and their text updated with what the previous UX writer created
 
 # **Pages that need to be completed:**
-* Data Novice
 * Data Pro
 * Join the ATD Team - match theme of finalized pages; made more attractive (maybe using graphics)
 * Join the Science Community
