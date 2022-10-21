@@ -17,10 +17,13 @@ Past [usability test](https://docs.google.com/spreadsheets/d/1LSn9gwVv1VDBNDIgep
 * need overlay of warning about leaving page for mobile 
 * make all pages consistent on page dimensions and color use 
 
-# **Reusable Components**
+# **Reusable components and how to use them**
 * Carousel and cards
 * header
 * footer
+* button
+* cards (home page)
+* text fields
 
 # **Pages that need to be completed:**
 * Data Pro
