@@ -7,4 +7,4 @@ At AtD we use Figma for our design work, as such it is essential to have a basic
 * Advantages of using components
 * How to add components in Figma
 
-Additionally, Figma themselves have a [Guide to Components in Figma](https://help.figma.com/hc/en-us/articles/360038662654-Guide-to-Components-in-Figma) that includes [video tutorials](https://www.youtube.com/playlist?list=PLXDU_eVOJTx5LSjOmeBYMuvaa4UayfMe4) in addition to written articles.
+Additionally, Figma themselves have a [Guide to Components in Figma](https://help.figma.com/hc/en-us/articles/360038662654-Guide-to-Components-in-Figma) that includes [video tutorials](https://www.youtube.com/playlist?list=PLXDU_eVOJTx5LSjOmeBYMuvaa4UayfMe4) to accompany the written articles.
