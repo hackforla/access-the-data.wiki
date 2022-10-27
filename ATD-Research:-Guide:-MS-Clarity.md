@@ -17,6 +17,7 @@
 * [How to find and add your account-id on google-analytics](https://docs.microsoft.com/en-us/clarity/ga-integration#how-to-find-and-add-your-account-id-on-google-analytics)
 * [Tag manager](https://support.google.com/tagmanager/answer/6103696?hl=en)
 * [Set up google-analytics](https://blog.hootsuite.com/how-to-set-up-google-analytics/)
+* [HOTJAR:Install the Tracking Code with Google Tag Manager](https://help.hotjar.com/hc/en-us/articles/115009499708-Google-Tag-Manager)
 
 
 ## Instructions 
