@@ -15,7 +15,7 @@ To support our best practices, it is essential to have a basic understanding of 
 
 Additionally, Figma themselves have a [Guide to Components in Figma](https://help.figma.com/hc/en-us/articles/360038662654-Guide-to-Components-in-Figma) that includes [video tutorials](https://www.youtube.com/playlist?list=PLXDU_eVOJTx5LSjOmeBYMuvaa4UayfMe4) to accompany the written articles.
 
-# Existing AtD Components
+# Existing AtD Components (Desktop and Mobile)
 * Header
 * Footer
 * Carousel
