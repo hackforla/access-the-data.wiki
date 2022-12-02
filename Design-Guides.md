@@ -1,5 +1,6 @@
 # Figma Best Practices
 * When editing components (buttons, header, footer, etc.), please change them in the components tab only.
+  * There isn't a robust way to find where a component is used, but the [Instance Finder](https://www.figma.com/community/plugin/741895659787979282/Instance-Finder) plugin has been recommended by many in the Figma community.
 * When prototyping new pages remember to use components from the components tab.
 * Place all work into the specific colored boxes labeled current.
 
