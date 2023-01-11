@@ -31,7 +31,7 @@ The goal of the unmoderated usability testing was to identify the user flows of 
 ### Synthesis (Miro or Figjam)
 
 ### Presentation of Findings
-[Process implemented for unmoderated usability testing (Demo Day presentation - September 28,2022)](https://drive.google.com/drive/u/1/folders/1QMJiAmHHnMddVgUpNiN-KPu7FZOXGEG3)
+[Process of unmoderated usability testing in CKAN websites (Demo Day presentation - September 28,2022)](https://drive.google.com/drive/u/1/folders/1QMJiAmHHnMddVgUpNiN-KPu7FZOXGEG3)
 
 ### Action Items Spreadsheet
 
