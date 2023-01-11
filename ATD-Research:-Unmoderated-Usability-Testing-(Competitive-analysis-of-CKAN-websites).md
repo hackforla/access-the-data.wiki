@@ -13,8 +13,8 @@ Completed
 
 ### 
 UX Researcher created guides/manuals with the research objective: 
-> How to track user engagement on websites and have written up guides on how to use and install certain free tools.
-> Create a continuous research loop and process to conduct unmoderated usability testing. A how-to guide/manual has been developed for this purpose
+> How to track user engagement on websites and guides on how to use and install certain free tools.
+> Created a continuous research loop and process to conduct unmoderated usability testing. A how-to guide/manual has been developed for this purpose
 - [Research Guides, MS Clarity](https://github.com/hackforla/access-the-data/wiki/ATD-Research:-Guide:-MS-Clarity)
 - [Research Guides, Google Analytics](https://github.com/hackforla/access-the-data/wiki/ATD-Research:-Guide:-Google-Analytics)
 - [Guide to conducting unmoderated usability testing](https://drive.google.com/drive/u/1/folders/104KQ5XHPpWXpDcGhwoMJFPwXOqlmUxOQ)
