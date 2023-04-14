@@ -14,6 +14,6 @@
 - Development 
 - [Product Management](https://github.com/hackforla/access-the-data/wiki/Product-Project-Management-Guide)
 
-### Volunteer
+### The Team
 - [Join the ATD Team](Join-the-Access-the-Data-Team)
 
