@@ -4,7 +4,7 @@
 - [Project Overview](Home)
 
 ### AtD Team
-- [Our Team](https://github.com/hackforla/access-the-data/wiki/The-Team)
+- [Our Team](https://github.com/hackforla/access-the-data/wiki/AtD-Team)
 - [Join the ATD Team](Join-the-Access-the-Data-Team)
 
 ### Products 
