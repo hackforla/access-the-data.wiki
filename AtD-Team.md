@@ -3,6 +3,7 @@
 #### AJ Price (xe/xem), Product Manager<br>
 GitHub: [@mxajprice](https://github.com/mxajPrice) <br>
 Slack: [@ajPrice](https://hackforla.slack.com/team/U02UZ5BK8UB)
+LinkedIn: https://www.linkedin.com/in/mxajprice/
  
 #### Cathy Cai (she/her), Product Manager
 GitHub: [@cathyyyyyyyy](https://github.com/Cathyyyyyyyy) <br>
