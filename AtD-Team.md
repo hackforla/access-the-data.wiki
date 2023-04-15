@@ -23,3 +23,51 @@ Slack: [@Leslie](https://hackforla.slack.com/team/U04960088CV)
 #### Judson Lester (he/him), Developer
 GitHub: [@nyarly](https://github.com/nyarly) <br>
 Slack: [@Judson](https://hackforla.slack.com/team/U9NFW84QK)
+
+
+***
+
+## Previous Contributors 
+Lucy Chang, Product Manager <br>
+Bailey Kong, Product Manager <br>
+Alyssa Bryant, Product Manager <br>
+Andrew Shum, UX Designer <br>
+Archana Mudiam, UX Designer <br>
+Assel Abilova, UX Designer <br>
+Aubrey Schiavone, UX Designer <br>
+Clarizza Mendoza, UX Designer <br>
+Derek Plemons, Developer <br>
+Eevin Jennings, UX Writer <br>
+Hannah Sangra, UX Researcher <br>
+Henry Wang, UX Designer <br>
+Jaisah Jaylo, UX Designer <br>
+Jeremy DeCarvalho, Data Architect <br>
+Joanna Pham, UX Designer <br>
+Joyce Yang, UX Researcher <br>
+Katelyn Nguyen, UX Designer <br>
+Kaylena Nguyen, Design Lead <br>
+Kevin Chu, Design Lead <br>
+Kimberly Tellez, UX Researcher <br>
+Louis Chan, UX Researcher <br>
+Malak Hmimy, Data Architect <br>
+Mano Sakayan, UX Researcher <br>
+Mariana Melo-Vega, Research Lead <br>
+Matt Kushin, UX Writer <br>
+Melissa Murphy, Research Lead <br>
+Miguel Hugo, UX Designer <br>
+Mike Morgan, Data Architect <br>
+Noor Grewal, Developer <br>
+Paul Bahle, UX Designer <br>
+Pazau Moua, UX Designer <br>
+Randy Rios, UX Designer <br>
+Richard Burck, UX Designer <br>
+Sara Brady, UX Researcher <br>
+Sarah Nooravi, Product Manager <br>
+Serdar Celebi, Data Architect <br>
+Sherelyn Saceda, UX Designer <br>
+Shika Zhou, Data Architect <br>
+Steffie Kim, UX Researcher <br>
+Tiffany Sie, UX Designer <br>
+Tracy Luu, UX Designer <br>
+Uju Oduah, UX Designer <br>
+Xinyue Zuo, UX Researcher <br>
