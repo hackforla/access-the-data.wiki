@@ -2,28 +2,28 @@
 
 #### AJ Price (xe/xem), Product Manager<br>
 GitHub: [@mxajprice](https://github.com/mxajPrice) <br>
-Slack: [@ajPrice](https://hackforla.slack.com/team/U02UZ5BK8UB)
+Slack: [@ajPrice](https://hackforla.slack.com/team/U02UZ5BK8UB) <br>
 LinkedIn: https://www.linkedin.com/in/mxajprice/
  
 #### Cathy Cai (she/her), Product Manager
 GitHub: [@cathyyyyyyyy](https://github.com/Cathyyyyyyyy) <br>
-Slack: [@Cathy Cai](https://hackforla.slack.com/team/U04TUV2FQCU)
+Slack: [@Cathy Cai](https://hackforla.slack.com/team/U04TUV2FQCU) <br>
 
 #### Aparna Gopal (she/her), UX Research
 GitHub: [@Aparna1Gopal](https://github.com/Aparna1Gopal) <br>
-Slack: [@Aparna Gopal](https://hackforla.slack.com/team/U0245UJP868)
+Slack: [@Aparna Gopal](https://hackforla.slack.com/team/U0245UJP868) <br>
 
 #### Deepa Mohan (she/her), UX Design
 GitHub: [@deepamohan22](https://github.com/deepamohan22) <br>
-Slack: [@Deepa Mohan](https://hackforla.slack.com/team/U033H9HT0P2)
+Slack: [@Deepa Mohan](https://hackforla.slack.com/team/U033H9HT0P2) <br>
 
 #### Leslie Luk (she/her), UX Writer
 GitHub: [@lesUXW](https://github.com/lesUXW) <br>
-Slack: [@Leslie](https://hackforla.slack.com/team/U04960088CV)
+Slack: [@Leslie](https://hackforla.slack.com/team/U04960088CV) <br>
 
 #### Judson Lester (he/him), Developer
 GitHub: [@nyarly](https://github.com/nyarly) <br>
-Slack: [@Judson](https://hackforla.slack.com/team/U9NFW84QK)
+Slack: [@Judson](https://hackforla.slack.com/team/U9NFW84QK) <br>
 
 
 ***
