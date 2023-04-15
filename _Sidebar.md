@@ -3,6 +3,10 @@
 ### About
 - [Project Overview](Home)
 
+### AtD Team
+- [Our Team](https://github.com/hackforla/access-the-data/wiki/The-Team)
+- [Join the ATD Team](Join-the-Access-the-Data-Team)
+
 ### Products 
 - [[Website|ATD Website Overview]] 
 - Data Catalog
@@ -14,6 +18,5 @@
 - Development 
 - [Product Management](https://github.com/hackforla/access-the-data/wiki/Product-Project-Management-Guide)
 
-### The Team
-- [Join the ATD Team](Join-the-Access-the-Data-Team)
+
 
