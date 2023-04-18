@@ -68,6 +68,7 @@ Serdar Celebi, Data Architect <br>
 Sherelyn Saceda, UX Designer <br>
 Shika Zhou, Data Architect <br>
 Steffie Kim, UX Researcher <br>
+Stephanie Cho, Data Architect <br>
 Tiffany Sie, UX Designer <br>
 Tracy Luu, UX Designer <br>
 Uju Oduah, UX Designer <br>
