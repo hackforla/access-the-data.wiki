@@ -25,6 +25,8 @@ Slack: [@Leslie](https://hackforla.slack.com/team/U04960088CV) <br>
 GitHub: [@nyarly](https://github.com/nyarly) <br>
 Slack: [@Judson](https://hackforla.slack.com/team/U9NFW84QK) <br>
 
+#### Tony Delgado (he/him), Developer
+GitHub: [@TonyDelgadoWillis](https://github.com/TonyDelgadoWillis) <br>
 
 ***
 
