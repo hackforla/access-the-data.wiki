@@ -7,7 +7,7 @@ This document has been written to help serve as a resource for PMs specifically 
 
 That being said, welcome!  And here’s what you need to know.
 
-1. MAIN DUTIES <br>
+1. [MAIN DUTIES](https://github.com/hackforla/access-the-data/wiki/PM-Guide#1-main-duties) <br>
    1.1 Managing Work <br>
    1.2 Project Planning <br>
    1.3 Managing Meetings <br>
@@ -21,7 +21,7 @@ At the time of this writing, the PMs meet every Monday at 5pm PT.  We try to kee
 
 The primary duties the PM team performs are:
 
-1.1 Managing Work <br>
+1.1 [Managing Work](https://github.com/hackforla/access-the-data/wiki/PM-Guide#11-managing-work) <br>
 1.2 Project Planning <br>
 1.3 Managing Meetings <br>
 1.4 Managing the Team <br>
