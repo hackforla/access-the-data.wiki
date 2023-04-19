@@ -113,10 +113,10 @@ If the issue is complete, leave a comment and CLOSE AS COMPLETED.
 If the issue is no longer needed, leave a comment why and CLOSE AS NOT PLANNED.
 
 ### 1.2 Project Planning
-1.2.1 [Onesheet / roadmapping](https://github.com/hackforla/access-the-data/wiki/PM-Guide#121-onesheet-/-roadmapping) <br>_
-1.2.2 [Running retrospectives](https://github.com/hackforla/access-the-data/wiki/PM-Guide#122-running-retrospectives) <br>_
-1.2.3 [Planning "sprints"](https://github.com/hackforla/access-the-data/wiki/PM-Guide#123-planning-"sprints") <br>_
-1.2.4 [Updating project information](https://github.com/hackforla/access-the-data/wiki/PM-Guide#124-updating-project-information) <br>_
+1.2.1 [Onesheet / roadmapping](https://github.com/hackforla/access-the-data/wiki/PM-Guide#121-onesheet-/-roadmapping) <br>
+1.2.2 [Running retrospectives](https://github.com/hackforla/access-the-data/wiki/PM-Guide#122-running-retrospectives) <br>
+1.2.3 [Planning "sprints"](https://github.com/hackforla/access-the-data/wiki/PM-Guide#123-planning-"sprints") <br>
+1.2.4 [Updating project information](https://github.com/hackforla/access-the-data/wiki/PM-Guide#124-updating-project-information) <br>
 
 #### 1.2.1 Onesheet / roadmapping
 
@@ -127,9 +127,9 @@ If the issue is no longer needed, leave a comment why and CLOSE AS NOT PLANNED.
 #### 1.2.4 Updating project information
 
 ### 1.3 Managing Meetings
-1.3.1 [Scheduling](https://github.com/hackforla/access-the-data/wiki/PM-Guide#131-scheduling) <br>_
-1.3.2 [Agendas](https://github.com/hackforla/access-the-data/wiki/PM-Guide#132-agendas) <br>_
-1.3.3 [Leading Meetings](https://github.com/hackforla/access-the-data/wiki/PM-Guide#133-leading-meetings) <br>_
+1.3.1 [Scheduling](https://github.com/hackforla/access-the-data/wiki/PM-Guide#131-scheduling) <br>
+1.3.2 [Agendas](https://github.com/hackforla/access-the-data/wiki/PM-Guide#132-agendas) <br>
+1.3.3 [Leading Meetings](https://github.com/hackforla/access-the-data/wiki/PM-Guide#133-leading-meetings) <br>
 
 #### 1.3.1 Scheduling
 
@@ -139,21 +139,21 @@ If the issue is no longer needed, leave a comment why and CLOSE AS NOT PLANNED.
 THIS SECTION IS STILL BEING WRITTEN
 
 ### 1.4 Managing the Team
-1.4.1 [Onboarding/offboarding](https://github.com/hackforla/access-the-data/wiki/PM-Guide#141-onboarding/offboarding) <br>_
-1.4.2 [Posting open positions](https://github.com/hackforla/access-the-data/wiki/PM-Guide#142-posting-open-positions) <br>_
+1.4.1 [Onboarding/offboarding](https://github.com/hackforla/access-the-data/wiki/PM-Guide#141-onboarding/offboarding) <br>
+1.4.2 [Posting open positions](https://github.com/hackforla/access-the-data/wiki/PM-Guide#142-posting-open-positions) <br>
 
 #### 1.4.1 Onboarding/offboarding
 _This section is still being written, but you can find the onboarding/offboarding template issue [here](https://github.com/hackforla/access-the-data/issues/130)._
 #### 1.4.2 Posting open positions
-_This section is still being written, but here are the open position boards you can post to:_
-_[UX/UI Design](https://github.com/hackforla/UI-UX/projects/3)_
-_[UX/UI Research](https://github.com/hackforla/UI-UX/projects/2)_
-_[UX/UI Writing](https://github.com/hackforla/UI-UX/projects/7)_
-_[Product Management](https://github.com/hackforla/product-management/projects/8)_
-_[Ops](https://github.com/hackforla/ops/projects/1)_
-_[Marketing](https://github.com/hackforla/marketing/projects/4)_
-_[Data Science](https://github.com/hackforla/data-science/projects/2)_
-_[Engineering](https://github.com/hackforla/engineering/projects/2)_
+_This section is still being written, but here are the open position boards you can post to:_ <br>
+_[UX/UI Design](https://github.com/hackforla/UI-UX/projects/3)_ <br>
+_[UX/UI Research](https://github.com/hackforla/UI-UX/projects/2)_ <br>
+_[UX/UI Writing](https://github.com/hackforla/UI-UX/projects/7)_ <br>
+_[Product Management](https://github.com/hackforla/product-management/projects/8)_ <br>
+_[Ops](https://github.com/hackforla/ops/projects/1)_ <br>
+_[Marketing](https://github.com/hackforla/marketing/projects/4)_ <br>
+_[Data Science](https://github.com/hackforla/data-science/projects/2)_ <br>
+_[Engineering](https://github.com/hackforla/engineering/projects/2)_ <br>
 
 ## 2. TEAM LAYOUT
 
