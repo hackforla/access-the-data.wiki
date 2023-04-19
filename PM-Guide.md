@@ -98,7 +98,20 @@ Once you have given your issue a descriptive title and filled in the information
 
 Don’t worry about milestones right now, we are not using them for the project MVP as we are still in an exploratory space.
 
+
 #### 1.1.3 Closing Issues
+There are two main reasons to close an issue:
+It is complete
+It is no longer work that needs to be done
+
+When either happens, we need to close the issue.  Only repo admins and issue creators are permitted to close an issue on GitHub.  Admin access is given to PMs and leads.  At the end of every issue there is a comment box with a Close issue button and a little dropdown of close options.
+
+<img width="876" alt="Screen Shot 2023-04-19 at 16 35 24" src="https://user-images.githubusercontent.com/98370780/233221724-130762d7-aeb3-4b57-b5ec-accfbc0f31ab.png">
+
+If the issue is complete, leave a comment and CLOSE AS COMPLETED.
+
+If the issue is no longer needed, leave a comment why and CLOSE AS NOT PLANNED.
+
 
 ## 2. TEAM LAYOUT
 
