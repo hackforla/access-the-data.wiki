@@ -27,7 +27,7 @@ The primary duties the PM team performs are:
 1.4 Managing the Team <br>
 
 ### 1.1 Managing Work
-_1.1.1 GitHub and the Kanban Board <br>_
+_1.1.1 [GitHub and the Kanban Board](https://github.com/hackforla/access-the-data/wiki/PM-Guide#111-github-and-the-kanban-board) <br>_
 _1.1.2 Creating issues <br>_
 _1.1.3 Closing Issues <br>_
 
