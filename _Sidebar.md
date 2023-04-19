@@ -16,7 +16,7 @@
 - [Copy](https://github.com/hackforla/access-the-data/wiki/Copy-Guide) 
 - [Design](https://github.com/hackforla/access-the-data/wiki/Design-Guides)
 - Development 
-- [Product Management](https://github.com/hackforla/access-the-data/wiki/Product-Project-Management-Guide)
+- [PM Guide](https://github.com/hackforla/access-the-data/wiki/PM-Guide#111-github-and-the-kanban-board)
 
 
 
