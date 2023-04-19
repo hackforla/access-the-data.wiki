@@ -8,33 +8,33 @@ This document has been written to help serve as a resource for PMs specifically 
 That being said, welcome!  And here’s what you need to know.
 
 1. [MAIN DUTIES](https://github.com/hackforla/access-the-data/wiki/PM-Guide#1-main-duties) <br>
-   1.1 Managing Work <br>
-   1.2 Project Planning <br>
-   1.3 Managing Meetings <br>
-   1.4 Managing the Team <br>
-2. TEAM LAYOUT
-3. TOOLS
-4. RESOURCES
+   1.1 [Managing Work](https://github.com/hackforla/access-the-data/wiki/PM-Guide#11-managing-work) <br>
+   1.2 [Project Planning](https://github.com/hackforla/access-the-data/wiki/PM-Guide#12-project-planning) <br>
+   1.3 [Managing Meetings](https://github.com/hackforla/access-the-data/wiki/PM-Guide#13-managing-meetings) <br>
+   1.4 [Managing the Team](https://github.com/hackforla/access-the-data/wiki/PM-Guide#14-managing-the-team) <br>
+2. [TEAM LAYOUT](https://github.com/hackforla/access-the-data/wiki/PM-Guide#2-team-layout)
+3. [TOOLS](https://github.com/hackforla/access-the-data/wiki/PM-Guide#3-tools)
+4. [RESOURCES](https://github.com/hackforla/access-the-data/wiki/PM-Guide#4-resources)
 
 ## 1. MAIN DUTIES
 At the time of this writing, the PMs meet every Monday at 5pm PT.  We try to keep meetings to 50 minutes or less.  The agenda for these meetings can be found [here](https://github.com/hackforla/access-the-data/issues/258).
 
 The primary duties the PM team performs are:
 
-1.1 [Managing Work](https://github.com/hackforla/access-the-data/wiki/PM-Guide#11-managing-work) <br>
-1.2 Project Planning <br>
-1.3 Managing Meetings <br>
-1.4 Managing the Team <br>
+   1.1 [Managing Work](https://github.com/hackforla/access-the-data/wiki/PM-Guide#11-managing-work) <br>
+   1.2 [Project Planning](https://github.com/hackforla/access-the-data/wiki/PM-Guide#12-project-planning) <br>
+   1.3 [Managing Meetings](https://github.com/hackforla/access-the-data/wiki/PM-Guide#13-managing-meetings) <br>
+   1.4 [Managing the Team](https://github.com/hackforla/access-the-data/wiki/PM-Guide#14-managing-the-team) <br>
 
 ### 1.1 Managing Work
 _1.1.1 [GitHub and the Kanban Board](https://github.com/hackforla/access-the-data/wiki/PM-Guide#111-github-and-the-kanban-board) <br>_
-_1.1.2 Creating issues <br>_
-_1.1.3 Closing Issues <br>_
+_1.1.2 [Creating issues](https://github.com/hackforla/access-the-data/wiki/PM-Guide#112-creating-issues) <br>_
+_1.1.3 [Closing Issues](https://github.com/hackforla/access-the-data/wiki/PM-Guide#113-closing-issues) <br>_
 
 #### 1.1.1 GitHub and the Kanban board
 Every project at Hack for LA is managed on GitHub.  GitHub is a software development platform.  Users can set up a working environment, called a Repository, or Repo for short, where they can post the code they are developing for a program.  Other programmers can view their code and make comments or even make adjustments or contributions to their code.
 
-Developers are not the only people who can use GitHub, though.  GitHub also offers a project board function, also called a kanban.  In its simplest form, a kanban is a layout of all work that needs to be done, that is currently being worked on, and that is complete.  Here is what a very basic kanban looks like:
+Developers are not the only people who can use GitHub, though.  GitHub also offers a project board function, also called a kanban.  In its simplest form, a Kanban is a layout of all work that needs to be done, that is currently being worked on, and that is complete.  Here is what a very basic Kanban looks like:
 
 <img width="1217" alt="Screen Shot 2023-04-19 at 16 09 05" src="https://user-images.githubusercontent.com/98370780/233218620-897698a0-12cf-4012-bff6-3cda4ae8be2b.png">
 
@@ -65,3 +65,15 @@ When an issue has been completed, the PM will make a note at the bottom of the i
 If an issue requires that another issue be complete before work can start, those prior issues are considered dependencies.  When an issue is waiting on dependencies to be complete, the issue goes into the Ice Box column.
 
 For a more in-depth information check out the (draft) [Hack for LA Kanban guide](https://docs.google.com/document/d/11Fe7mNdmPBP5bD_yLJ1C0_I1TmoK47AuHHrdhdDyWCs/edit#heading=h.ixgh0sbwabmt).
+
+#### 1.1.2 Creating Issues
+
+#### 1.1.3 Closing Issues
+
+## 2. TEAM LAYOUT
+
+
+## 3. TOOLS
+
+
+## 4. RESOURCES
