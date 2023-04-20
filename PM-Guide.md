@@ -148,7 +148,9 @@ If the issue is no longer needed, leave a comment why and CLOSE AS NOT PLANNED.
 
 
 <br>
+
 #### 1.2.1 Onesheet / roadmapping
+
 A roadmap is a document that outlines, generally, when certain milestones of a project are going to be.  What this looks like will be different anywhere you go, and require regular maintenance.  However, no one is at Hack for LA full-time so we use a much more simple tool: a one sheet.  Here is the [2023 semester one AtD one sheet](https://drive.google.com/drive/u/0/folders/1vvPi-4H6GwmsyLZIRyqW9PdHtiNqpqoa) as an example.
 
 As you can see, it includes:
@@ -239,7 +241,9 @@ One sheets (every six months)
 
 
 <br>
+
 #### 1.3.1 Scheduling
+
 **Logging into [accessthedata@hackforla.org](mailto:accessthedata@hackforla.org)**
 
 To access the calendar you will need to log into the [accessthedata@hackforla.org](mailto:accessthedata@hackforla.org) Google account.  To log in you will first need to log into [1Password](https://1password.com/) to get the credentials to log into the AtD Google account.  There, you will find the username, password, and authentication code.  All accounts at HfLA use two factor authorization and the code to get into the account changes every 30 seconds.  It looks like this:
@@ -304,7 +308,9 @@ _This section is still being written_
 
 
 <br>
+
 #### 1.4.1 Onboarding/offboarding
+
 _This section is still being written, but you can find the onboarding/offboarding template issue [here](https://github.com/hackforla/access-the-data/issues/130)._
 
 
