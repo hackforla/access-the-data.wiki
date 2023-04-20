@@ -16,6 +16,10 @@ That being said, welcome!  And here’s what you need to know.
 3. [TOOLS](https://github.com/hackforla/access-the-data/wiki/PM-Guide#3-tools)
 4. [RESOURCES](https://github.com/hackforla/access-the-data/wiki/PM-Guide#4-resources)
 
+
+
+
+<br><br><br>
 ## 1. MAIN DUTIES
 At the time of this writing, the PMs meet every Monday at 5pm PT.  We try to keep meetings to 50 minutes or less.  The agenda for these meetings can be found [here](https://github.com/hackforla/access-the-data/issues/258).
 
@@ -29,7 +33,7 @@ The primary duties the PM team performs are:
 
 
 
-
+<br><br>
 ### 1.1 Managing Work
    _1.1.1 [GitHub and the Kanban Board](https://github.com/hackforla/access-the-data/wiki/PM-Guide#111-github-and-the-kanban-board) <br>_
    _1.1.2 [Creating issues](https://github.com/hackforla/access-the-data/wiki/PM-Guide#112-creating-issues) <br>_
@@ -38,7 +42,7 @@ The primary duties the PM team performs are:
 
 
 
-
+<br>
 #### 1.1.1 GitHub and the Kanban board
 Every project at Hack for LA is managed on **GitHub**.  GitHub is a software development platform.  Users can set up a working environment, called a **Repository**, or **Repo** for short, where they can post the code they are developing for a program.  Other programmers can view their code and make comments or even make adjustments or contributions to their code.
 
@@ -77,7 +81,7 @@ For a more in-depth information check out the (draft) [Hack for LA Kanban guide]
 
 
 
-
+<br><br>
 #### 1.1.2 Creating Issues
 There are a couple different ways to create an issue in GitHub.  
 
@@ -114,7 +118,7 @@ Don’t worry about milestones right now, we are not using them for the project 
 
 
 
-
+<br><br>
 #### 1.1.3 Closing Issues
 There are two main reasons to close an issue:
 * It is complete
@@ -131,17 +135,17 @@ If the issue is no longer needed, leave a comment why and CLOSE AS NOT PLANNED.
 
 
 
-
+<br><br>
 ### 1.2 Project Planning
-   1.2.1 [Onesheet / roadmapping](https://github.com/hackforla/access-the-data/wiki/PM-Guide#121-onesheet-/-roadmapping) <br>
-   1.2.2 [Running retrospectives](https://github.com/hackforla/access-the-data/wiki/PM-Guide#122-running-retrospectives) <br>
-   1.2.3 [Planning "sprints"](https://github.com/hackforla/access-the-data/wiki/PM-Guide#123-planning-"sprints") <br>
-   1.2.4 [Updating project information](https://github.com/hackforla/access-the-data/wiki/PM-Guide#124-updating-project-information) <br>
+   _1.2.1 [Onesheet / roadmapping](https://github.com/hackforla/access-the-data/wiki/PM-Guide#121-onesheet-/-roadmapping) <br>_
+   _1.2.2 [Running retrospectives](https://github.com/hackforla/access-the-data/wiki/PM-Guide#122-running-retrospectives) <br>_
+   _1.2.3 [Planning "sprints"](https://github.com/hackforla/access-the-data/wiki/PM-Guide#123-planning-"sprints") <br>_
+   _1.2.4 [Updating project information](https://github.com/hackforla/access-the-data/wiki/PM-Guide#124-updating-project-information) <br>_
 
 
 
 
-
+<br>
 #### 1.2.1 Onesheet / roadmapping
 A roadmap is a document that outlines, generally, when certain milestones of a project are going to be.  What this looks like will be different anywhere you go, and require regular maintenance.  However, no one is at Hack for LA full-time so we use a much more simple tool: a one sheet.  Here is the [2023 semester one AtD one sheet](https://drive.google.com/drive/u/0/folders/1vvPi-4H6GwmsyLZIRyqW9PdHtiNqpqoa) as an example.
 
@@ -160,7 +164,7 @@ This little bullet point list is our roadmap, and it outlines our plans for the 
 
 
 
-
+<br><br>
 #### 1.2.2 Running retrospectives
 The first week of each month at Hack for LA is Planning Week.  During planning week, Hack for LA does not conduct regular Community of Practice meetings, and projects do not hold their normal weekly meetings.  What we do instead is run a **retrospective**.  A retrospective is a team exercise where we evaluate how the project is going and what changes need to be made.  
 
@@ -193,7 +197,7 @@ After the meeting be sure to save and follow-up on any notes and action items.
 
 
 
-
+<br><br>
 #### 1.2.3 Planning "sprints"
 Out in the world, you have probably heard of the term “sprints” in regards to the Scrum method of project management.  Oftentimes, a sprint is a measurement of 1-4 weeks of work.  Because we are working with volunteers it is hard to maintain that level of consistency.  After all, most volunteers are working about 6 hours a week, including meetings.  So a sprint setup is not super helpful.  When people volunteer at the kitchen, they just want you to give them an apron and a ladle.  So our planning needs to be about making aprons and ladles.
 
@@ -202,7 +206,7 @@ Every Wednesday when we meet, we look at the current issues, discuss where we ar
 
 
 
-
+<br><br>
 #### 1.2.4 Updating project information
 One of the most important tasks of the PM is to make sure that project information is up to date wherever it is published and well communicated.  Here is the normal maintenance plan:
 
@@ -224,14 +228,15 @@ One sheets (every six months)
 
 
 
+<br><br>
 ### 1.3 Managing Meetings
-1.3.1 [Scheduling](https://github.com/hackforla/access-the-data/wiki/PM-Guide#131-scheduling) <br>
-1.3.2 [Agendas](https://github.com/hackforla/access-the-data/wiki/PM-Guide#132-agendas) <br>
-1.3.3 [Leading Meetings](https://github.com/hackforla/access-the-data/wiki/PM-Guide#133-leading-meetings) <br>
+   _1.3.1 [Scheduling](https://github.com/hackforla/access-the-data/wiki/PM-Guide#131-scheduling) <br>_
+   _1.3.2 [Agendas](https://github.com/hackforla/access-the-data/wiki/PM-Guide#132-agendas) <br>_
+   _1.3.3 [Leading Meetings](https://github.com/hackforla/access-the-data/wiki/PM-Guide#133-leading-meetings) <br>_
 
 
 
-
+<br>
 #### 1.3.1 Scheduling
 **Logging into [accessthedata@hackforla.org](mailto:accessthedata@hackforla.org)**
 
@@ -271,6 +276,7 @@ Recurring meetings are a bit more involved, so I will list out steps for this:
 
 
 
+<br><br>
 #### 1.3.2 Agendas
 All agendas are kept as issues on GitHub on the AtD Project Management Kanban.  Navigation is GitHub > Projects > ATD Project Management > On-Going items.  You can look at either the [PM](https://github.com/hackforla/access-the-data/issues/258) or [All Team](https://github.com/hackforla/access-the-data/issues/259) agendas to see how agendas are structured.  If there is a meeting with the whole team, it gets put under onto the All Team agenda, be it a retrospective or demo day or regular weekly meeting.
 
@@ -280,28 +286,28 @@ Some good hygiene tips for creating agenda issues is to add an “agenda” labe
 
 
 
-
+<br><br>
 #### 1.3.3 Leading Meetings
 _This section is still being written_
 
 
 
 
-
+<br><br>
 ### 1.4 Managing the Team
-1.4.1 [Onboarding/offboarding](https://github.com/hackforla/access-the-data/wiki/PM-Guide#141-onboarding/offboarding) <br>
-1.4.2 [Posting open positions](https://github.com/hackforla/access-the-data/wiki/PM-Guide#142-posting-open-positions) <br>
+   _1.4.1 [Onboarding/offboarding](https://github.com/hackforla/access-the-data/wiki/PM-Guide#141-onboarding/offboarding) <br>_
+   _1.4.2 [Posting open positions](https://github.com/hackforla/access-the-data/wiki/PM-Guide#142-posting-open-positions) <br>_
 
 
 
 
-
+<br>
 #### 1.4.1 Onboarding/offboarding
 _This section is still being written, but you can find the onboarding/offboarding template issue [here](https://github.com/hackforla/access-the-data/issues/130)._
 
 
 
-
+<br><br>
 #### 1.4.2 Posting open positions
 _This section is still being written, but here are the open position boards you can post to:_ <br>
 _[UX/UI Design](https://github.com/hackforla/UI-UX/projects/3)_ <br>
@@ -313,11 +319,19 @@ _[Marketing](https://github.com/hackforla/marketing/projects/4)_ <br>
 _[Data Science](https://github.com/hackforla/data-science/projects/2)_ <br>
 _[Engineering](https://github.com/hackforla/engineering/projects/2)_ <br>
 
+
+
+
+<br><br><br>
 ## 2. TEAM LAYOUT
 This is how the Access the Data team is structured.  This diagram is what the team looks like when we are “scaled up” with a larger team.  As of writing this, we only have one person serving each function, so there is no one working under a lead.
 
 <img width="1044" alt="Screen Shot 2023-04-19 at 21 55 31" src="https://user-images.githubusercontent.com/98370780/233262035-21e31eb1-f5bb-4bfa-a51c-41055cfa24c6.png">
 
+
+
+
+<br><br><br>
 ## 3. TOOLS
 Project Management:
 * GitHub
@@ -339,6 +353,9 @@ Design:
 * Figma
 
 
+
+
+<br><br><br>
 ## 4. RESOURCES
 * [PM Community of Practice](https://github.com/hackforla/product-management)
 * [Guides Tracker](https://github.com/hackforla/product-management/issues/128)
