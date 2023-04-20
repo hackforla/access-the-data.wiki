@@ -43,6 +43,7 @@ The primary duties the PM team performs are:
 
 
 <br>
+
 #### 1.1.1 GitHub and the Kanban board
 
 Every project at Hack for LA is managed on **GitHub**.  GitHub is a software development platform.  Users can set up a working environment, called a **Repository**, or **Repo** for short, where they can post the code they are developing for a program.  Other programmers can view their code and make comments or even make adjustments or contributions to their code.
