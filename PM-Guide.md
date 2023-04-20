@@ -199,7 +199,7 @@ One sheets (every six months)
    * Need to create a ticket with VRMS 
 * [AtD Wiki](https://github.com/hackforla/access-the-data/wiki#read-about-our-project)
 
-<span id="meeting-times">Meeting times</span> (whenever there are changes to recurring meetings
+<a id="meeting-times">Meeting times</a> whenever there are changes to recurring meetings
 * In the calendar (duh)
 * [Website Kanban](https://github.com/hackforla/access-the-data/projects/6#card-87924415)
 * [AtD project page](https://www.hackforla.org/projects/access-the-data)
