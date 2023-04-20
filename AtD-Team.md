@@ -29,6 +29,7 @@ Slack: [@Judson](https://hackforla.slack.com/team/U9NFW84QK) <br>
 
 ### Tony Delgado (he/him), Developer
 GitHub: [@TonyDelgadoWillis](https://github.com/TonyDelgadoWillis) <br>
+Slack: [@TonyDW](https://hackforla.slack.com/team/U05422GPUQ2) <br>
 
 ***
 
