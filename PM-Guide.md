@@ -258,20 +258,36 @@ Recurring meetings are a bit more involved, so I will list out steps for this:
 
 
 #### 1.3.2 Agendas
+All agendas are kept as issues on GitHub on the AtD Project Management Kanban.  Navigation is GitHub > Projects > ATD Project Management > On-Going items.  You can look at either the [PM](https://github.com/hackforla/access-the-data/issues/258) or [All Team](https://github.com/hackforla/access-the-data/issues/259) agendas to see how agendas are structured.  If there is a meeting with the whole team, it gets put under onto the All Team agenda, be it a retrospective or demo day or regular weekly meeting.
 
+Please look to these as templates if you need to start another agenda issue.  A new issue should be made if it is a meeting for a different team or if it is a new year.  At the beginning of the year it is a good idea to start a new issue for the team meetings as they can get quite lengthy.
+
+Some good hygiene tips for creating agenda issues is to add an “agenda” label and to add a link at the top of the issue to the most recent agenda.
 
 
 
 
 #### 1.3.3 Leading Meetings
-THIS SECTION IS STILL BEING WRITTEN
+_This section is still being written_
+
+
+
+
 
 ### 1.4 Managing the Team
 1.4.1 [Onboarding/offboarding](https://github.com/hackforla/access-the-data/wiki/PM-Guide#141-onboarding/offboarding) <br>
 1.4.2 [Posting open positions](https://github.com/hackforla/access-the-data/wiki/PM-Guide#142-posting-open-positions) <br>
 
+
+
+
+
 #### 1.4.1 Onboarding/offboarding
 _This section is still being written, but you can find the onboarding/offboarding template issue [here](https://github.com/hackforla/access-the-data/issues/130)._
+
+
+
+
 #### 1.4.2 Posting open positions
 _This section is still being written, but here are the open position boards you can post to:_ <br>
 _[UX/UI Design](https://github.com/hackforla/UI-UX/projects/3)_ <br>
@@ -284,9 +300,34 @@ _[Data Science](https://github.com/hackforla/data-science/projects/2)_ <br>
 _[Engineering](https://github.com/hackforla/engineering/projects/2)_ <br>
 
 ## 2. TEAM LAYOUT
+This is how the Access the Data team is structured.  This diagram is what the team looks like when we are “scaled up” with a larger team.  As of writing this, we only have one person serving each function, so there is no one working under a lead.
 
+<img width="1044" alt="Screen Shot 2023-04-19 at 21 55 31" src="https://user-images.githubusercontent.com/98370780/233262035-21e31eb1-f5bb-4bfa-a51c-41055cfa24c6.png">
 
 ## 3. TOOLS
+Project Management:
+* GitHub
+* 1 Password
+
+Communications:
+* Slack
+* Google Meet
+
+Documentation:
+* Google Drive
+* GitHub Wiki
+
+Meetings:
+* Zoom
+* Google Jamboard
+
+Design:
+* Figma
 
 
 ## 4. RESOURCES
+* [PM Community of Practice](https://github.com/hackforla/product-management)
+* [Guides Tracker](https://github.com/hackforla/product-management/issues/128)
+* [Onesheet Tracker](https://github.com/hackforla/product-management/issues/3)
+* [Glossary](https://docs.google.com/document/d/1wYw4B7-RaY5wkGCJr9HijUP1b6pEUZO2_qbXF8Bj6DE/edit)
+* [GitHub Flavored Markdown](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax)
