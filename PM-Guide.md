@@ -27,9 +27,9 @@ The primary duties the PM team performs are:
    1.4 [Managing the Team](https://github.com/hackforla/access-the-data/wiki/PM-Guide#14-managing-the-team) <br>
 
 ### 1.1 Managing Work
-_1.1.1 [GitHub and the Kanban Board](https://github.com/hackforla/access-the-data/wiki/PM-Guide#111-github-and-the-kanban-board) <br>_
-_1.1.2 [Creating issues](https://github.com/hackforla/access-the-data/wiki/PM-Guide#112-creating-issues) <br>_
-_1.1.3 [Closing Issues](https://github.com/hackforla/access-the-data/wiki/PM-Guide#113-closing-issues) <br>_
+   _1.1.1 [GitHub and the Kanban Board](https://github.com/hackforla/access-the-data/wiki/PM-Guide#111-github-and-the-kanban-board) <br>_
+   _1.1.2 [Creating issues](https://github.com/hackforla/access-the-data/wiki/PM-Guide#112-creating-issues) <br>_
+   _1.1.3 [Closing Issues](https://github.com/hackforla/access-the-data/wiki/PM-Guide#113-closing-issues) <br>_
 
 #### 1.1.1 GitHub and the Kanban board
 Every project at Hack for LA is managed on GitHub.  GitHub is a software development platform.  Users can set up a working environment, called a Repository, or Repo for short, where they can post the code they are developing for a program.  Other programmers can view their code and make comments or even make adjustments or contributions to their code.
@@ -99,10 +99,12 @@ Once you have given your issue a descriptive title and filled in the information
 Don’t worry about milestones right now, we are not using them for the project MVP as we are still in an exploratory space.
 
 
+
+
 #### 1.1.3 Closing Issues
 There are two main reasons to close an issue:
-It is complete
-It is no longer work that needs to be done
+* It is complete
+* It is no longer work that needs to be done
 
 When either happens, we need to close the issue.  Only repo admins and issue creators are permitted to close an issue on GitHub.  Admin access is given to PMs and leads.  At the end of every issue there is a comment box with a Close issue button and a little dropdown of close options.
 
@@ -112,28 +114,154 @@ If the issue is complete, leave a comment and CLOSE AS COMPLETED.
 
 If the issue is no longer needed, leave a comment why and CLOSE AS NOT PLANNED.
 
+
+
+
+
 ### 1.2 Project Planning
-1.2.1 [Onesheet / roadmapping](https://github.com/hackforla/access-the-data/wiki/PM-Guide#121-onesheet-/-roadmapping) <br>
-1.2.2 [Running retrospectives](https://github.com/hackforla/access-the-data/wiki/PM-Guide#122-running-retrospectives) <br>
-1.2.3 [Planning "sprints"](https://github.com/hackforla/access-the-data/wiki/PM-Guide#123-planning-"sprints") <br>
-1.2.4 [Updating project information](https://github.com/hackforla/access-the-data/wiki/PM-Guide#124-updating-project-information) <br>
+   1.2.1 [Onesheet / roadmapping](https://github.com/hackforla/access-the-data/wiki/PM-Guide#121-onesheet-/-roadmapping) <br>
+   1.2.2 [Running retrospectives](https://github.com/hackforla/access-the-data/wiki/PM-Guide#122-running-retrospectives) <br>
+   1.2.3 [Planning "sprints"](https://github.com/hackforla/access-the-data/wiki/PM-Guide#123-planning-"sprints") <br>
+   1.2.4 [Updating project information](https://github.com/hackforla/access-the-data/wiki/PM-Guide#124-updating-project-information) <br>
+
+
+
+
 
 #### 1.2.1 Onesheet / roadmapping
+A roadmap is a document that outlines, generally, when certain milestones of a project are going to be.  What this looks like will be different anywhere you go, and require regular maintenance.  However, no one is at Hack for LA full-time so we use a much more simple tool: a one sheet.  Here is the [2023 semester one AtD one sheet](https://drive.google.com/drive/u/0/folders/1vvPi-4H6GwmsyLZIRyqW9PdHtiNqpqoa) as an example.
+
+As you can see, it includes:
+* the logo
+* website address (which as of writing this is our GitHub README)
+* project overview
+* MVP milestones (I know, I said we are not using milestones but these are very abstract)
+* Six-month roadmap
+
+This little bullet point list is our roadmap, and it outlines our plans for the semester and needs to be updated every six months.  Every January and July, we need to 
+1. Update these goals in [AtD Google Drive](https://drive.google.com/drive/u/0/folders/1vvPi-4H6GwmsyLZIRyqW9PdHtiNqpqoa) 
+1. Replace the old one sheet for the new one on the [Hack for LA product one master list](https://github.com/hackforla/product-management/tree/master/project-one-sheets)
+1. Update the [AtD project page](https://www.hackforla.org/projects/access-the-data) by creating a [ticket for VRMS](https://www.vrms.io/login)
+
+
+
+
 
 #### 1.2.2 Running retrospectives
+The first week of each month at Hack for LA is Planning Week.  During planning week, Hack for LA does not conduct regular Community of Practice meetings, and projects do not hold their normal weekly meetings.  What we do instead is run a **retrospective**.  A retrospective is a team exercise where we evaluate how the project is going and what changes need to be made.  
+
+A popular format for retrospectives is START, STOP, CONTINUE.  This is the format we use (but it doesn’t always have to be) and we run the exercise on a Google Jamboard.  It looks like this:
+
+<img width="759" alt="Screen Shot 2023-04-19 at 21 30 09" src="https://user-images.githubusercontent.com/98370780/233258549-003577b7-9d2e-4fe8-b590-80f4690cded4.png">
+
+This template can be found [here](https://jamboard.google.com/d/1QP9d60DOsMU85t0KR7pkSRlnJy3aPMKchFkr9pIgxAI/viewer?f=0).  An example of a filled-out exercise can be found [here](https://jamboard.google.com/d/1yZba6ETBPBxBMW02lp6vEgZP1x75vJfWRWUzD8jXVPQ/viewer).
+
+The Jamboard allows everyone to edit the board at once with the tools listed on the left.  Feel free to play around with these if you are unfamiliar with Jamboard, but the only ones needed for the retrospective exercise is ‘sticky note’ and ’pen’.
+
+_Note: We’ve tried using the Zoom whiteboard but there seems to be technical issues that pop up for different Operating System users, so we stick to Jamboard._
+
+Before the meeting, make sure you
+1. Let the team know the regular meeting will be a retrospective exercise.
+1. Create a copy of the template and label it with the date of the exercise.
+1. Include a link to the jamboard in the agenda.
+
+[Here](https://github.com/hackforla/access-the-data/issues/259#issuecomment-1496694941) is an example of what the agenda for a retrospective exercise looks like.
+
+At the meeting, you want to 
+1. Briefly remind everyone what the semester goals are (from the One Sheet).
+1. Send a link in the chat to the jamboard so everyone is looking at it at the same time.
+1. Ask everyone to spend a few moments filling out sticky notes of thoughts they have on new things we need to try doing under START, things that are not working under STOP, and things we are doing that are working great under CONTINUE.
+1. When it looks like no more stickies are being posted, invite everyone to take a moment to review what everyone wrote and to put a little tick with the pen tool on any sticky note they feel warrants further discussion.
+1. When folx are done reading, go through the sticky notes that got the most ticks and discuss.
+1. Take notes in the agenda on any decisions that were made in the discussion and any Action Items that may have resulted.
+
+After the meeting be sure to save and follow-up on any notes and action items.
+
+
+
 
 #### 1.2.3 Planning "sprints"
+Out in the world, you have probably heard of the term “sprints” in regards to the Scrum method of project management.  Oftentimes, a sprint is a measurement of 1-4 weeks of work.  Because we are working with volunteers it is hard to maintain that level of consistency.  After all, most volunteers are working about 6 hours a week, including meetings.  So a sprint setup is not super helpful.  When people volunteer at the kitchen, they just want you to give them an apron and a ladle.  So our planning needs to be about making aprons and ladles.
+
+Every Wednesday when we meet, we look at the current issues, discuss where we are on the project, and determine what needs to happen next.
+
+
+
+
 
 #### 1.2.4 Updating project information
+One of the most important tasks of the PM is to make sure that project information is up to date wherever it is published and well communicated.  Here is the normal maintenance plan:
+
+One sheets (every six months)
+* [Google Drive](https://drive.google.com/drive/u/0/folders/1vvPi-4H6GwmsyLZIRyqW9PdHtiNqpqoa)
+* [Hack for LA product one master list](https://github.com/hackforla/product-management/tree/master/project-one-sheets)
+* [AtD project page](https://www.hackforla.org/projects/access-the-data) (called the “Overview”)
+   * Need to create a ticket with VRMS 
+* [AtD Wiki](https://github.com/hackforla/access-the-data/wiki#read-about-our-project)
+
+<span id="meeting-times">Meeting times</span> (whenever there are changes to recurring meetings
+* In the calendar (duh)
+* [Website Kanban](https://github.com/hackforla/access-the-data/projects/6#card-87924415)
+* [AtD project page](https://www.hackforla.org/projects/access-the-data)
+   * Log onto https://www.vrms.io/
+   * Click “Projects” at the top (it looks like a heading, not a button, I don’t know why)
+   * Click “ACCESS THE DATA”
+   * Scroll to the bottom and either edit a meeting or “Create new event”
+
+
 
 ### 1.3 Managing Meetings
 1.3.1 [Scheduling](https://github.com/hackforla/access-the-data/wiki/PM-Guide#131-scheduling) <br>
 1.3.2 [Agendas](https://github.com/hackforla/access-the-data/wiki/PM-Guide#132-agendas) <br>
 1.3.3 [Leading Meetings](https://github.com/hackforla/access-the-data/wiki/PM-Guide#133-leading-meetings) <br>
 
+
+
+
 #### 1.3.1 Scheduling
+**Logging into [accessthedata@hackforla.org](mailto:accessthedata@hackforla.org)**
+
+To access the calendar you will need to log into the [accessthedata@hackforla.org](mailto:accessthedata@hackforla.org) Google account.  To log in you will first need to log into [1Password](https://1password.com/) to get the credentials to log into the AtD Google account.  There, you will find the username, password, and authentication code.  All accounts at HfLA use two factor authorization and the code to get into the account changes every 30 seconds.  It looks like this:
+
+<img width="529" alt="Screen Shot 2023-04-19 at 21 38 18" src="https://user-images.githubusercontent.com/98370780/233259562-3bda2365-1113-4595-880a-008826b80015.png">
+
+**Scheduling a meeting**
+
+Once you are in the account, you can go to calendar.google.com to view the calendar.  Just click on the day you want to create a meeting for and edit the details of time, link to agenda if there is one, and who the invitees are.  For one-off meetings it is totally ok to use a Google Meet room.
+
+**PLEASE AVOID SCHEDULING FULL-BLOCK MEETINGS.  That is to say, please schedule 50 minute meetings instead of 1 hour meetings, and 25 minute meetings instead of 30 minutes. People need breathing room between meetings and we strive to have a culture of respecting others’ time on this project.**
+
+**Scheduling recurring meetings**
+
+Recurring meetings are a bit more involved, so I will list out steps for this:
+1. Poll the team to see what the best suitable time is for this new recurring meeting
+1. Schedule in Zoom:
+   1. Check the [Zoom assignment spreadsheet](https://docs.google.com/spreadsheets/d/15P3MYyNQ7Xn0pqdrTynDDipjrLl5LCN9xHVLhk9SWa8/edit#gid=1276874845) to see which room is available for that time (some times may be very difficult to find)
+   1. Update the spreadsheet with the new recurring meeting information
+   1. Log into that [Zoom account](https://zoom.us/) (you may need to access that Zoom rooms Google account with information on 1Password)
+   1. Click Meetings > + Schedule a Meeting
+   1. Fill in topic as “AtD - [name of team/function, ie Research]”
+   1. Fill in
+      1. When
+      1. Duration
+      1. Check box for ‘Recurring’ and fill in those details
+   1. Save
+   1. Scroll to the bottom and click “Copy Invitation”, and then copy from “Join Zoom Meeting” down
+1. Create calendar entry and invites
+   1. Log into [accessthedata@hackforla.org](mailto:accessthedata@hackforla.org) Google account and go to calendar.google.com
+   1. Schedule a meeting as described above in the previous section, but click the dropdown arrow where it says “does not repeat” and update it to say what cadence you need
+   1. Paste the Zoom info in the description below whatever other meeting notes you might have
+   1. [side-note] For extra points, save the meeting BEFORE adding anyone to the invite.  Go through the rest of the year and remove any of the meetings that overlap with scheduled holidays and days off.  This way, you won’t have to cancel meetings, they will already not be on the calendar.
+   1. Then add invitees and send
+1. Update the cadence information as described [above](#meeting-times)
+
+
 
 #### 1.3.2 Agendas
+
+
+
+
 
 #### 1.3.3 Leading Meetings
 THIS SECTION IS STILL BEING WRITTEN
