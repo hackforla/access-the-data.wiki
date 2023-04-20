@@ -26,25 +26,33 @@ The primary duties the PM team performs are:
    1.3 [Managing Meetings](https://github.com/hackforla/access-the-data/wiki/PM-Guide#13-managing-meetings) <br>
    1.4 [Managing the Team](https://github.com/hackforla/access-the-data/wiki/PM-Guide#14-managing-the-team) <br>
 
+
+
+
+
 ### 1.1 Managing Work
    _1.1.1 [GitHub and the Kanban Board](https://github.com/hackforla/access-the-data/wiki/PM-Guide#111-github-and-the-kanban-board) <br>_
    _1.1.2 [Creating issues](https://github.com/hackforla/access-the-data/wiki/PM-Guide#112-creating-issues) <br>_
    _1.1.3 [Closing Issues](https://github.com/hackforla/access-the-data/wiki/PM-Guide#113-closing-issues) <br>_
 
-#### 1.1.1 GitHub and the Kanban board
-Every project at Hack for LA is managed on GitHub.  GitHub is a software development platform.  Users can set up a working environment, called a Repository, or Repo for short, where they can post the code they are developing for a program.  Other programmers can view their code and make comments or even make adjustments or contributions to their code.
 
-Developers are not the only people who can use GitHub, though.  GitHub also offers a project board function, also called a kanban.  In its simplest form, a Kanban is a layout of all work that needs to be done, that is currently being worked on, and that is complete.  Here is what a very basic Kanban looks like:
+
+
+
+#### 1.1.1 GitHub and the Kanban board
+Every project at Hack for LA is managed on **GitHub**.  GitHub is a software development platform.  Users can set up a working environment, called a **Repository**, or **Repo** for short, where they can post the code they are developing for a program.  Other programmers can view their code and make comments or even make adjustments or contributions to their code.
+
+Developers are not the only people who can use GitHub, though.  GitHub also offers a project board function, also called a **Kanban**.  In its simplest form, a Kanban is a layout of all work that needs to be done, that is currently being worked on, and that is complete.  Here is what a very basic Kanban looks like:
 
 <img width="1217" alt="Screen Shot 2023-04-19 at 16 09 05" src="https://user-images.githubusercontent.com/98370780/233218620-897698a0-12cf-4012-bff6-3cda4ae8be2b.png">
 
-You will notice there are boxes inside of those columns with work that needs to get done.  In GitHub, these tasks are called Issues.  Outside of GitHub you may hear people use the term ticket or even user story.  All of these things basically mean the same thing, it is a description of some work that needs to get done.
+You will notice there are boxes inside of those columns with work that needs to get done.  In GitHub, these tasks are called **Issues**.  Outside of GitHub you may hear people use the term _ticket_ or even _user story_.  All of these things basically mean the same thing, it is a description of some work that needs to get done.
 
-What the kanban board looks like will be different on any project you work on.  For Access the Data, we have [two active kanbans](https://github.com/hackforla/access-the-data/projects?query=is%3Aopen+sort%3Aupdated-desc&type=classic), one for the Website we are building, and one for managing the project.
+What the Kanban board looks like will be different on any project you work on.  For Access the Data, we have [two active kanbans](https://github.com/hackforla/access-the-data/projects?query=is%3Aopen+sort%3Aupdated-desc&type=classic), one for the Website we are building, and one for managing the project.
 
 <img width="1326" alt="Screen Shot 2023-04-19 at 16 11 05" src="https://user-images.githubusercontent.com/98370780/233218844-8a642739-833d-4a59-bc61-91d9a92aadf6.png">
 
-For the [Website kanban](https://github.com/hackforla/access-the-data/projects/6) we have six columns:
+For the [Website Kanban](https://github.com/hackforla/access-the-data/projects/6) we have six columns:
 * Documents
 * New Issue Approval
 * Prioritized Backlog
@@ -52,33 +60,39 @@ For the [Website kanban](https://github.com/hackforla/access-the-data/projects/6
 * Done
 * Ice Box
 
-The Documents column is where we put project oriented documents and information so they are easily accessed for the team.  This includes our semester goals, resource links, and our current team.
+The _Documents_ column is where we put project oriented documents and information so they are easily accessed for the team.  This includes our semester goals, resource links, and our current team.
 
-The New Issue Approval column is where new issues automatically go after being created.  We’ll talk about how to create issues in a bit.  Issues in this column need to be reviewed by a PM to see if the task is well defined enough to be worked on.  If it is, the PM needs to move the issue either to the Prioritized Backlog or the Ice Box.
+The _New Issue Approval_ column is where new issues automatically go after being created.  We’ll talk about how to create issues in a bit.  Issues in this column need to be reviewed by a PM to see if the task is well defined enough to be worked on.  If it is, the PM needs to move the issue either to the Prioritized Backlog or the Ice Box.
 
-The Prioritized Backlog is where all tasks ready to be assigned live.
+The _Prioritized Backlog_ is where all tasks ready to be assigned live.
 
-When an issue has been assigned to someone, it goes into the In Progress column.
+When an issue has been assigned to someone, it goes into the _In Progress_ column.
 
-When an issue has been completed, the PM will make a note at the bottom of the issue and hit the “Close” button.  This automatically moves the issue into the Done column.
+When an issue has been completed, the PM will make a note at the bottom of the issue and hit the “Close” button.  This automatically moves the issue into the _Done_ column.
 
-If an issue requires that another issue be complete before work can start, those prior issues are considered dependencies.  When an issue is waiting on dependencies to be complete, the issue goes into the Ice Box column.
+If an issue requires that another issue be complete before work can start, those prior issues are considered **dependencies**.  When an issue is waiting on dependencies to be complete, the issue goes into the _Ice Box_ column.
 
 For a more in-depth information check out the (draft) [Hack for LA Kanban guide](https://docs.google.com/document/d/11Fe7mNdmPBP5bD_yLJ1C0_I1TmoK47AuHHrdhdDyWCs/edit#heading=h.ixgh0sbwabmt).
+
+
+
+
 
 #### 1.1.2 Creating Issues
 There are a couple different ways to create an issue in GitHub.  
 
-First way is through the main repo page Issues > New Issue > Blank Issue - Get Started
+_First way_ is through the main repo page Issues > New Issue > Blank Issue - Get Started
 <img width="940" alt="Screen Shot 2023-04-19 at 16 29 53" src="https://user-images.githubusercontent.com/98370780/233221109-d7fff056-fdf8-418b-801f-d908dabcf8a9.png">
 
 Then...
+
 <img width="937" alt="Screen Shot 2023-04-19 at 16 30 20" src="https://user-images.githubusercontent.com/98370780/233221171-d1570f85-5184-4057-8883-c25bef6fd8e6.png">
 
 Then...
+
 <img width="939" alt="Screen Shot 2023-04-19 at 16 30 36" src="https://user-images.githubusercontent.com/98370780/233221208-e3fc035d-1ef5-414c-ba6d-9e1e206a229d.png">
 
-Second way is if you have an issue open already and want to open a new one, for example, if you have the agenda issue open:
+_Second way_ is if you have an issue open already and want to open a new one, for example, if you have the agenda issue open:
 <img width="938" alt="Screen Shot 2023-04-19 at 16 31 06" src="https://user-images.githubusercontent.com/98370780/233221253-d194ac30-d313-444b-a3b7-99c19a1ee3bb.png">
 
 Once you have a new blank issue open, this is what it looks like:
