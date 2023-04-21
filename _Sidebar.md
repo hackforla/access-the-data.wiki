@@ -8,15 +8,14 @@
 - [Join the ATD Team](Join-the-Access-the-Data-Team)
 
 ### Products 
-- [[Website|ATD Website Overview]] 
-- Data Catalog
+- [[Website / Data Catalog |ATD Website Overview]]
 
 ### Team Assets and Tools 
 - [Research](https://github.com/hackforla/access-the-data/wiki/Research-Guides)
 - [Copy](https://github.com/hackforla/access-the-data/wiki/Copy-Guide) 
 - [Design](https://github.com/hackforla/access-the-data/wiki/Design-Guides)
 - Development 
-- [PM Guide](https://github.com/hackforla/access-the-data/wiki/PM-Guide)
+- [[PM Guide |PM Guide]]
 
 
 
