@@ -9,7 +9,9 @@ February - April 2023
 ### Methods
 
 ## Current Status
-Complete 
+Data collection and data analysis complete
+Benchmarked three CKAN websites as best practices:
+Benchmarking the above 3 CKAN websites will support in further developing ATD's website based on existing standards & best practices
 
 ## All Issues
 (Document Dependant Issues) 
