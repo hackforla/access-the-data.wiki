@@ -265,7 +265,7 @@ One sheets (every six months)
    * Click “Projects” at the top (it looks like a heading, not a button, I don’t know why)
    * Click “ACCESS THE DATA”
    * Scroll to the bottom and either edit a meeting or “Create new event”
-
+_If you are having issues logging in, check out the [VRMS guide on editing meeting times](https://docs.google.com/presentation/d/1bv9QH-d5qKtFCaecgCvsv608IoeLIpHfW7cEEqijHyE/preview?slide=id.g20628192ba7_0_93)._
 
 
 <br><br>
