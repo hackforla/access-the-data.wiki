@@ -38,7 +38,7 @@ The primary duties the PM team performs are:
    _1.1.1 [GitHub and the Kanban Board](https://github.com/hackforla/access-the-data/wiki/PM-Guide#111-github-and-the-kanban-board) <br>_
    _1.1.2 [Creating issues](https://github.com/hackforla/access-the-data/wiki/PM-Guide#112-creating-issues) <br>_
    _1.1.3 [Closing Issues](https://github.com/hackforla/access-the-data/wiki/PM-Guide#113-closing-issues) <br>_
-   _1.1.4 [Issue Templates](https://github.com/hackforla/access-the-data/wiki/PM-Guide/_edit#114-issue-templates) <br>_
+   _1.1.4 [Issue Templates](https://github.com/hackforla/access-the-data/wiki/PM-Guide#114-issue-templates) <br>_
 
 
 
