@@ -1,28 +1,33 @@
-# ATD Research: Benchmarking task flows of data points [by conducting a comparative analysis of CKAN websites]
+# Benchmarking task flows of data points [by conducting a comparative analysis of CKAN websites]
 
 ## Research Date 
 February - April 2023
 
+## Summary of Research
+### Question
+### Purpose 
+### Methods
+
 ## Current Status
 Complete 
 
+## All Issues
+(Document Dependant Issues) 
+
 ## Outstanding task items
- 
 
 ## Assets
-
-### 
-
+### Google Drive Folders
+### Research Plan 
+### Research Report
 
 ### Recruitment Strategy 
 
-
 ### Scripts
-
 
 ### Interview recordings & Transcripts
 
-### Synthesis (Miro or Figjam)
+### Synthesis (Dovetail or Miro or Figjam)
 
 ### Presentation of Findings	
 
@@ -30,4 +35,4 @@ Complete
 
 
 ---
-This page is a subset of our [Research Overview](https://github.com/hackforla/access-the-data/wiki/ATD-Team-Research-Plans) page
+Related Wiki Pages 
