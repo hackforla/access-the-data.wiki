@@ -38,6 +38,7 @@ The primary duties the PM team performs are:
    _1.1.1 [GitHub and the Kanban Board](https://github.com/hackforla/access-the-data/wiki/PM-Guide#111-github-and-the-kanban-board) <br>_
    _1.1.2 [Creating issues](https://github.com/hackforla/access-the-data/wiki/PM-Guide#112-creating-issues) <br>_
    _1.1.3 [Closing Issues](https://github.com/hackforla/access-the-data/wiki/PM-Guide#113-closing-issues) <br>_
+   _1.1.4 [Issue Templates](https://github.com/hackforla/access-the-data/wiki/PM-Guide/_edit#114-issue-templates) <br>_
 
 
 
@@ -135,6 +136,41 @@ If the issue is complete, leave a comment and CLOSE AS COMPLETED.
 If the issue is no longer needed, leave a comment why and CLOSE AS NOT PLANNED.
 
 
+
+<br><br>
+#### 1.1.4 Issue Templates
+There are some processes and tasks that we do a lot of, such as onboarding and offboarding.  To save ourselves the time of having to think through everything that needs to happen, we use templates for creating those issues.  Here is the path to the templates:
+
+Issues > [New issue](https://github.com/hackforla/access-the-data/issues/new/choose)
+
+Sometimes a process we do changes a bit and we have to update one of the templates.  Or maybe we find ourselves doing a lot of something so we want to create a new template.  Here are the steps:
+
+_**Shortcut: [here](https://github.com/hackforla/access-the-data/issues/new?assignees=&labels=feature%3A+administrative%2C+size%3A+1+pt&template=template-issue-creation-updates.md&title=Create%2FUpdate+%5Bname%5D+issue+template) is a template that lists out all of these steps.**_
+
+1. Locate the issue
+   1. Go to settings
+   1. scroll to Features > Issues
+   1. Click "Set up template"
+
+_If you are UPDATING an issue:<br>_
+2. Locate the template you want to update
+   1. Click "Preview and edit"
+   1. Click the pen icon to edit
+   1. make edits
+   1. “x” out of edit mode and make sure everything looks correct
+   1. Scroll up and click “Propose changes
+   1. Make a note about changes that were made and click “Commit changes”
+
+
+_If you are CREATING an issue:<br>_
+2. Create the issue
+   1. Scroll down and click “Add template: select” > “Custom template”
+   1. Click “Preview and edit”
+   1. Click the pen icon to edit
+   1. add as much information for the template as you feel will be consistent across this common process, including what labels will always be needed
+   1. “x” out of edit mode and make sure everything looks correct
+   1. Scroll up and click “Propose changes
+   1. Make a note about changes that were made and click “Commit changes”
 
 
 <br><br>
