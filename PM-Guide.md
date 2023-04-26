@@ -362,12 +362,12 @@ Even though there is a process for getting people onboarded onto Hack for LA, we
 To help move this process along more swiftly here are some issue templates for onboarding and offboarding people.
 
 [Onbaord PM](https://github.com/hackforla/access-the-data/issues/new?assignees=&labels=documentation%2C+feature%3A+administrative%2C+role%3A+project+management%2C+size%3A+1+pt&template=onboard-pm.md&title=Onboard+%5Bname+of+new+PM%5D)
-[Onboard Developer]
-[Onboard UX/UI]
+ | [Onboard Developer](https://github.com/hackforla/access-the-data/issues/new?assignees=&labels=feature%3A+administrative%2C+role%3A+project+management%2C+size%3A+1+pt&template=onboard-developer.md&title=Onboard+%5BDeveloper+name%5D)
+ | [Onboard UX/UI](https://github.com/hackforla/access-the-data/issues/new?assignees=&labels=feature%3A+administrative%2C+role%3A+project+management%2C+size%3A+1+pt&template=onboard-ux-ui.md&title=Onboard+%5Bnew+UX%2FUI+volunteer+name%5D)
 
 [Offboard PM](https://github.com/hackforla/access-the-data/issues/new?assignees=&labels=feature%3A+administrative%2C+role%3A+project+management%2C+size%3A+1+pt&template=offboard-pm.md&title=Offboard+%5BPM+name%5D)
-[Offboard Developer]
-[Offboard UX/UI]
+ | [Offboard Developer](https://github.com/hackforla/access-the-data/issues/new?assignees=&labels=feature%3A+administrative%2C+role%3A+project+management%2C+size%3A+1+pt&template=offboard-developer.md&title=Offboard+%5BDeveloper+name%5D)
+ | [Offboard UX/UI](https://github.com/hackforla/access-the-data/issues/new?assignees=&labels=feature%3A+administrative%2C+role%3A+project+management%2C+size%3A+1+pt&template=offboard-ux-ui.md&title=Offboard+%5BUX%2FUI+name%5D)
 
 
 
