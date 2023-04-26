@@ -353,8 +353,21 @@ Here are some tips:
 <br>
 
 #### 1.4.1 Onboarding/offboarding
+Even though there is a process for getting people onboarded onto Hack for LA, we still need to onboard them to the project as well.  This process can be time consuming, so be sure that when someone shows an interest that you talk to them beforehand to see if it is worth the time and effort to go through this process with them.  It's frustrating when you onboard someone and they never show up to meetings.  So get some face time in with them first and ask:
 
-_This section is still being written, but you can find the onboarding/offboarding template issue [here](https://github.com/hackforla/access-the-data/issues/130)._
+- What kind of time commitments can you make to this project?
+- How long do you intend to volunteer for?
+- Why are you interested in THIS project in particular?
+
+To help move this process along more swiftly here are some issue templates for onboarding and offboarding people.
+
+[Onbaord PM]
+[Onboard Developer]
+[Onboard UX/UI]
+
+[Offboard PM]
+[Offboard Developer]
+[Offboard UX/UI]
 
 
 
