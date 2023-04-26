@@ -361,11 +361,11 @@ Even though there is a process for getting people onboarded onto Hack for LA, we
 
 To help move this process along more swiftly here are some issue templates for onboarding and offboarding people.
 
-[Onbaord PM]
+[Onbaord PM](https://github.com/hackforla/access-the-data/issues/new?assignees=&labels=documentation%2C+feature%3A+administrative%2C+role%3A+project+management%2C+size%3A+1+pt&template=onboard-pm.md&title=Onboard+%5Bname+of+new+PM%5D)
 [Onboard Developer]
 [Onboard UX/UI]
 
-[Offboard PM]
+[Offboard PM](https://github.com/hackforla/access-the-data/issues/new?assignees=&labels=feature%3A+administrative%2C+role%3A+project+management%2C+size%3A+1+pt&template=offboard-pm.md&title=Offboard+%5BPM+name%5D)
 [Offboard Developer]
 [Offboard UX/UI]
 
