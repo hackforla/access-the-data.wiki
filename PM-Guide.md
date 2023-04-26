@@ -330,7 +330,14 @@ Some good hygiene tips for creating agenda issues is to add an “agenda” labe
 
 <br><br>
 #### 1.3.3 Leading Meetings
-_This section is still being written_
+Leading meetings can be intimidating at first, but if you plan well enough and foster good collaboration you'll be confident and running meetings like a champ in no time!
+
+Here are some tips:
+- Be prepared - make sure there is an agenda ready and that all expectations have been communicated to the team via email invite and agenda issue.
+- Remind the team on Slack of the meeting a few minutes before and share a link to the Zoom room.
+- Make sure everyone has an opportunity to participate.  If there is a discussion and someone has been largely quiet, ask them what their opinion on the matter is.
+- Make sure one topic isn't dwelled on for too long, everyone has issues they are working on.  If a topic seems important enough to spend significant time on, suggest to the team that a separate meeting be scheduled to address it.
+- TRY TO KEEP TO 50 MINUTES OR LESS.  A lot of meetings get put back-to-back and people appreciate it when they can breathe a little between.
 
 
 
