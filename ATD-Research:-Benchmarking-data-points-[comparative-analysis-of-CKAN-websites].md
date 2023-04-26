@@ -14,7 +14,7 @@ February - April 2023
   1. [opendata.swiss](https://opendata.swiss/en/dataset?q=)
   2. [openAfrica](https://africaopendata.org/dataset?q=)
   3. [Data.Gov](https://catalog.data.gov/dataset?q=)
-- Benchmarking the above 3 CKAN websites will support in further developing ATD's website based on existing standards & best practices
+- Benchmarking the above 3 CKAN websites based on existing standards & best practices, will support in further developing Access the Data's product features (for the website & mobile application) 
 
 ## All Issues
 (Document Dependant Issues) 
