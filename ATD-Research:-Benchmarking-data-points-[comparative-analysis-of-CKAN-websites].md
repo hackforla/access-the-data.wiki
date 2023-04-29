@@ -18,6 +18,9 @@ February - April 2023
 
 ## All Issues
 [Benchmarking task flows of data points [by conducting a comparative analysis of CKAN websites]](https://github.com/hackforla/access-the-data/issues/192)
+Impact of this UXR Project
+Design Issue 
+Glossary Issue 
 
 ## Outstanding task items
 
