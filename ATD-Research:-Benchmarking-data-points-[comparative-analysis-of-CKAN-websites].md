@@ -11,6 +11,7 @@ February - April 2023
 
 ### Purpose
 The primary goal is to focus on identifying all existing data points and taskflows on the landing page of the CKAN websites. The goal is to deep dive into this particular feature (data points). 
+
 Definitions:
 - Task Flow: The point where the user clicks first to access the data catalogue. The journey of the user across the website to complete this one task (i.e. finding the relevant data) 
 - Data Point: Touch points on the landing page of the website which gives access or entry to the data
