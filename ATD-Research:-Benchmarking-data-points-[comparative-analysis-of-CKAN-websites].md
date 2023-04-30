@@ -19,7 +19,7 @@ Definitions:
 ### Methods
 - Desk Research (scoping literature review) is first conducted of 20+ research articles/journals/blogs. 
 The purpose of this desk research is to identify existing best practices & research methods that can be implemented, based on objectives. 
-- Second, conduct a methodical visual and qualitative audit of the five(5) selected CKAN websites. Utilising the [Content Analysis](https://www.statisticssolutions.com/what-is-the-difference-between-content-analysis-and-thematic-analysis/) technique in UX Research, the relevant raw data is identified & tabulated.
+- Second, conduct a methodical visual and qualitative audit of the five(5) selected CKAN websites. Utilising the Content Analysis technique in UX Research, the relevant raw data is identified & tabulated.
 - For the purpose of this study, Dovetail was selected, as this UX tool has a robust infrastructure that supports end-to-end qualitative user research (including setting up research plans, setting up a spreadsheet, affinity mapping, documenting visual and textual data). 
 - The codes/groups are predetermined based on the research questions, to keep this project focussed. These codes are identified and affinity mapped for enhanced data visualisation. After grouping, each cluster in the affinity map is assigned a statement discussing the learnings (providing the analysis or key insight).
 
@@ -35,31 +35,33 @@ The purpose of this desk research is to identify existing best practices & resea
 [Benchmarking task flows of data points [by conducting a comparative analysis of CKAN websites]](https://github.com/hackforla/access-the-data/issues/192)
 
 Impact of this UXR Project
- - [Design Issue]()
- - [Glossary Issue]()
+ - [Reorganize Home Page](https://github.com/hackforla/access-the-data/issues/255)
+ - [ATD Glossary (public facing)](https://github.com/hackforla/access-the-data/issues/256)
 
 ## Outstanding task items
 
 ## Assets
 
 ### Google Drive Folders
+[Benchmarking data points -  Comparative analysis of CKAN websites](https://drive.google.com/drive/u/1/folders/17V95qnD1fMElWehiXh8XZ_g4wasHsO0P)
 
 ### Research Plan 
+[RESEARCH PLAN](https://docs.google.com/document/d/1XMwwZS-8KZpcyZnPSEANAK47Q68mPiB2f9ujAFnyP5I/edit#) 
 
 ### Recruitment Strategy 
 
 ### Scripts
 
 ### Interview recordings & Transcripts
-[Data Collection - content analysis of selected 6 CKAN websites]()
+[Data Collection - content analysis of selected 6 CKAN websites](https://drive.google.com/drive/u/1/folders/15IQmnD3nyyVAyXdlsJ8YhsezR_tARNWs)
 
 ### Synthesis (Dovetail or Miro or Figjam)
-
-[Affinity Mapping/ Content Analysis - Dovetail]() 
+[Affinity Mapping/ Content Analysis - Dovetail](https://drive.google.com/drive/u/1/folders/15IQmnD3nyyVAyXdlsJ8YhsezR_tARNWs) 
 
 ### Presentation of Findings	
-[Research Presentation]()
-[Research Report]()
+[Research Presentation](https://drive.google.com/drive/u/1/folders/17V95qnD1fMElWehiXh8XZ_g4wasHsO0P)
+[Research Report](https://docs.google.com/document/d/1paDMwGXDM73MpdSDu7iZH7ZCYySel1WtVZjCpV-zZDI/edit#heading=h.owip8moj0012)
+[Demo Day Presentation (December 2022), Study set-up, background & potential](https://drive.google.com/drive/u/1/folders/17V95qnD1fMElWehiXh8XZ_g4wasHsO0P)
 
 ### Action Items Spreadsheet
 
