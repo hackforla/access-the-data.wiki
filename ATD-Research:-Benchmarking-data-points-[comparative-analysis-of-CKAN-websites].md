@@ -55,12 +55,12 @@ The purpose of this desk research is to identify existing best practices & resea
 [Data Collection - content analysis of selected 6 CKAN websites](https://drive.google.com/drive/u/1/folders/15IQmnD3nyyVAyXdlsJ8YhsezR_tARNWs)
 
 ### Synthesis (Dovetail or Miro or Figjam)
-[Affinity Mapping/ Content Analysis - Dovetail](https://drive.google.com/drive/u/1/folders/15IQmnD3nyyVAyXdlsJ8YhsezR_tARNWs) 
+[Affinity Mapping/ Content Analysis - Dovetail](https://drive.google.com/file/d/1m2FdNuIIQqWNz4oUlDQdpIzuT_q_8WNH/view?usp=sharing) 
 
 ### Presentation of Findings	
-[Research Presentation](https://drive.google.com/drive/u/1/folders/17V95qnD1fMElWehiXh8XZ_g4wasHsO0P)
-[Research Report](https://docs.google.com/document/d/1paDMwGXDM73MpdSDu7iZH7ZCYySel1WtVZjCpV-zZDI/edit#heading=h.owip8moj0012)
-[Demo Day Presentation (December 2022), Study set-up, background & potential](https://drive.google.com/drive/u/1/folders/17V95qnD1fMElWehiXh8XZ_g4wasHsO0P)
+- [Research Presentation](https://drive.google.com/file/d/18ou3VIptkBpovwa8QNIurQSOjc1wMJks/view?usp=sharing)
+- [Research Report](https://docs.google.com/document/d/1paDMwGXDM73MpdSDu7iZH7ZCYySel1WtVZjCpV-zZDI/edit#heading=h.owip8moj0012)
+- [Demo Day Presentation (December 2022), Study set-up, background & potential](https://drive.google.com/file/d/1LtfkUl7v7u6c2t6XxNSWCcRx9fBJI7g3/view?usp=sharing)
 
 ### Action Items Spreadsheet
 
