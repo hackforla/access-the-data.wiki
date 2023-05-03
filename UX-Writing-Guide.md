@@ -1,4 +1,5 @@
 # **Welcome to Access the Data's UX Writing Guide**
+Please write UI text content for ATD according to the rules outlined below.
 
 <br>
 
