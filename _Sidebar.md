@@ -13,7 +13,7 @@
 ### Team Assets and Tools 
 - [Research](https://github.com/hackforla/access-the-data/wiki/Research-Guides)
 - [Copy](https://github.com/hackforla/access-the-data/wiki/Copy-Guide)
-- [ATD UX Writing Guide](https://github.com/hackforla/access-the-data/wiki/Access-the-Data-(ATD)-UX-Writing-Guide) 
+- [UX Writing Guide](https://github.com/hackforla/access-the-data/wiki/Access-the-Data-(ATD)-UX-Writing-Guide) 
 - [Design](https://github.com/hackforla/access-the-data/wiki/Design-Guides)
 - Development 
 - [[PM Guide |PM Guide]]
