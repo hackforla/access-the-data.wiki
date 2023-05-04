@@ -16,21 +16,17 @@ Progress recorded here: https://github.com/hackforla/access-the-data/issues/145
 
 ## Assets
 
-GITHUB
-https://github.com/hackforla/access-the-data/issues/145
+[GITHUB ISSUE](https://github.com/hackforla/access-the-data/issues/145)
 
-RESOURCE LIBRARY - BEST PRACTICES
-https://github.com/hackforla/access-the-data/issues/145#issuecomment-1136754188
+[RESOURCE LIBRARY - BEST PRACTICES](https://github.com/hackforla/access-the-data/issues/145#issuecomment-1136754188)
 
+[RESOURCES - WORK COMPLETED WITHIN ATD](https://github.com/hackforla/access-the-data/issues/145#issuecomment-1136755068)
 
-REFERENCE MATERIALS - WORK COMPLETED WITHIN ATD 
-https://github.com/hackforla/access-the-data/issues/145#issuecomment-1136755068
-
-GOOGLE DRIVE 
-https://drive.google.com/drive/folders/1NICDxn54gv1uYYFsDY2A0EDBwjDpR_jK?usp=sharing
+[GOOGLE DRIVE](https://drive.google.com/drive/folders/1NICDxn54gv1uYYFsDY2A0EDBwjDpR_jK?usp=sharing)
 
 ### Research Plan (including Audience Identification documentation)
-https://docs.google.com/document/d/1hQVuxEsFuMSZH58-TL5yAKG8LLjGVX-chgD5ngoCASg/edit
+[Research Plan](https://docs.google.com/document/d/1hQVuxEsFuMSZH58-TL5yAKG8LLjGVX-chgD5ngoCASg/edit)
+[Research Plan Wiki](https://github.com/hackforla/access-the-data/wiki/Research:-Research-Plan:-Website-User-Flows-and-Wireflows)
 
 ### Scripts
 
