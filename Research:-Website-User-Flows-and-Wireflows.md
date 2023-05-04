@@ -4,7 +4,7 @@
 May 2022 (start date)
 
 ## Current Status
-
+ON HOLD
 * The product (ATD website) is currently undergoing a redesign with the incorporation of CKAN type Data Cataloguing. Design team is updating the information architecture and low-fi/hi-fi wireframes on the website.
 
 * The user personas are also being developed further into a second iteration: the two personas being data expert and data novice (also called community activist) 
