@@ -4,10 +4,6 @@
 GitHub: [@mxajprice](https://github.com/mxajPrice) <br>
 Slack: [@ajPrice](https://hackforla.slack.com/team/U02UZ5BK8UB) <br>
 LinkedIn: https://www.linkedin.com/in/mxajprice/
- 
-### Cathy Cai (she/her), Product Manager
-GitHub: [@cathyyyyyyyy](https://github.com/Cathyyyyyyyy) <br>
-Slack: [@Cathy Cai](https://hackforla.slack.com/team/U04TUV2FQCU) <br>
 
 ### Aparna Gopal (she/her), UX Research
 GitHub: [@Aparna1Gopal](https://github.com/Aparna1Gopal) <br>
@@ -41,6 +37,7 @@ Andrew Shum, UX Designer <br>
 Archana Mudiam, UX Designer <br>
 Assel Abilova, UX Designer <br>
 Aubrey Schiavone, UX Designer <br>
+Cathy Cai, Product Manager <br>
 Clarizza Mendoza, UX Designer <br>
 Derek Plemons, Developer <br>
 Eevin Jennings, UX Writer <br>
