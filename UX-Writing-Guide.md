@@ -81,7 +81,7 @@ Version date: 09-20-2022
 ### Findings and Recommendations
 | Finding #1 - Accuracy | |
 | ------------- | ------------- |
-| The nomenclature audit revealed several inaccuracies where the copy had not been updated since the project pivot. <br><br> These included mentions of: | - live workshops <br> - recordings of workshops <br> - data literacy education <br> - modules |
+| The nomenclature audit revealed several inaccuracies where the copy had not been updated since the project pivot. These included mentions of: | - live workshops <br> - recordings of workshops <br> - data literacy education <br> - modules |
 | Suggestion: | Copy across public-facing documentation, perhaps, should be edited to remove mention of data literacy and education until we are pivoting back to include data literacy components |
 | Priority: | Medium |
 | Completed? | No |
@@ -91,10 +91,31 @@ Version date: 09-20-2022
 | Finding #2 - Consistency | |
 | ------------- | ------------- |
 | Descriptive terms consistently used to describe Access the Data on the Hack for LA one sheet and GitHub main page were missing from the wireframe "about us" text. They were: "government data" and "Los Angeles." |
-| Suggestion: | Update about us text to use these terms to ensure the Access the Data website reflects language used elsewhere |
+| Suggestion: | Update "about us" text to use these terms to ensure the Access the Data website reflects language used elsewhere |
 | Priority: | Medium |
 | Completed? | Yes |
 
+<br>
+
+| Finding #3 - Inclusive Language | |
+| ------------- | ------------- |
+| The term "citizens" was being used to refer to users. To ensure inclusive language, it is important to avoid assuming that all users are native or naturalized U.S. citizens. |
+| Suggestion: | Use a more inclusive term such as "community member" |
+| Priority: | Low |
+| Addressed? | No |
+
+<br>
+
+| Finding #4 - Accuracy | |
+| ------------- | ------------- |
+| The term "open source data" was used to describe the project in the UX Recruitment email. |
+| Suggestion: | Remove term and replace with a term such as "open-access data" |
+| Priority: | Low |
+| Addressed? | No |
+| -- |
+| Suggestion: | Start an Access the Data glossary of terms to use (e.g., open-data catalog, government data sources) and to avoid (e.g., data literacy, open-source data, citizens) |
+| Priority: | Low |
+| Completed? | In progress |
 
 
 
