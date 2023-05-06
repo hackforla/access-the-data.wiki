@@ -24,7 +24,9 @@ The ATD brand writing tone has been described as:
 ## Brand Voice Chart (includes Example Text)
 Version date: 09-07-2022
 
-How to Use the Voice Chart:
+<br>
+
+**How to Use the Voice Chart:**
 1. Decide which product principle you want to emphasize with a piece of text.
 2. Use the aspects of voice for that product principle when writing or editing the text.
 3. If you are unsure of which product principle fits best for a piece of text, use more than 1 product principle to write multiple versions of the text. Discuss and decide which works best.
@@ -43,6 +45,8 @@ How to Use the Voice Chart:
 
 ## Glossary of Terms
 A working document to catalog terms to use and to avoid in ATD UX Writing. This will help create consistency in UX Writing for ATD.
+
+<br>
 
 ### Language to Use
 | Language | When We Use It | Why it Matters | Example |
@@ -70,6 +74,7 @@ A working document to catalog terms to use and to avoid in ATD UX Writing. This 
 <br>
 
 ## Nomenclature Audit
+Version date: 09-20-2022
 
 
 
