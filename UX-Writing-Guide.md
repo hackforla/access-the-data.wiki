@@ -76,8 +76,24 @@ A working document to catalog terms to use and to avoid in ATD UX Writing. This 
 ## Nomenclature Audit
 Version date: 09-20-2022
 
+<br>
 
+### Findings and Recommendations
+| Finding #1 - Accuracy | |
+| ------------- | ------------- |
+| The nomenclature audit revealed several inaccuracies where the copy had not been updated since the project pivot. <br><br> These included mentions of: | - live workshops <br> - recordings of workshops <br> - data literacy education <br> - modules |
+| Suggestion: | Copy across public-facing documentation, perhaps, should be edited to remove mention of data literacy and education until we are pivoting back to include data literacy components |
+| Priority: | Medium |
+| Completed? | No |
 
+<br>
+
+| Finding #2 - Consistency | |
+| ------------- | ------------- |
+| Descriptive terms consistently used to describe Access the Data on the Hack for LA one sheet and GitHub main page were missing from the wireframe "about us" text. They were: "government data" and "Los Angeles." |
+| Suggestion: | Update about us text to use these terms to ensure the Access the Data website reflects language used elsewhere |
+| Priority: | Medium |
+| Completed? | Yes |
 
 
 
@@ -86,6 +102,11 @@ Version date: 09-20-2022
 
 ## A section for previous work and research
 
+
+| First Header  | Second Header |
+| ------------- | ------------- |
+| Content Cell  | Content Cell  |
+| Content Cell  | Content Cell  |
 
 
 | Command | Description |
