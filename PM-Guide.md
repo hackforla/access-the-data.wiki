@@ -373,7 +373,7 @@ To help move this process along more swiftly here are some issue templates for o
 
 <br><br>
 #### 1.4.2 Posting open positions
-_This section is still being written, but here are the open position boards you can post to:_ <br>
+The project volunteers come from the various Hack for LA Communities of practice.  To find volunteers, go to the appropriate Community of Practice GitHub repo, navigate to their project boards, and go into their Open Roles board.  Here is a shortcut to all of the open roles boards:<br>
 _[UX/UI Design](https://github.com/hackforla/UI-UX/projects/3)_ <br>
 _[UX/UI Research](https://github.com/hackforla/UI-UX/projects/2)_ <br>
 _[UX/UI Writing](https://github.com/hackforla/UI-UX/projects/7)_ <br>
@@ -383,7 +383,45 @@ _[Marketing](https://github.com/hackforla/marketing/projects/4)_ <br>
 _[Data Science](https://github.com/hackforla/data-science/projects/2)_ <br>
 _[Engineering](https://github.com/hackforla/engineering/projects/2)_ <br>
 
+You will notice that in each project board, there is a column made out for specific roles with a description of that role.  As a shortcut to making a new position, you can navigate to the "Filled" column and look for a previous Access the Data posting, such as [this one](https://github.com/hackforla/product-management/projects/8#card-76483249).  But to create a brand new position:
 
+1. Navigate to the appropriate open roles board and column
+2. Click the + sign to create a new card
+3. Add this line to include our logo: ``<img src="https://user-images.githubusercontent.com/10827101/169327862-09c89c93-c002-4436-a6f6-9ded150c3393.jpg" />``
+4. Then fill in this information:
+
+
+```
+**Project Name:** Access the Data
+
+**About the Project**: Access the Data is on an exploratory mission to build a platform for municipalities to make open government data accessible. 
+
+**Volunteer Opportunity:** We are looking for a [ROLE NEEDED] to join Access the Data to help [DESCRIPTION OF WORK NEEDED].
+
+**Duration:** [EITHER SAY 'Open ended' OR WHAT YOU EXPECT THE DURATION NEEDED FOR THE WORK0.
+
+**Who to communicate your interest to:**
+- Slack channel link: [#access-the-data](https://hackforla.slack.com/archives/C01L2ANCG6M)
+- Slack name of person to contact in the channel: [THE CURRENT PROJECT/PRODUCT MANAGER]
+
+**When we meet:**
+Team Meeting: Wednesdays 5-6PM PST
+[IF THERE IS A SUB-TEAM FOR THIS ROLE, PUT THAT MEETING INFO HERE]
+
+[Read more about the project](https://www.hackforla.org/projects/access-the-data)
+```
+
+A further step you can take is to go onto Community of Practice (CoP) channels for whichever role you need and ask if anyone there is looking for a volunteer opportunity.  The community leads may even be able to direct you to someone they know is not working on a project.
+
+When you get a 'bite' meet up with the potential volunteer to
+- Give them some background on the project
+- Make sure they are capable of the work needed
+- See if they can commit to at least 6 hours a week
+- See if they can commit to at least 6 month on the project or to the end of project if it will be less than 6 months.
+
+If it's a good match, start up an onboarding issue and give them a tour of the project board.  Some roles may require that they just observe meetings for a couple of weeks before they start making contributions.
+
+If you have gotten to this far in the process and are feeling confident about your new recruit, got back to the open positions board and move your recruitment card from the role column to the 'filled' column.
 
 
 <br><br><br>
