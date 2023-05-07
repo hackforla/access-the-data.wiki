@@ -64,7 +64,7 @@ A working document to catalog terms to use and to avoid in ATD UX Writing. This 
 | ------------- | ------------- | ------------- | ------------- |
 | citizen | Reference to users. | community member | The term "citizens" was being used to refer to users. To ensure inclusive language, it is important to avoid assuming that all users are native or naturalized U.S. citizens. |
 | data literacy | Originally, Access the Data was going to have an educational module. This is on hold. In our current iteration, we do not want to imply that Access the Data is a place. | [none: avoid] | Agreed at 08-31-22 meeting that the term should be discontinued because project no longer is focusing on providing data literacy. |
-| dducation; <br> dducational resources | Reference to ATD providing educational information that enhances data literacy. | [none: avoid] | No longer providing education on ATD. |
+| education; <br> educational resources | Reference to ATD providing educational information that enhances data literacy. | [none: avoid] | No longer providing education on ATD. |
 | modules | Reference to educational data literacy modules. | [none: avoid] | No longer going to provide modules on ATD. |
 | open source data; <br> open-source data; <br> Open-data sources | Descriptor of the type of data one is accessing via ATD. | open-access data; <br> public data; <br> open data; <br> open government data; <br> open government data sources; <br> public data sources | It was stated by a project team developer, Judson, that the term "open-source" is inaccurate as it pertains to the data, as open-source refers to the source code. But, the project is "open-access." The term "open-access data" should be used instead. |
 | resource catalog | Reference to the ATD data catalog. | open-access data catalog; <br> open-data catalog | Clarification issue - the term "resource catalog" is vague. |
@@ -74,11 +74,11 @@ A working document to catalog terms to use and to avoid in ATD UX Writing. This 
 <br>
 
 ## Nomenclature Audit
-Version date: 09-20-2022
 
 <br>
 
 ### Findings and Recommendations
+Version date: 09-20-2022
 | Findings | |
 | ------------- | ------------- |
 | **Finding #1 - Accuracy** |
@@ -113,9 +113,190 @@ Version date: 09-20-2022
 <br>
 
 ### UX Recruitment Language
+Version date: 09-12-2022
+| | Noun Phrases  | Notes | | Verb Phrases Notes | Notes | | Additional Noteworthy Adjectives | Notes |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| ***Who ATD is - the People*** | Hack for LA  | described as a "brigade of Code for America" |
+| | brigade of Code for America | What Hack for LA is described as |
+| | volunteer | ATD UX Researchers describing selves as volunteers |
+| | Access the Data |
+| <br><br><br> |
+| ***What the ATD Project is*** | resource of information and training | Reference to what ATD is | | | | | Transparent | describes project |
+| | workflow | How ATD is completing this project | | | | | open-source | describes project |
+| | project | Descriptor of what ATD is; "this project" |
+| | free resource | ATD is described as a free resource |
+| | [open-source data](https://github.com/hackforla/access-the-data/wiki/UX-Writing-Guide#glossary-of-terms) |
+| <br><br><br> |
+| ***What the ATD Team is Doing*** | | | | developing | Verb to describe the building of ATD |
+| <br><br><br> |
+| ***References to Users*** | community advocates | Reference to target audience |
+| | community activists | Reference to target audience |
+| | communities | what users are impacting |
+| <br><br><br> |
+| ***What Users are Doing*** | advocacy | as in, the work community advocates are doing | | interactions with data |
+| | initiatives | What users are trying to support | | impact | "use data to impact your community" |
+| | involvement | Term to describe actions users are taking; synonym for advocacy; "community involvement;" "involvement in any LA local communities" | | helping | Describes the user's ability to help the project |
+| | work | synonym advocacy | | advocating | Verb to describe actions users take |
+| | community work | synonym advocacy |
+| <br><br><br> |
+| ***How the ATD Project Can Help Users*** | data-drive decisions | What we are claiming can be accomplished with the data | | access open-source data |
+| | desired skills | | | support | Reference to how data can be used to "support your initiatives" |
+| | literacy |
+| | | | | collection | as in, data collection |
+| | | | | analysis | as in, data analysis |
+| | | | | use | as in, using data |
 
+<br>
+<br>
 
+### Hack for LA Page
+Version date: 09-13-2022
+| | Noun Phrases  | Notes | | Verb Phrases Notes | Notes | | Additional Noteworthy Adjectives | Notes |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| ***Who ATD is - the People*** | Access The Data | in page title |
+| | Access the Data |
+| | Current Project Team |
+| | All-Time Contributors |
+| <br><br><br> |
+| ***What the ATD Project is*** | project | "The Access the Data project" | | access | accessing modules and self-teaching content |
+| | modules | to address data literacy needs | | self-teaching |
+| | website | | | find |
+| | | | | use |
+| <br><br><br> |
+| ***What the ATD Team is Doing*** | data literacy education | | | identify where data literacy education is most needed |
 
+<br>
+<br>
+
+### ATD One Sheet
+Version date: 09-13-2022
+| | Noun Phrases  | Notes | | Verb Phrases Notes | Notes | | Additional Noteworthy Adjectives | Notes |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| ***Who ATD is - the People*** | Access the Data |
+| | Hack for LA | icon noted at bottom |
+| <br><br><br> |
+| ***What the ATD Project is*** | MVP (minimum viable product) | | | centralized | "centralized space" | | important | it is important to increase citizens' access... |
+| | space | "centralized space" | | help |
+| | open government data | | | use |
+| | educational resources | | | host |
+| | data |
+| | tool |
+| | project |
+| | catalog of digital resources |
+| | website |
+| <br><br><br> |
+| ***What the ATD Team is Doing*** | local government data | affording access to and understanding of | | identified | | effective |
+| | public website / website | | | increase | citizens' access | | involved |
+| | community | who the public website is for | | access | of govt data |
+| | learning | what the public website helps people do | | understanding |
+| | open source civic tech community | | | envision |
+| | key target personas | what ATD has identified | | create |
+| | persona development | | | knowledge transfer |
+| | interviews | | | growth |
+| | development team | | | pivoted |
+| | resource catalog | | | guiding |
+| | user testing | | | designed |
+| | product | | | recruit |
+| | | | | onboard |
+| | | | | coding |
+| | | | | prototype |
+| | | | | building |
+| <br><br><br> |
+| ***References to Users*** | citizens |
+| | community activists |
+| | municipality |
+| | potential users |
+| | people |
+| <br><br><br> |
+| ***What Users are Doing*** | communities | advocate for communities | | advocate |
+| | local government data | finding, navigating and understanding | | find | | | easy |
+| | | | | navigate |
+| | | | | understand |
+| <br><br><br> |
+| ***How the ATD Project Can Help Users*** | government policies | deal with issue of | | elevate | | | effective | "effective advocates" |
+| | data | deal with issue of | | increase |
+| | data analysis | deal with issue of | | encourage |
+| | advocates | be "effective advocates" | | find |
+| | adoption |
+| | data sets |
+| | tools |
+| | city |
+| | 3rd parties |
+| | publicly available government data sources |
+| | data systems |
+| | applications |
+| | knowledge | increase knowledge |
+| | engagement |
+| | open-source code/data |
+| | existing resources | what people can find via ATD |
+
+<br>
+<br>
+
+### GitHub Main Page
+Version date: 09-13-2022
+| | Noun Phrases  | Notes | | Verb Phrases Notes | Notes | | Additional Noteworthy Adjectives | Notes |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| ***Who ATD is - the People*** | Access the Data |
+| | Hack for LA | icon noted at bottom |
+| <br><br><br> |
+| ***What the ATD Project is*** | MVP (minimum viable product) | | | centralized | "centralized space" | | important | it is important to increase citizens' access... |
+| | space | "centralized space" | | help |
+| | open government data | | | use |
+| | educational resources | | | host |
+| | data |
+| | tool |
+| | project |
+| | catalog of digital resources |
+| | website |
+| <br><br><br> |
+| ***What the ATD Team is Doing*** | local government data | affording access to and understanding of | | identified | | effective |
+| | public website / website | | | increase | citizens' access | | involved |
+| | community | who the public website is for | | access | of govt data |
+| | learning | what the public website helps people do | | understanding |
+| | open source civic tech community | | | envision |
+| | key target personas | what ATD has identified | | create |
+| | persona development | | | knowledge transfer |
+| | interviews | | | growth |
+| | development team | | | pivoted |
+| | resource catalog | | | guiding |
+| | user testing | | | designed |
+| | product | | | recruit |
+| | | | | onboard |
+| | | | | coding |
+| | | | | prototype |
+| | | | | building |
+| <br><br><br> |
+| ***References to Users*** | citizens |
+| | community activists |
+| | municipality |
+| | potential users |
+| | people |
+| <br><br><br> |
+| ***What Users are Doing*** | communities | advocate for communities | | advocate |
+| | local government data | finding, navigating and understanding | | find | | | easy |
+| | | | | navigate |
+| | | | | understand |
+| <br><br><br> |
+| ***How the ATD Project Can Help Users*** | government policies | deal with issue of | | elevate | | | effective | "effective advocates" |
+| | data | deal with issue of | | increase |
+| | data analysis | deal with issue of | | encourage |
+| | advocates | be "effective advocates" | | find |
+| | adoption |
+| | data sets |
+| | tools |
+| | city |
+| | 3rd parties |
+| | publicly available government data sources |
+| | data systems |
+| | applications |
+| | knowledge | increase knowledge |
+| | engagement |
+| | open-source code/data |
+| | existing resources | what people can find via ATD |
+
+<br>
+<br>
 
 
 ## A section for previous work and research
