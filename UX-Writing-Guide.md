@@ -238,62 +238,87 @@ Version date: 09-13-2022
 | | Noun Phrases  | Notes | | Verb Phrases Notes | Notes | | Additional Noteworthy Adjectives | Notes |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
 | ***Who ATD is - the People*** | Access the Data |
-| | Hack for LA | icon noted at bottom |
+| | Hack for LA |
+| | brigade of Code for America |
+| | H4LA | short hand for Hack for LA |
+| | the team |
+| | we |
+| | community | reference to team working on project |
 | <br><br><br> |
-| ***What the ATD Project is*** | MVP (minimum viable product) | | | centralized | "centralized space" | | important | it is important to increase citizens' access... |
-| | space | "centralized space" | | help |
-| | open government data | | | use |
-| | educational resources | | | host |
-| | data |
+| ***What the ATD Project is*** | hypothesis | | | having |
+| | centralized space | | | help |
+| | open government data | | | hosts |
+| | educational resources |
+| | tool | "tool that any municipality" |
+| | catalog |
+| | government data sources | what |
+| | open data literacy resources |
+| | product | "one in a series of products" |
+| | Citizen Engagement Collection | the product is identified as being a part of |
+| | website |
+| | open government data sources |
 | | tool |
 | | project |
-| | catalog of digital resources |
-| | website |
 | <br><br><br> |
-| ***What the ATD Team is Doing*** | local government data | affording access to and understanding of | | identified | | effective |
-| | public website / website | | | increase | citizens' access | | involved |
-| | community | who the public website is for | | access | of govt data |
-| | learning | what the public website helps people do | | understanding |
-| | open source civic tech community | | | envision |
-| | key target personas | what ATD has identified | | create |
-| | persona development | | | knowledge transfer |
-| | interviews | | | growth |
-| | development team | | | pivoted |
-| | resource catalog | | | guiding |
-| | user testing | | | designed |
-| | product | | | recruit |
-| | | | | onboard |
-| | | | | coding |
-| | | | | prototype |
-| | | | | building |
+| ***What the ATD Team is Doing*** | local government data | affording access to and understanding of | | increase | citizens' access | | imperative |
+| | MVP | | | access | of govt data |
+| | city of Los Angeles | | | envision |
+| | Sustainable Development Goals | helping LA achieve these | | testing |
+| | United Nations | Refer to the sustainable dev goals | | creating |
+| | Target 16.8 of the Sustainable Development Goals | which is defined on the GitHub | | helping |
+| | | | | working |
+| | | | | support |
 | <br><br><br> |
-| ***References to Users*** | citizens |
-| | community activists |
+| ***References to Users*** | community activists |
 | | municipality |
-| | potential users |
-| | people |
+| | citizens |
+| | data experts |
+| | Los Angeles County | ostensibly where users are located |
 | <br><br><br> |
-| ***What Users are Doing*** | communities | advocate for communities | | advocate |
-| | local government data | finding, navigating and understanding | | find | | | easy |
-| | | | | navigate |
+| ***What Users are Doing*** | communities | advocate for communities | | use | | | easy |
+| | advocate | | | adopt |
+| | communities | | | find |
+| | local government data | | | navigate |
 | | | | | understand |
 | <br><br><br> |
-| ***How the ATD Project Can Help Users*** | government policies | deal with issue of | | elevate | | | effective | "effective advocates" |
-| | data | deal with issue of | | increase |
-| | data analysis | deal with issue of | | encourage |
-| | advocates | be "effective advocates" | | find |
-| | adoption |
-| | data sets |
-| | tools |
-| | city |
-| | 3rd parties |
-| | publicly available government data sources |
-| | data systems |
-| | applications |
-| | knowledge | increase knowledge |
-| | engagement |
-| | open-source code/data |
-| | existing resources | what people can find via ATD |
+| ***How the ATD Project Can Help Users*** | government policies | deal with issue of | | | | | effective | "effective advocates" |
+| | data | deal with issue of |
+| | data analysis | deal with issue of |
+| | advocates | be "effective advocates" |
+| <br><br><br> |
+| ***How the Public Can Participate in Building ATD*** | GitHub | reference to tools being used | | explore | | | inactive |
+| | Slack | reference to tools being used | | read |
+| | Figma | reference to tools being used | | see |
+| | Google Suite | reference to tools being used | | reach out |
+| | CKAN | reference to tools being used | | ask |
+| | Project Management Board | reference to tools being used | | manage |
+| | work | | | join |
+| | purpose | | | up to |
+| | vision | | | like |
+| | meetings | | | self invite |
+| | Slack workspace | | | introducing |
+| | Slack channel | | | identifying |
+| | skills | | | contribute |
+| | onboarding | | | offer |
+| | required actions | | | request |
+| | access | | | complete |
+| | repo | | | edit |
+| | Team Roster | | | limited |
+| | Drop-off policy | refer to drop-off policy enforcement | | unassigned |
+| | code of conduct | refer to drop-off policy enforcement |
+| | leadership team (PMs + leads) | refer to drop-off policy enforcement |
+| | volunteer | refer to drop-off policy enforcement |
+| | team meetings | refer to drop-off policy enforcement |
+| | two weeks | refer to drop-off policy enforcement |
+| | prior explanation | refer to drop-off policy enforcement |
+| | status | refer to drop-off policy enforcement |
+| | coordination | refer to drop-off policy enforcement |
+| | issues | refer to drop-off policy enforcement |
+| | questions |
+| | comments |
+| | [accessthedata@hackforla.org](mailto:accessthedata@hackforla.org). |
+| | readme |
+| | Jessica Sand | reference to a readme |
 
 <br>
 <br>
