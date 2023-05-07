@@ -22,7 +22,7 @@ The ATD brand writing tone has been described as:
 <br>
 
 ## Brand Voice Chart (includes Example Text)
-Version date: 09-07-2022
+Version date: 09-07-2022 by Matt Kushin
 
 <br>
 
@@ -30,6 +30,8 @@ Version date: 09-07-2022
 1. Decide which product principle you want to emphasize with a piece of text.
 2. Use the aspects of voice for that product principle when writing or editing the text.
 3. If you are unsure of which product principle fits best for a piece of text, use more than 1 product principle to write multiple versions of the text. Discuss and decide which works best.
+
+<br>
 
 | Product Principles | SIMPLE | TRUSTWORTHY | EMPOWERING | FRIENDLY |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
@@ -78,7 +80,10 @@ A working document to catalog terms to use and to avoid in ATD UX Writing. This 
 <br>
 
 ### Findings and Recommendations
-Version date: 09-20-2022
+Version date: 09-20-2022 by Matt Kushin
+
+<br>
+
 | Findings | |
 | ------------- | ------------- |
 | **Finding #1 - Accuracy** |
@@ -113,7 +118,10 @@ Version date: 09-20-2022
 <br>
 
 ### UX Recruitment Language
-Version date: 09-12-2022
+Version date: 09-12-2022 by Matt Kushin
+
+<br>
+
 | | Noun Phrases  | Notes | | Verb Phrases Notes | Notes | | Additional Noteworthy Adjectives | Notes |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
 | ***Who ATD is - the People*** | Hack for LA  | described as a "brigade of Code for America" |
@@ -150,7 +158,10 @@ Version date: 09-12-2022
 <br>
 
 ### Hack for LA Page
-Version date: 09-13-2022
+Version date: 09-13-2022 by Matt Kushin
+
+<br>
+
 | | Noun Phrases  | Notes | | Verb Phrases Notes | Notes | | Additional Noteworthy Adjectives | Notes |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
 | ***Who ATD is - the People*** | Access The Data | in page title |
@@ -169,7 +180,10 @@ Version date: 09-13-2022
 <br>
 
 ### ATD One Sheet
-Version date: 09-13-2022
+Version date: 09-13-2022 by Matt Kushin
+
+<br>
+
 | | Noun Phrases  | Notes | | Verb Phrases Notes | Notes | | Additional Noteworthy Adjectives | Notes |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
 | ***Who ATD is - the People*** | Access the Data |
@@ -234,7 +248,10 @@ Version date: 09-13-2022
 <br>
 
 ### GitHub Main Page
-Version date: 09-13-2022
+Version date: 09-13-2022 by Matt Kushin
+
+<br>
+
 | | Noun Phrases  | Notes | | Verb Phrases Notes | Notes | | Additional Noteworthy Adjectives | Notes |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
 | ***Who ATD is - the People*** | Access the Data |
@@ -322,6 +339,106 @@ Version date: 09-13-2022
 
 <br>
 <br>
+
+### Website
+Version date: 09-14-2022 by Matt Kushin
+
+Note:
+- Menu was left out of this audit because a new architecture has been developed. See [Website Architecture]().
+- "Modules" and "311 Data" pages were left out because they are being removed in the new website design.
+
+<br>
+
+| | Noun Phrases  | Notes | | Verb Phrases Notes | Notes | | Additional Noteworthy Adjectives | Notes |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| ***Who ATD is - the People*** | Access the Data |
+| | Hack for LA |
+| | brigade of Code for America |
+| | H4LA | short hand for Hack for LA |
+| | the team |
+| | we |
+| | community | reference to team working on project |
+| <br><br><br> |
+| ***What the ATD Project is*** | hypothesis | | | having |
+| | centralized space | | | help |
+| | open government data | | | hosts |
+| | educational resources |
+| | tool | "tool that any municipality" |
+| | catalog |
+| | government data sources | what |
+| | open data literacy resources |
+| | product | "one in a series of products" |
+| | Citizen Engagement Collection | the product is identified as being a part of |
+| | website |
+| | open government data sources |
+| | tool |
+| | project |
+| <br><br><br> |
+| ***What the ATD Team is Doing*** | local government data | affording access to and understanding of | | increase | citizens' access | | imperative |
+| | MVP | | | access | of govt data |
+| | city of Los Angeles | | | envision |
+| | Sustainable Development Goals | helping LA achieve these | | testing |
+| | United Nations | Refer to the sustainable dev goals | | creating |
+| | Target 16.8 of the Sustainable Development Goals | which is defined on the GitHub | | helping |
+| | | | | working |
+| | | | | support |
+| <br><br><br> |
+| ***References to Users*** | community activists |
+| | municipality |
+| | citizens |
+| | data experts |
+| | Los Angeles County | ostensibly where users are located |
+| <br><br><br> |
+| ***What Users are Doing*** | communities | advocate for communities | | use | | | easy |
+| | advocate | | | adopt |
+| | communities | | | find |
+| | local government data | | | navigate |
+| | | | | understand |
+| <br><br><br> |
+| ***How the ATD Project Can Help Users*** | government policies | deal with issue of | | | | | effective | "effective advocates" |
+| | data | deal with issue of |
+| | data analysis | deal with issue of |
+| | advocates | be "effective advocates" |
+| <br><br><br> |
+| ***How the Public Can Participate in Building ATD*** | GitHub | reference to tools being used | | explore | | | inactive |
+| | Slack | reference to tools being used | | read |
+| | Figma | reference to tools being used | | see |
+| | Google Suite | reference to tools being used | | reach out |
+| | CKAN | reference to tools being used | | ask |
+| | Project Management Board | reference to tools being used | | manage |
+| | work | | | join |
+| | purpose | | | up to |
+| | vision | | | like |
+| | meetings | | | self invite |
+| | Slack workspace | | | introducing |
+| | Slack channel | | | identifying |
+| | skills | | | contribute |
+| | onboarding | | | offer |
+| | required actions | | | request |
+| | access | | | complete |
+| | repo | | | edit |
+| | Team Roster | | | limited |
+| | Drop-off policy | refer to drop-off policy enforcement | | unassigned |
+| | code of conduct | refer to drop-off policy enforcement |
+| | leadership team (PMs + leads) | refer to drop-off policy enforcement |
+| | volunteer | refer to drop-off policy enforcement |
+| | team meetings | refer to drop-off policy enforcement |
+| | two weeks | refer to drop-off policy enforcement |
+| | prior explanation | refer to drop-off policy enforcement |
+| | status | refer to drop-off policy enforcement |
+| | coordination | refer to drop-off policy enforcement |
+| | issues | refer to drop-off policy enforcement |
+| | questions |
+| | comments |
+| | [accessthedata@hackforla.org](mailto:accessthedata@hackforla.org). |
+| | readme |
+| | Jessica Sand | reference to a readme |
+
+<br>
+<br>
+
+
+
 
 
 ## A section for previous work and research
