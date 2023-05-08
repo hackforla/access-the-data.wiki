@@ -3,10 +3,9 @@
 ### Step 1: See if Access the Data has any open positions
 Check out our open positions section [HERE](https://github.com/hackforla/access-the-data/wiki/Open-Roles).
 
-**Before continuing, please ask yourself these questions:**
- - **Do you have the skills required to perform the work needed?**
- - **Can you realistically commit to working on this project for at least six months, working about six hours a week?**
- - **Are you available at the posted meeting times?**
+<p align="center">
+<img width="630" alt="Screen Shot 2023-05-08 at 13 30 43" src="https://user-images.githubusercontent.com/98370780/236927983-f5c27489-fcf8-4f6d-bd6c-263fe915d8ee.png">
+</p>
 
 If you see something you are interested in and
 - You **ARE** a member of Hack for LA -> message the #access-the-data Slack channel about your interest
