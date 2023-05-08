@@ -9,9 +9,9 @@ Check out our open positions section here.
  - Are you available at the posted meeting times?
 
 If you see something you are interested in and
-- You **are** a member of Hack for LA, message the #access-the-data Slack channel about your interest
+- You **ARE** a member of Hack for LA, message the #access-the-data Slack channel about your interest
 OR
-- You are **NOT** a member of Hack for LA, email accessthedata@hackforla.org about your interest
+- You **ARE NOT** a member of Hack for LA, email accessthedata@hackforla.org about your interest
 
 If you are not a member of Hack for LA and the PM has agreed to let you onto the project, you will need to...
 <br>
