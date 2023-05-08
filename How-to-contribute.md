@@ -15,8 +15,8 @@ If you see something you are interested in and
 
 If you are not a member of Hack for LA and the PM has agreed to let you onto the project, you will need to...
 <br>
-
-
+<br>
+<br>
 ### Step 2: Join Hack for LA
 _If you are already a Hack for LA volunteer, you can skip this section._
 
@@ -24,8 +24,8 @@ Access the Data is a Hack for LA product, and all volunteers working on the proj
 
 [CLICK HERE to go to Hack for LA's Getting Started page.](https://www.hackforla.org/getting-started)
 <br>
-
-
+<br>
+<br>
 ### Step 3: Join Access the Data
 Once a PM has approved you coming onto the project, you will need to be onboarded.  This will include:
 - You filling in your information to our team roster
