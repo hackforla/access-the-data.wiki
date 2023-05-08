@@ -1,7 +1,7 @@
 ## How to contribute to Access the Data
 
 ### Step 1: See if Access the Data has any open positions
-Check out our open positions section here.
+Check out our open positions section [HERE](https://github.com/hackforla/access-the-data/wiki/Open-Roles).
 
 **Before continuing, please ask yourself these questions:**
  - Do you have the skills required to perform the work needed?
