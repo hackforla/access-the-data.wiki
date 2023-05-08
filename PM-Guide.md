@@ -380,7 +380,9 @@ There are two places we post open roles for Access the Data:
 1. The Community of Practice open roles boards 
 
 To create a posting in the AtD Open Roles wiki, navigate to the [wiki](https://github.com/hackforla/access-the-data/wiki/Open-Roles) and click the `edit` button.  Use this example for what needs to be in there:<br>
+<p align="center">
 <img width="732" alt="Screen Shot 2023-05-08 at 14 53 43" src="https://user-images.githubusercontent.com/98370780/236945867-acd401ad-42e8-4b80-97cf-d1a44db9a542.png">
+</p>
 
 Next you will want to post on Open Role card on the Community of Practice board.  The project volunteers come from the various Hack for LA Communities of Practice.  Find to the appropriate Community of Practice GitHub repo, navigate to their project boards, and go into their Open Roles board.  Here is a shortcut to all of the open roles boards:<br><br>
 _[UX/UI Design](https://github.com/hackforla/UI-UX/projects/3)_ <br>
