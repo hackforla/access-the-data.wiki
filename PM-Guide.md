@@ -372,7 +372,7 @@ To help move this process along more swiftly here are some issue templates for o
 
 
 <br><br>
-#### 1.4.2 Posting open positions
+#### 1.4.2 Posting open roles
 The project volunteers come from the various Hack for LA Communities of practice.  To find volunteers, go to the appropriate Community of Practice GitHub repo, navigate to their project boards, and go into their Open Roles board.  Here is a shortcut to all of the open roles boards:<br>
 _[UX/UI Design](https://github.com/hackforla/UI-UX/projects/3)_ <br>
 _[UX/UI Research](https://github.com/hackforla/UI-UX/projects/2)_ <br>
