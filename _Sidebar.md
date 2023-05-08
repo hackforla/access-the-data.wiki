@@ -6,7 +6,7 @@
 ### AtD Team
 - [Our Team](https://github.com/hackforla/access-the-data/wiki/AtD-Team)
 - [How to Contribute](https://github.com/hackforla/access-the-data/wiki/How-to-contribute)
-   - Open Roles
+   - [Open Roles](https://github.com/hackforla/access-the-data/wiki/Open-Roles)
 
 ### Products 
 - [[Website / Data Catalog |ATD Website Overview]]
