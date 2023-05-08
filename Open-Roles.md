@@ -20,9 +20,10 @@ Skills needed or willing to be learned:
 - Creating and managing Zoom rooms
 - Creating project documentation (Project charters, communications, etc.)
 
-Time commitments:
-- 1 50-minute PM meeting a week
-- 50-minute Team meeting every Wednesday 5:00-5:50pm PT
-- 3-4 hours of work
+Time commitment: 5-6 hours a week
+   - 1 50-minute PM meeting a week
+   - 1 50-minute Team meeting every Wednesday 5:00-5:50pm PT
+   - 3-4 hours of work
+
 
 Please reach out to [aj price](https://hackforla.slack.com/team/U02UZ5BK8UB) on Slack if you are interested.
