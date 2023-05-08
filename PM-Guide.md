@@ -345,7 +345,7 @@ Here are some tips:
 <br><br>
 ### 1.4 Managing the Team
    _1.4.1 [Onboarding/offboarding](https://github.com/hackforla/access-the-data/wiki/PM-Guide#141-onboarding/offboarding) <br>_
-   _1.4.2 [Posting open positions](https://github.com/hackforla/access-the-data/wiki/PM-Guide#142-posting-open-positions) <br>_
+   _1.4.2 [Posting open roles](https://github.com/hackforla/access-the-data/wiki/PM-Guide#142-posting-open-roles) <br>_
 
 
 
