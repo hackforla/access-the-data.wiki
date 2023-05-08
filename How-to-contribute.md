@@ -4,9 +4,9 @@
 Check out our open positions section [HERE](https://github.com/hackforla/access-the-data/wiki/Open-Roles).
 
 **Before continuing, please ask yourself these questions:**
- - Do you have the skills required to perform the work needed?
- - Can you realistically commit to working on this project for at least six months, working about six hours a week?
- - Are you available at the posted meeting times?
+ - **Do you have the skills required to perform the work needed?**
+ - **Can you realistically commit to working on this project for at least six months, working about six hours a week?**
+ - **Are you available at the posted meeting times?**
 
 If you see something you are interested in and
 - You **ARE** a member of Hack for LA -> message the #access-the-data Slack channel about your interest
