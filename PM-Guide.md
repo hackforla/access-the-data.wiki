@@ -373,7 +373,16 @@ To help move this process along more swiftly here are some issue templates for o
 
 <br><br>
 #### 1.4.2 Posting open roles
-The project volunteers come from the various Hack for LA Communities of practice.  To find volunteers, go to the appropriate Community of Practice GitHub repo, navigate to their project boards, and go into their Open Roles board.  Here is a shortcut to all of the open roles boards:<br>
+_A issue template for posting open roles can be found [HERE](https://github.com/hackforla/access-the-data/issues/new?assignees=&labels=feature%3A+administrative%2C+role%3A+project+management%2C+size%3A+1+pt&template=recruit---post-for-new-volunteer.md&title=Recruit+new+%5BROLE%5D)._<br>
+
+There are two places we post open roles for Access the Data:
+1. The [Open Roles wiki](https://github.com/hackforla/access-the-data/wiki/Open-Roles)
+1. The Community of Practice open roles boards 
+
+To create a posting in the AtD Open Roles wiki, navigate to the [wiki](https://github.com/hackforla/access-the-data/wiki/Open-Roles) and click the `edit` button.  Use this example for what needs to be in there:<br>
+<img width="732" alt="Screen Shot 2023-05-08 at 14 53 43" src="https://user-images.githubusercontent.com/98370780/236945867-acd401ad-42e8-4b80-97cf-d1a44db9a542.png">
+
+Next you will want to post on Open Role card on the Community of Practice board.  The project volunteers come from the various Hack for LA Communities of Practice.  Find to the appropriate Community of Practice GitHub repo, navigate to their project boards, and go into their Open Roles board.  Here is a shortcut to all of the open roles boards:<br><br>
 _[UX/UI Design](https://github.com/hackforla/UI-UX/projects/3)_ <br>
 _[UX/UI Research](https://github.com/hackforla/UI-UX/projects/2)_ <br>
 _[UX/UI Writing](https://github.com/hackforla/UI-UX/projects/7)_ <br>
