@@ -5,27 +5,31 @@ GitHub: [@mxajprice](https://github.com/mxajPrice) <br>
 Slack: [@ajPrice](https://hackforla.slack.com/team/U02UZ5BK8UB) <br>
 LinkedIn: https://www.linkedin.com/in/mxajprice/
 
-### Aparna Gopal (she/her), UX Research
+### Aparna Gopal (she/her), UX Research<br>
 GitHub: [@Aparna1Gopal](https://github.com/Aparna1Gopal) <br>
 Slack: [@Aparna Gopal](https://hackforla.slack.com/team/U0245UJP868) <br>
 LinkedIn: https://www.linkedin.com/in/aparnagopal/ <br>
 Professional Page: https://www.aparnagopal.com/ <br>
 
-### Deepa Mohan (she/her), UX Design
+### Deepa Mohan (she/her), UX Design<br.
 GitHub: [@deepamohan22](https://github.com/deepamohan22) <br>
 Slack: [@Deepa Mohan](https://hackforla.slack.com/team/U033H9HT0P2) <br>
+LinkedIn: https://www.linkedin.com/in/deepa-mohan-140257139/<br>
 
-### Leslie Luk (she/her), UX Writer
+### Leslie Luk (she/her), UX Writer<br>
 GitHub: [@lesUXW](https://github.com/lesUXW) <br>
 Slack: [@Leslie](https://hackforla.slack.com/team/U04960088CV) <br>
+LinkedIn: https://www.linkedin.com/in/leslie-luk-ux/<br>
 
 ### Judson Lester (he/him), Developer
 GitHub: [@nyarly](https://github.com/nyarly) <br>
 Slack: [@Judson](https://hackforla.slack.com/team/U9NFW84QK) <br>
+LinkedIn: https://www.linkedin.com/in/judsonlester/<br>
 
 ### Tony Delgado (he/him), Developer
 GitHub: [@TonyDelgadoWillis](https://github.com/TonyDelgadoWillis) <br>
 Slack: [@TonyDW](https://hackforla.slack.com/team/U05422GPUQ2) <br>
+LinkedIn: https://www.linkedin.com/in/tony-delgado-willis/<br>
 
 ***
 
