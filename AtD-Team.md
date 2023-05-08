@@ -11,7 +11,7 @@ Slack: [@Aparna Gopal](https://hackforla.slack.com/team/U0245UJP868) <br>
 LinkedIn: https://www.linkedin.com/in/aparnagopal/ <br>
 Professional Page: https://www.aparnagopal.com/ <br>
 
-### Deepa Mohan (she/her), UX Design<br.
+### Deepa Mohan (she/her), UX Design<br>
 GitHub: [@deepamohan22](https://github.com/deepamohan22) <br>
 Slack: [@Deepa Mohan](https://hackforla.slack.com/team/U033H9HT0P2) <br>
 LinkedIn: https://www.linkedin.com/in/deepa-mohan-140257139/<br>
