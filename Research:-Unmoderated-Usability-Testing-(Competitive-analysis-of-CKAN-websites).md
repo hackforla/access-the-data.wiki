@@ -13,11 +13,10 @@ June 18, 2022
 Completed 
 
 ## All Issues
-[Competitive analysis (unmoderated usability testing) of CKAN websites - Userflows](https://github.com/hackforla/access-the-data/issues/191)
-
-Impact of this UXR Project:
-
-- [Feature: Tracking Tool](https://github.com/hackforla/access-the-data/issues/247) 
+- Label: [Research: Benchmarking](https://github.com/hackforla/access-the-data/issues?q=benchmarking)
+- [Competitive analysis (unmoderated usability testing) of CKAN websites - Userflows](https://github.com/hackforla/access-the-data/issues/191)
+- Impact of this UXR Project:
+   - [Feature: Tracking Tool](https://github.com/hackforla/access-the-data/issues/247) 
 
 ## Outstanding task items
 
