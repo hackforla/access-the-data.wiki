@@ -35,7 +35,7 @@ The purpose of this desk research is to identify existing best practices & resea
 ## All Issues
 - Label: Research: Benchmarking
 - [Benchmarking task flows of data points [by conducting a comparative analysis of CKAN websites]](https://github.com/hackforla/access-the-data/issues/192)
-- **Impact of this UXR Project**
+- Impact of this UXR Project
    - [Reorganize Home Page](https://github.com/hackforla/access-the-data/issues/255)
    - [ATD Glossary (public facing)](https://github.com/hackforla/access-the-data/issues/256)
    - [Identifying the Information Architecture (IA) for the Search Bar feature, using CKAN benchmarking](https://github.com/hackforla/access-the-data/issues/274)
