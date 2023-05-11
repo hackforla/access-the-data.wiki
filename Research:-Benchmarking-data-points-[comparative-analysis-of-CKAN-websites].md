@@ -33,6 +33,7 @@ The purpose of this desk research is to identify existing best practices & resea
 - Benchmarking the above 3 CKAN websites based on existing standards & best practices, will support in further developing Access the Data's product features (for the website & mobile application) 
 
 ## All Issues
+- Label: Research: Benchmarking
 - [Benchmarking task flows of data points [by conducting a comparative analysis of CKAN websites]](https://github.com/hackforla/access-the-data/issues/192)
 - Impact of this UXR Project
    - [Reorganize Home Page](https://github.com/hackforla/access-the-data/issues/255)
