@@ -44,11 +44,11 @@ April - May 2023
 
 ### Synthesis (Dovetail or Miro or Figjam)
 * [Content Analysis](https://drive.google.com/drive/u/1/folders/1lfzxlBEdfix_IsNoa_13hP8QopN2fn7z) 
-* Information Architecture - Tree
+
 
 ### Presentation of Findings	
 - [Research Presentation/Report](https://drive.google.com/drive/u/1/folders/1VJosqzA0PWZZoQmiQZ8KW9YggWkPpj_W)
-* [Information Architecture - Tree](https://docs.google.com/spreadsheets/d/1ZHC70CB-5iCm-5JVDOo4j45SU4_V2FBxJVUExvs_1Yk/edit#gid=0)
+- [Information Architecture - Tree presented on spreadsheet](https://docs.google.com/spreadsheets/d/1ZHC70CB-5iCm-5JVDOo4j45SU4_V2FBxJVUExvs_1Yk/edit#gid=0)
 
 
 ### Action Items Spreadsheet
