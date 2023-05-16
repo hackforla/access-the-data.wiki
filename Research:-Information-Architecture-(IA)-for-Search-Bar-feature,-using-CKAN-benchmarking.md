@@ -6,11 +6,8 @@ April - May 2023
 ## Summary of Research
 
 ### Question
-- What is the Information Architecture of the data points across the selected CKAN websites?
-- What are all the available task flows of the data points on the selected CKAN websites?
 
 ### Purpose
-The primary goal is to focus on identifying all existing data points and taskflows on the landing page of the CKAN websites. The goal is to deep dive into this particular feature (data points) & benchmark it. 
 
 ### Methods
 - Prioritization Workshops with Team
@@ -34,6 +31,7 @@ The primary goal is to focus on identifying all existing data points and taskflo
 ## Assets
 
 ### Google Drive Folders
+[IA for Search Bar feature, using CKAN benchmarking](https://drive.google.com/drive/u/1/folders/1VJosqzA0PWZZoQmiQZ8KW9YggWkPpj_W)
 
 ### Research Plan  
 
@@ -42,14 +40,16 @@ The primary goal is to focus on identifying all existing data points and taskflo
 ### Scripts
 
 ### Interview recordings & Transcripts
-[Data Collection - content analysis of selected 6 CKAN websites]()
+[Data Collection: Team Workshops](https://drive.google.com/drive/u/1/folders/1lfzxlBEdfix_IsNoa_13hP8QopN2fn7z)
 
 ### Synthesis (Dovetail or Miro or Figjam)
-[Thematic Analysis - FigJam]() 
+* [Content Analysis](https://drive.google.com/drive/u/1/folders/1lfzxlBEdfix_IsNoa_13hP8QopN2fn7z) 
+* Information Architecture - Tree
 
 ### Presentation of Findings	
-- [Research Presentation]()
-- [Research Report]()
+- [Research Presentation/Report](https://drive.google.com/drive/u/1/folders/1VJosqzA0PWZZoQmiQZ8KW9YggWkPpj_W)
+* [Information Architecture - Tree](https://docs.google.com/spreadsheets/d/1ZHC70CB-5iCm-5JVDOo4j45SU4_V2FBxJVUExvs_1Yk/edit#gid=0)
+
 
 ### Action Items Spreadsheet
 
