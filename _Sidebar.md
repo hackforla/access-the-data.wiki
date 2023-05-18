@@ -12,7 +12,7 @@
 - [[Website / Data Catalog |ATD Website Overview]]
 
 ### Team Assets and Tools 
-- [Research](https://github.com/hackforla/access-the-data/wiki/Research-Guides)
+- [Research](https://github.com/hackforla/access-the-data/wiki/Research)
 - [Copy](https://github.com/hackforla/access-the-data/wiki/Copy-Guide)
 - [UX Writing Guide](https://github.com/hackforla/access-the-data/wiki/UX-Writing-Guide) 
 - [Design](https://github.com/hackforla/access-the-data/wiki/Design-Guides)
