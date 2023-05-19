@@ -19,7 +19,7 @@ How do the product features on the benchmarked CKAN websites align with the team
 
 ### Methods
 - Step 1: [Prioritization Workshops](https://www.nngroup.com/articles/5-ux-workshops/) with Team
-- Step 2: [Forced Ranking](https://www.nngroup.com/articles/workshop-activities/)with Team
+- Step 2: [Forced Ranking](https://www.nngroup.com/articles/workshop-activities/) with Team
 
 Definition
 * Prioritization workshops: Build consensus on which features customers (or other stakeholders) value most and prioritize them
