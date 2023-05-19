@@ -14,7 +14,7 @@ The 3 benchmarked CKAN websites are as follows:
 How do the product features on the benchmarked CKAN websites align with the team's product roadmap & prioritisation requirements?
 
 ### Purpose
-* Identifying the Information Architecture of the Search Bar feature was vital as this is a repetitive feature on the home page/landing page of both Access the Data & the benchmarked CKANs. It is a data entry point and occurs three (3) times across the home page/landing page which is a testimony to the importance of further building this feature. 
+* Identifying the Information Architecture of the Search Bar feature was vital as this is a repetitive feature on the home page/landing page of both Access the Data & the benchmarked CKANs. It is the [data point](https://github.com/hackforla/access-the-data/wiki/Research:-Benchmarking-data-points-%5Bcomparative-analysis-of-CKAN-websites%5D) and occurs three (3) times across the home page/landing page which is a testimony to the importance of building this feature first. 
 * This is also in line with the request from the development team to start building the features on the home/landing page. Such that overlaps with the product roadmap of the Project Management, Product Management & Engineering teams.  
 
 ### Methods
