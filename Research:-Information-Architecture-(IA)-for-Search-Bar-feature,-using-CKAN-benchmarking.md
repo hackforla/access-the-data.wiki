@@ -11,12 +11,15 @@ The 3 benchmarked CKAN websites are as follows:
 * [Data.Gov](https://catalog.data.gov/dataset?q=)
 
 ### Question
+How do the product features on the benchmarked CKAN websites align with the team's product roadmap & prioritisation requirements?
 
 ### Purpose
+* Identifying the Information Architecture of the Search Bar feature was vital as this is a repetitive feature on the home page/landing page of both Access the Data & the benchmarked CKANs. It is a data entry point and occurs three (3) times across the home page/landing page which is a testimony to the importance of further building this feature. 
+* This is also in line with the request from the development team to start building the features on the home/landing page. Such that overlaps with the product roadmap of the Project Management, Product Management & Engineering teams.  
 
 ### Methods
 - Step 1: [Prioritization Workshops](https://www.nngroup.com/articles/5-ux-workshops/) with Team
-- Step 2: [Forced Ranking](https://www.nngroup.com/articles/workshop-activities/)
+- Step 2: [Forced Ranking](https://www.nngroup.com/articles/workshop-activities/)with Team
 
 Definition
 * Prioritization workshops: Build consensus on which features customers (or other stakeholders) value most and prioritize them
@@ -25,6 +28,7 @@ Definition
 ## Current Status
 - Data collection and data analysis complete
 - Benchmarked the Search Bar Feature
+
 
 ## All Issues
 - Label: [Research: Benchmarking](https://github.com/hackforla/access-the-data/issues?q=benchmarking)
