@@ -22,7 +22,7 @@ Conducted collaborative participatory action research workshops. The workshops w
 - Step 1: [Prioritization Workshops](https://www.nngroup.com/articles/5-ux-workshops/) with cross-functional Team
 - Step 2: [Forced Ranking](https://www.nngroup.com/articles/workshop-activities/) with cross-functional Team
 
-Definition
+Definitions
 * Prioritization workshops: Build consensus on which features customers (or other stakeholders) value most and prioritize them
 * Forced ranking is the foundation of any prioritization exercise, including dot voting, prioritization matrixing, the $100 test, and the NUF (new, useful, feasible) test. Forced ranking is any collaborative prioritization activity that directly weighs items against each other in order to create a strict order.
 * Cross-functional Team of Access the Data Includes: Product Owner, Project Manager, Product Manager, UX Designer, UX Writer, UX Researcher, Developers
