@@ -4,13 +4,23 @@
 April - May 2023
 
 ## Summary of Research
+The Information Architecture (IA) of the 'Search Bar feature' is being built based on the options available across the three benchmarked CKAN websites
+The 3 benchmarked CKAN websites are as follows:
+* [opendata.swiss](https://opendata.swiss/en/dataset?q=)
+* [openAfrica](https://africaopendata.org/dataset?q=)
+* [Data.Gov](https://catalog.data.gov/dataset?q=)
 
 ### Question
 
 ### Purpose
 
 ### Methods
-- Prioritization Workshops with Team
+- Step 1: [Prioritization Workshops](https://www.nngroup.com/articles/5-ux-workshops/) with Team
+- Step 2: [Forced Ranking](https://www.nngroup.com/articles/workshop-activities/)
+
+Definition
+* Prioritization workshops: Build consensus on which features customers (or other stakeholders) value most and prioritize them
+* Forced ranking is the foundation of any prioritization exercise, including dot voting, prioritization matrixing, the $100 test, and the NUF (new, useful, feasible) test.Forced ranking is any collaborative prioritization activity that directly weighs items against each other in order to create a strict order.
 
 ## Current Status
 - Data collection and data analysis complete
