@@ -18,6 +18,7 @@ How do the product features on the benchmarked CKAN websites align with the team
 * This is also in line with the request from the development team to start building the features on the home/landing page. Such that overlaps with the product roadmap of the Project Management, Product Management & Engineering teams.  
 
 ### Methods
+Conducted collaborative participatory action research workshops. The workshops were _iterative_ wherein research findings from Step 1 led to Step 2. 
 - Step 1: [Prioritization Workshops](https://www.nngroup.com/articles/5-ux-workshops/) with cross-functional Team
 - Step 2: [Forced Ranking](https://www.nngroup.com/articles/workshop-activities/) with cross-functional Team
 
@@ -28,7 +29,13 @@ Definition
 
 ## Current Status
 - Data collection and data analysis complete
-- Benchmarked the Search Bar Feature
+- Benchmarked the Search Bar Feature. The following features of the Search Bar tool have been _prioritised_ for this stage of Access the Data's website & mobile app:  
+   - Search Datasets (Search Bar)
+   - Order by (Drop down menu ----> Relevance, Name Ascending, Last Modified, Popular, Date Added)
+   - 6000+ datasets found.... All datasets listed out 
+- Example & best practice for the Search Bar Feature
+    - [Home Page/Landing Page](https://africaopendata.org)
+    - [Second page from the landing page](https://africaopendata.org/dataset?q=)
 
 
 ## All Issues
