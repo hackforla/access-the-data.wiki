@@ -69,8 +69,8 @@ Definition
 
 
 ### Presentation of Findings	
-- [Research Presentation/Report]()
-- [Information Architecture - Tree presented on spreadsheet]()
+- [Research Presentation/Report](https://drive.google.com/file/d/1ngr9HYNd0LkW5c0r7cZXphdnY8F-vNr_/view?usp=share_link)
+- [Information Architecture - Tree presented on spreadsheet](https://docs.google.com/spreadsheets/d/1ZHC70CB-5iCm-5JVDOo4j45SU4_V2FBxJVUExvs_1Yk/edit?usp=share_link)
 
 
 ### Action Items Spreadsheet
