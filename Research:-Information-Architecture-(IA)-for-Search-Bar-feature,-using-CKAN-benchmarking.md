@@ -29,11 +29,11 @@ Definition
 
 ## Current Status
 - Data collection and data analysis complete
-- Benchmarked the Search Bar Feature. The following features of the Search Bar tool have been _prioritised_ for this stage of Access the Data's website & mobile app:  
+- Benchmarked the Search Bar Feature. The following features of the Search Bar tool have been _prioritised_ for current product roadmap:
    - Search Datasets (Search Bar)
    - Order by (Drop down menu ----> Relevance, Name Ascending, Last Modified, Popular, Date Added)
    - 6000+ datasets found.... All datasets listed out 
-- Example & best practice for the Search Bar Feature
+- Example & best practice for the Search Bar Feature, replicated by Access the Data for current product roadmap 
     - [Home Page/Landing Page](https://africaopendata.org)
     - [Second page from the landing page](https://africaopendata.org/dataset?q=)
 
