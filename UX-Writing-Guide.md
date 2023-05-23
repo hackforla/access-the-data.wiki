@@ -77,8 +77,6 @@ A working document to catalog terms to use and to avoid in ATD UX Writing. This 
 
 ## Nomenclature Audit
 
-<br>
-
 ### Findings and Recommendations
 Version date: 09-20-2022 by Matt Kushin
 
