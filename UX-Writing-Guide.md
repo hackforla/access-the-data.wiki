@@ -199,7 +199,7 @@ Version date: 09-13-2022 by Matt Kushin
 | | catalog of digital resources |
 | | website |
 | <br><br><br> |
-| ***What the ATD Team is Doing*** | local government data | affording access to and understanding of | | identified | | effective |
+| ***What the ATD Team is Doing*** | local government data | affording access to and understanding of | | identified | | | effective |
 | | public website / website | | | increase | citizens' access | | involved |
 | | community | who the public website is for | | access | of govt data |
 | | learning | what the public website helps people do | | understanding |
@@ -349,90 +349,138 @@ Note:
 
 <br>
 
+| Titles and Buttons | Notes |
+| ------------- | ------------- |
+| **Titles on Webpages** |
+| Grounded in Community, Powered by Data |
+| About Us |
+| Learn at Your Pace |
+| Get Involved |
+| Advance in Data Science |
+| About |
+| Partners |
+| Meet the Team |
+| Get Involved! | Exclamation Point Used. |
+| Contact Us |
+| How Can We Help You Today? | Why are people contacting us - what is the reason we want them to contact? Currently it is about us helping them, presumably about finding data on the website?
+| <br><br><br> |
+| **Titles on Carousel** |
+| Grounded in Community, Powered by Data |
+| Do You Care About Your Community? |
+| Get Involved and Apply Your Data Skills! | Exclamation Point Used. |
+| Explore What Else is Out There |
+| Open Data Success Story: See What Others Are Doing |
+| <br><br><br> |
+| **Titles on Pop-Up Windows** |
+| Opening external page | sentence case. |
+| <br><br><br> |
+| **Buttons** |
+| Learn More | Used 3 times |
+| Tutorials |
+| Volunteer |
+| Data Science Wiki |
+| See the Full Team | 4 words. Ideally, 3 or less words in a button |
+| Explore Opportunities |
+| Resources | Look at more closely. Should it be "Find Resources"? |
+| Continue |
+| Close |
+
+<br><br>
+
 | | Noun Phrases  | Notes | | Verb Phrases Notes | Notes | | Additional Noteworthy Adjectives | Notes |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
 | ***Who ATD is - the People*** | Access the Data |
+| | Our team |
 | | Hack for LA |
-| | brigade of Code for America |
-| | H4LA | short hand for Hack for LA |
-| | the team |
-| | we |
-| | community | reference to team working on project |
+| | a team of volunteers |
+| | Hack for LA website |
 | <br><br><br> |
-| ***What the ATD Project is*** | hypothesis | | | having |
-| | centralized space | | | help |
-| | open government data | | | hosts |
-| | educational resources |
-| | tool | "tool that any municipality" |
-| | catalog |
-| | government data sources | what |
-| | open data literacy resources |
-| | product | "one in a series of products" |
-| | Citizen Engagement Collection | the product is identified as being a part of |
-| | website |
-| | open government data sources |
-| | tool |
-| | project |
+| ***What the ATD Project is*** | community | | | grounded |
+| | data | | | powered |
+| | collaboration |
+| | Los Angeles Department of Neighborhood Empowerment |
+| | Neighborhood Councils |
+| | Loos Angeles Mayor's Office |
 | <br><br><br> |
-| ***What the ATD Team is Doing*** | local government data | affording access to and understanding of | | increase | citizens' access | | imperative |
-| | MVP | | | access | of govt data |
-| | city of Los Angeles | | | envision |
-| | Sustainable Development Goals | helping LA achieve these | | testing |
-| | United Nations | Refer to the sustainable dev goals | | creating |
-| | Target 16.8 of the Sustainable Development Goals | which is defined on the GitHub | | helping |
-| | | | | working |
-| | | | | support |
+| ***What the ATD Team is Doing*** | areas where data literacy education within our communities <br><br> (Remove term 'data literacy' from all text. Agreed at 8-31-22 meeting.) | | | aim |
+| | government policies | | | identify |
+| | data | | | address |
+| | data analysis | | | needed |
+| | data literacy <br><br> (Remove term 'data literacy' from all text. Agreed at 8-31-22 meeting.) | | | relying |
+| | communities | | | increase |
+| | live workshops <br><br> (Remove term 'data literacy' from all text. Agreed at 8-31-22 meeting. This is under one of the text boxes on the "About" page.) | | | hosting |
+| | public data resources | | | providing access |
+| | recordings of workshops <br><br> (Reference to education. We have pivoted away from doing education.) |
+| | additional resources on the website |
+| | partners | Names of partners listed |
 | <br><br><br> |
-| ***References to Users*** | community activists |
-| | municipality |
-| | citizens |
-| | data experts |
-| | Los Angeles County | ostensibly where users are located |
+| ***References to Users*** | citizens | Suggest moving away from "citizens" as all who use it may not be born in the U.S. or naturalized citizens. |
+| | advocates |
 | <br><br><br> |
-| ***What Users are Doing*** | communities | advocate for communities | | use | | | easy |
-| | advocate | | | adopt |
-| | communities | | | find |
-| | local government data | | | navigate |
-| | | | | understand |
+| ***What Users are Doing*** | You | As in "You can see the team at..." |
 | <br><br><br> |
-| ***How the ATD Project Can Help Users*** | government policies | deal with issue of | | | | | effective | "effective advocates" |
-| | data | deal with issue of |
-| | data analysis | deal with issue of |
-| | advocates | be "effective advocates" |
+| ***How the ATD Project Can Help Users*** | change | | | bring | | | out there |
+| | community | | | care |
+| | skills | | | gain |
+| | public data | | | using |
+| | community advocacy | | | through |
+| | decision-making | | | get |
+| | tutorials <br><br> (Reference to education. We have pivoted away from doing education.) | | | apply |
+| | data skills | | | Explore |
+| | tools | | | Independently explore |
+| | modules <br><br> (Reference to education. We have pivoted away from doing education.) | | | See |
+| | resources | | | Doing |
+| | Open data success story | | | uses |
+| | Others | | | purchase |
+| | MacArthur Park Neighborhood Council | | | place |
+| | clean street index | | | Learn |
+| | 24 new trashcans | | | How to |
+| | real-world examples | | | Advance in data science |
+| | public data tools | | | used |
+| | curated data science guides and tools | | | Looking |
+| | real live answer <br><br> (Live insinuates that something is occurring in real-time. The text is used on a 'contact us' page where feedback is not live.) | | | started |
+| | questions | | | welcome |
+| | conversation | | | help |
+| | your message |
+| | team members |
+| | feedback |
+| | ideas |
+| | today |
+| | Name |
+| | Email |
+| | Subject Message |
 | <br><br><br> |
-| ***How the Public Can Participate in Building ATD*** | GitHub | reference to tools being used | | explore | | | inactive |
-| | Slack | reference to tools being used | | read |
-| | Figma | reference to tools being used | | see |
-| | Google Suite | reference to tools being used | | reach out |
-| | CKAN | reference to tools being used | | ask |
-| | Project Management Board | reference to tools being used | | manage |
-| | work | | | join |
-| | purpose | | | up to |
-| | vision | | | like |
-| | meetings | | | self invite |
-| | Slack workspace | | | introducing |
-| | Slack channel | | | identifying |
-| | skills | | | contribute |
-| | onboarding | | | offer |
-| | required actions | | | request |
-| | access | | | complete |
-| | repo | | | edit |
-| | Team Roster | | | limited |
-| | Drop-off policy | refer to drop-off policy enforcement | | unassigned |
-| | code of conduct | refer to drop-off policy enforcement |
-| | leadership team (PMs + leads) | refer to drop-off policy enforcement |
-| | volunteer | refer to drop-off policy enforcement |
-| | team meetings | refer to drop-off policy enforcement |
-| | two weeks | refer to drop-off policy enforcement |
-| | prior explanation | refer to drop-off policy enforcement |
-| | status | refer to drop-off policy enforcement |
-| | coordination | refer to drop-off policy enforcement |
-| | issues | refer to drop-off policy enforcement |
-| | questions |
-| | comments |
-| | [accessthedata@hackforla.org](mailto:accessthedata@hackforla.org). |
-| | readme |
-| | Jessica Sand | reference to a readme |
+| ***How the Public Can Participate in Building ATD*** | data skills | | | itching |
+| | data project | | | newly developed |
+| | Hack for LA's projects | | | join |
+| | network | | | Get involved |
+| | skills | | | build your network |
+| | data science | | | grow your skills |
+| | Bold thinkers | | | Wanted |
+| | changemakers |
+| | Hack for LA website |
+| | details |
+
+<br>
+<br>
+
+### Website Architecture
+Version date: 09-13-2022 by Matt Kushin
+
+Note: Text copied directly from SiteMap Google Sheet
+
+| | Primary | Secondary | Tertiary |
+| ------------- | ------------- | ------------- |
+| Home |
+| | About |
+| | | Purpose and Mission |
+| | | Contact Us |
+| <br> |
+| | Data Catalog |
+| <br> |
+| | Volunteer |
+| | | Join the ATD Team |
+| | | Join the Hack for LA Data Science Community of Practice |
 
 <br>
 <br>
