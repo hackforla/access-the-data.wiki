@@ -120,37 +120,37 @@ Version date: 09-12-2022 by Matt Kushin
 
 <br>
 
-| | Noun Phrases  | Notes | | Verb Phrases Notes | Notes | | Additional Noteworthy Adjectives | Notes |
-| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| | Noun Phrases  | Notes | Verb Phrases Notes | Notes | Additional Noteworthy Adjectives | Notes |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
 | ***Who ATD is - the People*** | Hack for LA  | described as a "brigade of Code for America" |
 | | brigade of Code for America | What Hack for LA is described as |
 | | volunteer | ATD UX Researchers describing selves as volunteers |
 | | Access the Data |
 | <br><br><br> |
-| ***What the ATD Project is*** | resource of information and training | Reference to what ATD is | | | | | Transparent | describes project |
-| | workflow | How ATD is completing this project | | | | | open-source | describes project |
+| ***What the ATD Project is*** | resource of information and training | Reference to what ATD is | | | Transparent | describes project |
+| | workflow | How ATD is completing this project | | | open-source | describes project |
 | | project | Descriptor of what ATD is; "this project" |
 | | free resource | ATD is described as a free resource |
 | | [open-source data](https://github.com/hackforla/access-the-data/wiki/UX-Writing-Guide#glossary-of-terms) |
 | <br><br><br> |
-| ***What the ATD Team is Doing*** | | | | developing | Verb to describe the building of ATD |
+| ***What the ATD Team is Doing*** | | | developing | Verb to describe the building of ATD |
 | <br><br><br> |
 | ***References to Users*** | community advocates | Reference to target audience |
 | | community activists | Reference to target audience |
 | | communities | what users are impacting |
 | <br><br><br> |
-| ***What Users are Doing*** | advocacy | as in, the work community advocates are doing | | interactions with data |
-| | initiatives | What users are trying to support | | impact | "use data to impact your community" |
-| | involvement | Term to describe actions users are taking; synonym for advocacy; "community involvement;" "involvement in any LA local communities" | | helping | Describes the user's ability to help the project |
-| | work | synonym advocacy | | advocating | Verb to describe actions users take |
+| ***What Users are Doing*** | advocacy | as in, the work community advocates are doing | interactions with data |
+| | initiatives | What users are trying to support | impact | "use data to impact your community" |
+| | involvement | Term to describe actions users are taking; synonym for advocacy; "community involvement;" "involvement in any LA local communities" | helping | Describes the user's ability to help the project |
+| | work | synonym advocacy | advocating | Verb to describe actions users take |
 | | community work | synonym advocacy |
 | <br><br><br> |
-| ***How the ATD Project Can Help Users*** | data-drive decisions | What we are claiming can be accomplished with the data | | access open-source data |
-| | desired skills | | | support | Reference to how data can be used to "support your initiatives" |
+| ***How the ATD Project Can Help Users*** | data-drive decisions | What we are claiming can be accomplished with the data | access open-source data |
+| | desired skills | | support | Reference to how data can be used to "support your initiatives" |
 | | literacy |
-| | | | | collection | as in, data collection |
-| | | | | analysis | as in, data analysis |
-| | | | | use | as in, using data |
+| | | | collection | as in, data collection |
+| | | | analysis | as in, data analysis |
+| | | | use | as in, using data |
 
 <br>
 <br>
@@ -160,19 +160,19 @@ Version date: 09-13-2022 by Matt Kushin
 
 <br>
 
-| | Noun Phrases  | Notes | | Verb Phrases Notes | Notes | | Additional Noteworthy Adjectives | Notes |
-| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| | Noun Phrases  | Notes | Verb Phrases Notes | Notes | Additional Noteworthy Adjectives | Notes |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
 | ***Who ATD is - the People*** | Access The Data | in page title |
 | | Access the Data |
 | | Current Project Team |
 | | All-Time Contributors |
 | <br><br><br> |
-| ***What the ATD Project is*** | project | "The Access the Data project" | | access | accessing modules and self-teaching content |
-| | modules | to address data literacy needs | | self-teaching |
-| | website | | | find |
-| | | | | use |
+| ***What the ATD Project is*** | project | "The Access the Data project" | access | accessing modules and self-teaching content |
+| | modules | to address data literacy needs | self-teaching |
+| | website | | find |
+| | | | use |
 | <br><br><br> |
-| ***What the ATD Team is Doing*** | data literacy education | | | identify where data literacy education is most needed |
+| ***What the ATD Team is Doing*** | data literacy education | | identify where data literacy education is most needed |
 
 <br>
 <br>
@@ -182,37 +182,37 @@ Version date: 09-13-2022 by Matt Kushin
 
 <br>
 
-| | Noun Phrases  | Notes | | Verb Phrases Notes | Notes | | Additional Noteworthy Adjectives | Notes |
-| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| | Noun Phrases  | Notes | Verb Phrases Notes | Notes | Additional Noteworthy Adjectives | Notes |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
 | ***Who ATD is - the People*** | Access the Data |
 | | Hack for LA | icon noted at bottom |
 | <br><br><br> |
-| ***What the ATD Project is*** | MVP (minimum viable product) | | | centralized | "centralized space" | | important | it is important to increase citizens' access... |
-| | space | "centralized space" | | help |
-| | open government data | | | use |
-| | educational resources | | | host |
+| ***What the ATD Project is*** | MVP (minimum viable product) | | centralized | "centralized space" | important | it is important to increase citizens' access... |
+| | space | "centralized space" | help |
+| | open government data | | use |
+| | educational resources | | host |
 | | data |
 | | tool |
 | | project |
 | | catalog of digital resources |
 | | website |
 | <br><br><br> |
-| ***What the ATD Team is Doing*** | local government data | affording access to and understanding of | | identified | | | effective |
-| | public website / website | | | increase | citizens' access | | involved |
-| | community | who the public website is for | | access | of govt data |
-| | learning | what the public website helps people do | | understanding |
-| | open source civic tech community | | | envision |
-| | key target personas | what ATD has identified | | create |
-| | persona development | | | knowledge transfer |
-| | interviews | | | growth |
-| | development team | | | pivoted |
-| | resource catalog | | | guiding |
-| | user testing | | | designed |
-| | product | | | recruit |
-| | | | | onboard |
-| | | | | coding |
-| | | | | prototype |
-| | | | | building |
+| ***What the ATD Team is Doing*** | local government data | affording access to and understanding of | identified | | effective |
+| | public website / website | | increase | citizens' access | involved |
+| | community | who the public website is for | access | of govt data |
+| | learning | what the public website helps people do | understanding |
+| | open source civic tech community | | envision |
+| | key target personas | what ATD has identified | create |
+| | persona development | | knowledge transfer |
+| | interviews | | growth |
+| | development team | | pivoted |
+| | resource catalog | | guiding |
+| | user testing | | designed |
+| | product | | recruit |
+| | | | onboard |
+| | | | coding |
+| | | | prototype |
+| | | | building |
 | <br><br><br> |
 | ***References to Users*** | citizens |
 | | community activists |
@@ -220,15 +220,15 @@ Version date: 09-13-2022 by Matt Kushin
 | | potential users |
 | | people |
 | <br><br><br> |
-| ***What Users are Doing*** | communities | advocate for communities | | advocate |
-| | local government data | finding, navigating and understanding | | find | | | easy |
-| | | | | navigate |
-| | | | | understand |
+| ***What Users are Doing*** | communities | advocate for communities | advocate |
+| | local government data | finding, navigating and understanding | find | | easy |
+| | | | navigate |
+| | | | understand |
 | <br><br><br> |
-| ***How the ATD Project Can Help Users*** | government policies | deal with issue of | | elevate | | | effective | "effective advocates" |
-| | data | deal with issue of | | increase |
-| | data analysis | deal with issue of | | encourage |
-| | advocates | be "effective advocates" | | find |
+| ***How the ATD Project Can Help Users*** | government policies | deal with issue of | elevate | | effective | "effective advocates" |
+| | data | deal with issue of | increase |
+| | data analysis | deal with issue of | encourage |
+| | advocates | be "effective advocates" | find |
 | | adoption |
 | | data sets |
 | | tools |
@@ -250,8 +250,8 @@ Version date: 09-13-2022 by Matt Kushin
 
 <br>
 
-| | Noun Phrases  | Notes | | Verb Phrases Notes | Notes | | Additional Noteworthy Adjectives | Notes |
-| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| | Noun Phrases  | Notes | Verb Phrases Notes | Notes | Additional Noteworthy Adjectives | Notes |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
 | ***Who ATD is - the People*** | Access the Data |
 | | Hack for LA |
 | | brigade of Code for America |
@@ -260,9 +260,9 @@ Version date: 09-13-2022 by Matt Kushin
 | | we |
 | | community | reference to team working on project |
 | <br><br><br> |
-| ***What the ATD Project is*** | hypothesis | | | having |
-| | centralized space | | | help |
-| | open government data | | | hosts |
+| ***What the ATD Project is*** | hypothesis | | having |
+| | centralized space | | help |
+| | open government data | | hosts |
 | | educational resources |
 | | tool | "tool that any municipality" |
 | | catalog |
@@ -275,14 +275,14 @@ Version date: 09-13-2022 by Matt Kushin
 | | tool |
 | | project |
 | <br><br><br> |
-| ***What the ATD Team is Doing*** | local government data | affording access to and understanding of | | increase | citizens' access | | imperative |
-| | MVP | | | access | of govt data |
-| | city of Los Angeles | | | envision |
-| | Sustainable Development Goals | helping LA achieve these | | testing |
-| | United Nations | Refer to the sustainable dev goals | | creating |
-| | Target 16.8 of the Sustainable Development Goals | which is defined on the GitHub | | helping |
-| | | | | working |
-| | | | | support |
+| ***What the ATD Team is Doing*** | local government data | affording access to and understanding of | increase | citizens' access | imperative |
+| | MVP | | access | of govt data |
+| | city of Los Angeles | | envision |
+| | Sustainable Development Goals | helping LA achieve these | testing |
+| | United Nations | Refer to the sustainable dev goals | creating |
+| | Target 16.8 of the Sustainable Development Goals | which is defined on the GitHub | helping |
+| | | | working |
+| | | | support |
 | <br><br><br> |
 | ***References to Users*** | community activists |
 | | municipality |
@@ -290,36 +290,36 @@ Version date: 09-13-2022 by Matt Kushin
 | | data experts |
 | | Los Angeles County | ostensibly where users are located |
 | <br><br><br> |
-| ***What Users are Doing*** | communities | advocate for communities | | use | | | easy |
-| | advocate | | | adopt |
-| | communities | | | find |
-| | local government data | | | navigate |
-| | | | | understand |
+| ***What Users are Doing*** | communities | advocate for communities | use | | easy |
+| | advocate | | adopt |
+| | communities | | find |
+| | local government data | | navigate |
+| | | | understand |
 | <br><br><br> |
-| ***How the ATD Project Can Help Users*** | government policies | deal with issue of | | | | | effective | "effective advocates" |
+| ***How the ATD Project Can Help Users*** | government policies | deal with issue of | | | effective | "effective advocates" |
 | | data | deal with issue of |
 | | data analysis | deal with issue of |
 | | advocates | be "effective advocates" |
 | <br><br><br> |
-| ***How the Public Can Participate in Building ATD*** | GitHub | reference to tools being used | | explore | | | inactive |
-| | Slack | reference to tools being used | | read |
-| | Figma | reference to tools being used | | see |
-| | Google Suite | reference to tools being used | | reach out |
-| | CKAN | reference to tools being used | | ask |
-| | Project Management Board | reference to tools being used | | manage |
-| | work | | | join |
-| | purpose | | | up to |
-| | vision | | | like |
-| | meetings | | | self invite |
-| | Slack workspace | | | introducing |
-| | Slack channel | | | identifying |
-| | skills | | | contribute |
-| | onboarding | | | offer |
-| | required actions | | | request |
-| | access | | | complete |
-| | repo | | | edit |
-| | Team Roster | | | limited |
-| | Drop-off policy | refer to drop-off policy enforcement | | unassigned |
+| ***How the Public Can Participate in Building ATD*** | GitHub | reference to tools being used | explore | | inactive |
+| | Slack | reference to tools being used | read |
+| | Figma | reference to tools being used | see |
+| | Google Suite | reference to tools being used | reach out |
+| | CKAN | reference to tools being used | ask |
+| | Project Management Board | reference to tools being used | manage |
+| | work | | join |
+| | purpose | | up to |
+| | vision | | like |
+| | meetings | | self invite |
+| | Slack workspace | | introducing |
+| | Slack channel | | identifying |
+| | skills | | contribute |
+| | onboarding | | offer |
+| | required actions | | request |
+| | access | | complete |
+| | repo | | edit |
+| | Team Roster | | limited |
+| | Drop-off policy | refer to drop-off policy enforcement | unassigned |
 | | code of conduct | refer to drop-off policy enforcement |
 | | leadership team (PMs + leads) | refer to drop-off policy enforcement |
 | | volunteer | refer to drop-off policy enforcement |
@@ -385,29 +385,29 @@ Note:
 
 <br><br>
 
-| | Noun Phrases  | Notes | | Verb Phrases Notes | Notes | | Additional Noteworthy Adjectives | Notes |
-| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| | Noun Phrases  | Notes | Verb Phrases Notes | Notes | Additional Noteworthy Adjectives | Notes |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
 | ***Who ATD is - the People*** | Access the Data |
 | | Our team |
 | | Hack for LA |
 | | a team of volunteers |
 | | Hack for LA website |
 | <br><br><br> |
-| ***What the ATD Project is*** | community | | | grounded |
-| | data | | | powered |
+| ***What the ATD Project is*** | community | | grounded |
+| | data | | powered |
 | | collaboration |
 | | Los Angeles Department of Neighborhood Empowerment |
 | | Neighborhood Councils |
 | | Loos Angeles Mayor's Office |
 | <br><br><br> |
-| ***What the ATD Team is Doing*** | areas where data literacy education within our communities <br><br> (Remove term 'data literacy' from all text. Agreed at 8-31-22 meeting.) | | | aim |
-| | government policies | | | identify |
-| | data | | | address |
-| | data analysis | | | needed |
-| | data literacy <br><br> (Remove term 'data literacy' from all text. Agreed at 8-31-22 meeting.) | | | relying |
-| | communities | | | increase |
-| | live workshops <br><br> (Remove term 'data literacy' from all text. Agreed at 8-31-22 meeting. This is under one of the text boxes on the "About" page.) | | | hosting |
-| | public data resources | | | providing access |
+| ***What the ATD Team is Doing*** | areas where data literacy education within our communities <br><br> (Remove term 'data literacy' from all text. Agreed at 8-31-22 meeting.) | | aim |
+| | government policies | | identify |
+| | data | | address |
+| | data analysis | | needed |
+| | data literacy <br><br> (Remove term 'data literacy' from all text. Agreed at 8-31-22 meeting.) | | relying |
+| | communities | | increase |
+| | live workshops <br><br> (Remove term 'data literacy' from all text. Agreed at 8-31-22 meeting. This is under one of the text boxes on the "About" page.) | | hosting |
+| | public data resources | | providing access |
 | | recordings of workshops <br><br> (Reference to education. We have pivoted away from doing education.) |
 | | additional resources on the website |
 | | partners | Names of partners listed |
@@ -417,28 +417,28 @@ Note:
 | <br><br><br> |
 | ***What Users are Doing*** | You | As in "You can see the team at..." |
 | <br><br><br> |
-| ***How the ATD Project Can Help Users*** | change | | | bring | | | out there |
-| | community | | | care |
-| | skills | | | gain |
-| | public data | | | using |
-| | community advocacy | | | through |
-| | decision-making | | | get |
-| | tutorials <br><br> (Reference to education. We have pivoted away from doing education.) | | | apply |
-| | data skills | | | Explore |
-| | tools | | | Independently explore |
-| | modules <br><br> (Reference to education. We have pivoted away from doing education.) | | | See |
-| | resources | | | Doing |
-| | Open data success story | | | uses |
-| | Others | | | purchase |
-| | MacArthur Park Neighborhood Council | | | place |
-| | clean street index | | | Learn |
-| | 24 new trashcans | | | How to |
-| | real-world examples | | | Advance in data science |
-| | public data tools | | | used |
-| | curated data science guides and tools | | | Looking |
-| | real live answer <br><br> (Live insinuates that something is occurring in real-time. The text is used on a 'contact us' page where feedback is not live.) | | | started |
-| | questions | | | welcome |
-| | conversation | | | help |
+| ***How the ATD Project Can Help Users*** | change | | bring | | out there |
+| | community | | care |
+| | skills | | gain |
+| | public data | | using |
+| | community advocacy | | through |
+| | decision-making | | get |
+| | tutorials <br><br> (Reference to education. We have pivoted away from doing education.) | | apply |
+| | data skills | | Explore |
+| | tools | | Independently explore |
+| | modules <br><br> (Reference to education. We have pivoted away from doing education.) | | See |
+| | resources | | Doing |
+| | Open data success story | | uses |
+| | Others | | purchase |
+| | MacArthur Park Neighborhood Council | | place |
+| | clean street index | | Learn |
+| | 24 new trashcans | | How to |
+| | real-world examples | | Advance in data science |
+| | public data tools | | used |
+| | curated data science guides and tools | | Looking |
+| | real live answer <br><br> (Live insinuates that something is occurring in real-time. The text is used on a 'contact us' page where feedback is not live.) | | started |
+| | questions | | welcome |
+| | conversation | | help |
 | | your message |
 | | team members |
 | | feedback |
@@ -448,13 +448,13 @@ Note:
 | | Email |
 | | Subject Message |
 | <br><br><br> |
-| ***How the Public Can Participate in Building ATD*** | data skills | | | itching |
-| | data project | | | newly developed |
-| | Hack for LA's projects | | | join |
-| | network | | | Get involved |
-| | skills | | | build your network |
-| | data science | | | grow your skills |
-| | Bold thinkers | | | Wanted |
+| ***How the Public Can Participate in Building ATD*** | data skills | | itching |
+| | data project | | newly developed |
+| | Hack for LA's projects | | join |
+| | network | | Get involved |
+| | skills | | build your network |
+| | data science | | grow your skills |
+| | Bold thinkers | | Wanted |
 | | changemakers |
 | | Hack for LA website |
 | | details |
@@ -468,7 +468,7 @@ Version date: 09-13-2022 by Matt Kushin
 Note: Text copied directly from SiteMap Google Sheet
 
 | | Primary | Secondary | Tertiary |
-| ------------- | ------------- | ------------- |
+| ------------- | ------------- | ------------- | ------------- |
 | Home |
 | | About |
 | | | Purpose and Mission |
