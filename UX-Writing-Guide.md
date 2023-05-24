@@ -447,7 +447,7 @@ Source: [Access the Data Main Figma](https://www.figma.com/file/nS5IqnutUT2FuPww
 | | real-world examples | | Advance in data science |
 | | public data tools | | used |
 | | curated data science guides and tools | | Looking |
-| | real live answer <br><br> *(**Clarity Issue:** <br> "Live" insinuates that something is occurring in real-time. The text is used on a "contact us" page where feedback is not live.)* | | started |
+| | real live answer <br><br> *(**Clarity Issue:** <br> "Live" insinuates that something is occurring in real-time. The text is used on a "Contact Us" page where feedback is not live.)* | | started |
 | | questions | | welcome |
 | | conversation | | help |
 | | your message |
