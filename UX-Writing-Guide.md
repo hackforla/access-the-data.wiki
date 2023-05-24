@@ -384,11 +384,11 @@ Source: [Access the Data Main Figma](https://www.figma.com/file/nS5IqnutUT2FuPww
 | Opening external page | Sentence case. |
 | <br><br><br> |
 | **Buttons** |
-| Learn More | Used 3 times |
+| Learn More | Used 3 times. |
 | Tutorials |
 | Volunteer |
 | Data Science Wiki |
-| See the Full Team | 4 words. Ideally, 3 or less words in a button |
+| See the Full Team | 4 words. Ideally, 3 or less words in a button. |
 | Explore Opportunities |
 | Resources | ***Look at more closely. Should it be "Find Resources"?*** |
 | Continue |
