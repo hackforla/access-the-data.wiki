@@ -516,6 +516,13 @@ Source: [Access the Data Sitemap](https://docs.google.com/spreadsheets/d/1BV3TJ-
 <br><br>
 
 ## Hack for LA - Carousel A/B Testing
+Version date: ~11-30-22
+
+Conducted by:
+* Steffie Kim, UX Researcher
+* Matt Kushin, UX Writer
+
+<br>
 
 ![Hack for LA - Carousel A_B testing 1](https://github.com/hackforla/access-the-data/assets/117793784/d7e381b7-9848-4682-8dc7-f1ce780325dc)
 ![Hack for LA - Carousel A_B testing 2](https://github.com/hackforla/access-the-data/assets/117793784/db554369-9532-4a16-86ac-64699b39bc21)
