@@ -20,6 +20,13 @@ The ATD brand writing tone has been described as:
 * 3rd grade / children’s book-short sentences, conversational
 
 <br>
+ 
+* Funny (Example: Medium. Guides for laymen. Conversational tone; straightforward story-telling. Not funny but not too serious; super inviting to beginners; but still professional)
+* Casual
+* Respectful
+* Enthusiastic
+
+<br>
 
 ## Brand Voice Chart (includes Example Text)
 Version date: 09-07-2022 by Matt Kushin
