@@ -17,8 +17,8 @@
 
 ### UX Research Guides 
 * Website tracking
-* User testing (see if the CoP has one already)
 * Benchmarking
+* Usability testing (see if the CoP has one already)
 * Consent Forms (see if the CoP has one already)
 
 
