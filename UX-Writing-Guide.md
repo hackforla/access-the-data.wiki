@@ -137,8 +137,8 @@ Source: [ATD: Screener Survey Recruitment](https://docs.google.com/document/d/1I
 | <br><br><br> |
 | **What the ATD Team is Doing** | | | developing | Verb to describe the building of ATD |
 | <br><br><br> |
-| **References to Users** | community advocates <br><br> *(**Consistency Issue:** <br> Same thing referred to different ways. <br><br> "advocates" was Matt's word. May be removed for consistency purposes.)* | Reference to target audience |
-| | community activists <br><br> *(**Consistency Issue:** <br> Same thing referred to different ways.)* | Reference to target audience |
+| **References to Users** | community advocates <br><br> *(**Consistency Issue:** <br> Same thing referred to in different ways. <br><br> "advocates" was Matt's word. May be removed for consistency purposes.)* | Reference to target audience |
+| | community activists <br><br> *(**Consistency Issue:** <br> Same thing referred to in different ways.)* | Reference to target audience |
 | | communities | what users are impacting |
 | <br><br><br> |
 | **What Users are Doing** | advocacy | as in, the work community advocates are doing | interactions with data |
@@ -171,9 +171,9 @@ Source: [Access The Data - Hack for LA](https://www.hackforla.org/projects/acces
 | | Current Project Team |
 | | All-Time Contributors |
 | <br><br><br> |
-| **What the ATD Project is** | project <br><br> *(**Consistency is Good:** <br> Same thing referred to the same each time.)* | "The Access the Data project" | accessing | accessing modules and self-teaching content |
+| **What the ATD Project is** | project <br><br> *(**Consistency is Good:** <br> Same thing referred to the same thing each time.)* | "The Access the Data project" | accessing | accessing modules and self-teaching content |
 | | modules <br><br> *(**Accuracy Issue:** <br> No longer going to provide modules.)* | to address data literacy needs | self-teaching |
-| | website <br><br> *(**Consistency is Good:** <br> Same thing referred to the same each time.)* | | find |
+| | website <br><br> *(**Consistency is Good:** <br> Same thing referred to the same thing each time.)* | | find |
 | | | | use |
 | <br><br><br> |
 | **What the ATD Team is Doing** | data literacy education <br><br> *(**Accuracy Issue:** <br> Remove term "data literacy" from all text. Agreed at 08-31-22 meeting.)* | | identify where data literacy education is most needed |
@@ -195,15 +195,15 @@ Source: [Access the Data One Sheet](https://docs.google.com/document/d/17yzHv1Jx
 | <br><br><br> |
 | **What the ATD Project is** | MVP (minimum viable product) | | centralized | "centralized space" | important | it is important to increase citizens' access... |
 | | space | "centralized space" | help |
-| | open government data <br><br> *(**Consistency is Good:** <br> Same thing referred to the same each time.)* | | use |
+| | open government data <br><br> *(**Consistency is Good:** <br> Same thing referred to the same thing each time.)* | | use |
 | | educational resources <br><br> *(**Accuracy Issue:** <br> No longer going to provide modules. Should we be alluding to educational resources? It seems that we aren't going to provide those anymore.)* | | host |
 | | data |
-| | tool <br><br> *(**Consistency is Good:** <br> Same thing referred to the same each time.)* |
-| | project <br><br> *(**Consistency is Good:** <br> Same thing referred to the same each time.)* |
+| | tool <br><br> *(**Consistency is Good:** <br> Same thing referred to the same thing each time.)* |
+| | project <br><br> *(**Consistency is Good:** <br> Same thing referred to the same thing  each time.)* |
 | | catalog of digital resources <br><br> *(**Clarity Issue:** <br> Term may be seen as vague.)* |
-| | website <br><br> *(**Consistency is Good:** <br> Same thing referred to the same each time.)* |
+| | website <br><br> *(**Consistency is Good:** <br> Same thing referred to the same thing each time.)* |
 | <br><br><br> |
-| **What the ATD Team is Doing** | local government data <br><br> *(**Consistency is Good:** <br> Same thing referred to the same each time.)* | affording access to and understanding of | identified | | effective |
+| **What the ATD Team is Doing** | local government data <br><br> *(**Consistency is Good:** <br> Same thing referred to the same thing each time.)* | affording access to and understanding of | identified | | effective |
 | | public website / website | | increase | citizens' access | involved |
 | | community | who the public website is for | access | of govt data |
 | | learning | what the public website helps people do | understanding |
@@ -220,9 +220,9 @@ Source: [Access the Data One Sheet](https://docs.google.com/document/d/17yzHv1Jx
 | | | | prototype |
 | | | | building |
 | <br><br><br> |
-| **References to Users** | citizens <br><br> *(**Consistency is Good:** <br> Same thing referred to the same each time.)* |
-| | community activists <br><br> *(**Consistency is Good:** <br> Same thing referred to the same each time.)* |
-| | municipality <br><br> *(**Consistency is Good:** <br> Same thing referred to the same each time.)* |
+| **References to Users** | citizens <br><br> *(**Consistency is Good:** <br> Same thing referred to the same thing each time.)* |
+| | community activists <br><br> *(**Consistency is Good:** <br> Same thing referred to the same thing each time.)* |
+| | municipality <br><br> *(**Consistency is Good:** <br> Same thing referred to the same thing each time.)* |
 | | potential users |
 | | people |
 | <br><br><br> |
@@ -240,7 +240,7 @@ Source: [Access the Data One Sheet](https://docs.google.com/document/d/17yzHv1Jx
 | | tools |
 | | city |
 | | 3rd parties |
-| | publicly available government data sources <br><br> *(**Consistency is Good:** <br> Same thing referred to the same each time.)* |
+| | publicly available government data sources <br><br> *(**Consistency is Good:** <br> Same thing referred to the same thing each time.)* |
 | | data systems |
 | | applications |
 | | knowledge | increase knowledge |
@@ -270,18 +270,18 @@ Source: [Access the Data GitHub](https://github.com/hackforla/access-the-data)
 | <br><br><br> |
 | **What the ATD Project is** | hypothesis | | having |
 | | centralized space | | help |
-| | open government data <br><br> *(**Consistency is Good:** <br> Same thing referred to the same each time.)* | | hosts |
+| | open government data <br><br> *(**Consistency is Good:** <br> Same thing referred to the same thing each time.)* | | hosts |
 | | educational resources <br><br> *(**Accuracy Issue:** <br> No longer going to provide modules. Should we be alluding to educational resources? It seems that we aren't going to provide those anymore.)* |
 | | tool | "tool that any municipality" |
-| | catalog <br><br> *(**Consistency is Good:** <br> Same thing referred to the same each time.)* |
-| | government data sources <br><br> *(**Consistency is Good:** <br> Same thing referred to the same each time.)* | what |
+| | catalog <br><br> *(**Consistency is Good:** <br> Same thing referred to the same thing each time.)* |
+| | government data sources <br><br> *(**Consistency is Good:** <br> Same thing referred to the same thing each time.)* | what |
 | | open data literacy resources <br><br> *(**Accuracy Issue:** <br> Remove term "data literacy" from all text. Agreed at 08-31-22 meeting.)* |
 | | product | "one in a series of products" |
 | | Citizen Engagement Collection | the product is identified as being a part of |
-| | website <br><br> *(**Consistency is Good:** <br> Same thing referred to the same each time.)* |
-| | open government data sources <br><br> *(**Consistency is Good:** <br> Same thing referred to the same each time.)* |
-| | tool <br><br> *(**Consistency is Good:** <br> Same thing referred to the same each time.)* |
-| | project <br><br> *(**Consistency is Good:** <br> Same thing referred to the same each time.)* |
+| | website <br><br> *(**Consistency is Good:** <br> Same thing referred to the same thing each time.)* |
+| | open government data sources <br><br> *(**Consistency is Good:** <br> Same thing referred to the same thing each time.)* |
+| | tool <br><br> *(**Consistency is Good:** <br> Same thing referred to the same thing each time.)* |
+| | project <br><br> *(**Consistency is Good:** <br> Same thing referred to the same thing each time.)* |
 | <br><br><br> |
 | **What the ATD Team is Doing** | local government data | affording access to and understanding of | increase | citizens' access | imperative |
 | | MVP | | access | of govt data |
@@ -292,11 +292,11 @@ Source: [Access the Data GitHub](https://github.com/hackforla/access-the-data)
 | | | | working |
 | | | | support |
 | <br><br><br> |
-| **References to Users** | community activists <br><br> *(**Consistency is Good:** <br> Same thing referred to the same each time.)* |
-| | municipality <br><br> *(**Consistency is Good:** <br> Same thing referred to the same each time.)* |
-| | citizens <br><br> *(**Consistency is Good:** <br> Same thing referred to the same each time.)* |
-| | data experts <br><br> *(**Consistency is Good:** <br> Same thing referred to the same each time.)* |
-| | Los Angeles County <br><br> *(**Consistency is Good:** <br> Same thing referred to the same each time.)* | ostensibly where users are located |
+| **References to Users** | community activists <br><br> *(**Consistency is Good:** <br> Same thing referred to the same thing each time.)* |
+| | municipality <br><br> *(**Consistency is Good:** <br> Same thing referred to the same thing each time.)* |
+| | citizens <br><br> *(**Consistency is Good:** <br> Same thing referred to the same thing each time.)* |
+| | data experts <br><br> *(**Consistency is Good:** <br> Same thing referred to the same thing each time.)* |
+| | Los Angeles County <br><br> *(**Consistency is Good:** <br> Same thing referred to the same thing each time.)* | ostensibly where users are located |
 | <br><br><br> |
 | **What Users are Doing** | communities | advocate for communities | use | | easy |
 | | advocate | | adopt |
@@ -447,7 +447,7 @@ Source: [Access the Data Main Figma](https://www.figma.com/file/nS5IqnutUT2FuPww
 | | real-world examples | | Advance in data science |
 | | public data tools | | used |
 | | curated data science guides and tools | | Looking |
-| | real live answer <br><br> *(**Clarity Issue:** <br> Live insinuates that something is occurring in real-time. The text is used on a "contact us" page where feedback is not live.)* | | started |
+| | real live answer <br><br> *(**Clarity Issue:** <br> "Live" insinuates that something is occurring in real-time. The text is used on a "contact us" page where feedback is not live.)* | | started |
 | | questions | | welcome |
 | | conversation | | help |
 | | your message |
