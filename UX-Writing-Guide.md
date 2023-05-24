@@ -423,7 +423,7 @@ Source: [Access the Data Main Figma](https://www.figma.com/file/nS5IqnutUT2FuPww
 | | additional resources on the website |
 | | partners | Names of partners listed |
 | <br><br><br> |
-| **References to Users** | citizens | Suggest moving away from "citizens" as all who use it may not be born in the U.S. or naturalized citizens. |
+| **References to Users** | citizens | Suggest moving away from "citizens" as all who use it may not be native or naturalized U.S. citizens. |
 | | advocates |
 | <br><br><br> |
 | **What Users are Doing** | You | As in "You can see the team at..." |
