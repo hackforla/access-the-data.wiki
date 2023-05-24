@@ -1,11 +1,7 @@
-# Access the Data's Research Home Page/Landing Page! 
+# Access the Data's Research Home Page! 
 
-***
 
 # Introduction
-
-
-***
 
 
 # RESEARCH BY   
