@@ -19,7 +19,7 @@
 * Website tracking
 * User testing (see if the CoP has one already)
 * Benchmarking
-* Consent Forms
+* Consent Forms (see if the CoP has one already)
 
 
 ***
