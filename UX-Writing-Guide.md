@@ -352,7 +352,7 @@ Version date: 09-14-2022 by Matt Kushin
 Source: [Access the Data Main Figma](https://www.figma.com/file/nS5IqnutUT2FuPwwJObHaY/Access-the-Data-Main-Figma?node-id=2%3A24)
 
 **Note:**
-- Menu was left out of this audit because a new architecture has been developed. See [Website Architecture]().
+- Menu was left out of this audit because a new architecture has been developed. See [Website Architecture](https://github.com/hackforla/access-the-data/wiki/UX-Writing-Guide#website-architecture).
 - "Modules" and "311 Data" pages were left out because they are being removed in the new website design.
 
 <br>
