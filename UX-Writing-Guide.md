@@ -52,18 +52,18 @@ Version date: 09-07-2022 by Matt Kushin
 
 <br>
 
-![Access the Data Voice Chart - Example Text 1](https://github.com/hackforla/access-the-data/assets/117793784/bcc3813c-16bc-4f4f-a4c0-e933a574d563)
-![Access the Data Voice Chart - Example Text 2](https://github.com/hackforla/access-the-data/assets/117793784/3b7f3575-980b-4de4-ab2d-8098dea60b6d)
-![Access the Data Voice Chart - Example Text 3](https://github.com/hackforla/access-the-data/assets/117793784/17325f2f-1e32-47d7-af75-ae990a441a3e)
-![Access the Data Voice Chart - Example Text 4](https://github.com/hackforla/access-the-data/assets/117793784/a0fa7f18-5955-445a-bf18-d14e85779a8c)
-![Access the Data Voice Chart - Example Text 5](https://github.com/hackforla/access-the-data/assets/117793784/c3c7db82-1fe6-406d-adec-93f00758f076)
-![Access the Data Voice Chart - Example Text 6](https://github.com/hackforla/access-the-data/assets/117793784/3b589db1-29d8-4206-80e0-c082f74a7884)
-![Access the Data Voice Chart - Example Text 7](https://github.com/hackforla/access-the-data/assets/117793784/f348aa64-4b2e-4353-ab3b-ebef151e9faa)
-![Access the Data Voice Chart - Example Text 8](https://github.com/hackforla/access-the-data/assets/117793784/003b85b9-70a7-40ac-b9a7-2785b39c28d5)
-![Access the Data Voice Chart - Example Text 9](https://github.com/hackforla/access-the-data/assets/117793784/61c04590-ba15-4f64-b165-773ce6061455)
-![Access the Data Voice Chart - Example Text 10](https://github.com/hackforla/access-the-data/assets/117793784/a21126e4-1b96-4d96-8715-ec4b050a3d32)
-![Access the Data Voice Chart - Example Text 11](https://github.com/hackforla/access-the-data/assets/117793784/3e423cf4-65ce-4277-9109-de78a8fc817d)
-![Access the Data Voice Chart - Example Text 12](https://github.com/hackforla/access-the-data/assets/117793784/2f1c4b1b-96d6-4df0-a7e1-7aa3135f5440)
+![Access the Data Voice Chart - Example Text 1](https://github.com/hackforla/access-the-data/assets/117793784/cceda483-9753-4439-bece-4a26c3e5d875)
+![Access the Data Voice Chart - Example Text 2](https://github.com/hackforla/access-the-data/assets/117793784/ae13cda2-3c77-4e3e-b02f-1e72a6f547a0)
+![Access the Data Voice Chart - Example Text 3](https://github.com/hackforla/access-the-data/assets/117793784/cbcdcef2-da9b-47ad-b908-3dd05e44e0a5)
+![Access the Data Voice Chart - Example Text 4](https://github.com/hackforla/access-the-data/assets/117793784/b958fdb6-1ef5-4626-b3d3-751f36ab881d)
+![Access the Data Voice Chart - Example Text 5](https://github.com/hackforla/access-the-data/assets/117793784/3f084752-d2ae-426c-9d3a-a0920d123ad6)
+![Access the Data Voice Chart - Example Text 6](https://github.com/hackforla/access-the-data/assets/117793784/d5008f1c-4455-4360-a476-b54868a755ef)
+![Access the Data Voice Chart - Example Text 7](https://github.com/hackforla/access-the-data/assets/117793784/edd97432-f94b-4187-b912-3b47f12fb2a9)
+![Access the Data Voice Chart - Example Text 8](https://github.com/hackforla/access-the-data/assets/117793784/9f434e12-383c-4064-a9b7-9cf516e84a7f)
+![Access the Data Voice Chart - Example Text 9](https://github.com/hackforla/access-the-data/assets/117793784/bd9c4c91-0fd6-4fae-9d85-abe616edd124)
+![Access the Data Voice Chart - Example Text 10](https://github.com/hackforla/access-the-data/assets/117793784/1a5c00e5-127c-4439-bd5e-f728915f7c89)
+![Access the Data Voice Chart - Example Text 11](https://github.com/hackforla/access-the-data/assets/117793784/c7bc6727-2498-46f9-96fc-03f995d93c8d)
+![Access the Data Voice Chart - Example Text 12](https://github.com/hackforla/access-the-data/assets/117793784/facf3180-08b4-440e-b48c-c03875c74404)
 
 <br>
 
