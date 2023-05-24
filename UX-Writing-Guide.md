@@ -69,7 +69,7 @@ A working document to catalog terms to use and to avoid in ATD UX Writing. This 
 | education; <br> educational resources | Reference to ATD providing educational information that enhances data literacy. | [none: avoid] | No longer providing education on ATD. |
 | modules | Reference to educational data literacy modules. | [none: avoid] | No longer going to provide modules on ATD. |
 | open source data; <br> open-source data; <br> Open-data sources | Descriptor of the type of data one is accessing via ATD. | open-access data; <br> public data; <br> open data; <br> open government data; <br> open government data sources; <br> public data sources | It was stated by a project team developer, Judson, that the term "open-source" is inaccurate as it pertains to the data, as open-source refers to the source code. But, the project is "open-access." ***The term "open-access data" should be used instead.*** |
-| resource catalog | Reference to the ATD data catalog. | open-access data catalog; <br> open-data catalog | ***Clarification issue:** the term "resource catalog" is vague.* |
+| resource catalog | Reference to the ATD data catalog. | open-access data catalog; <br> open-data catalog | ***Clarification Issue:** the term "resource catalog" is vague.* |
 | tutorial | Reference to tutorials for learning data literacy. | [none: avoid] | No longer providing education on ATD. |
 | workshop | Reference to educational workshops for learning data literacy. | [none: avoid] | No longer providing education on ATD. |
 
@@ -133,12 +133,12 @@ Source: [ATD: Screener Survey Recruitment](https://docs.google.com/document/d/1I
 | | workflow | How ATD is completing this project | | | open-source | describes project |
 | | project | Descriptor of what ATD is; "this project" |
 | | free resource | ATD is described as a free resource |
-| | [open-source data](https://github.com/hackforla/access-the-data/wiki/UX-Writing-Guide#glossary-of-terms) <br><br> *(**Accuracy issue:** <br> It was stated by a project team developer, Judson, that the term 'open-source' is inaccurate as it pertains to the data, as open-source refers to the source code. But, the project is 'open-access.' The term 'open-access' should be used instead.)* |
+| | [open-source data](https://github.com/hackforla/access-the-data/wiki/UX-Writing-Guide#glossary-of-terms) <br><br> *(**Accuracy Issue:** <br> It was stated by a project team developer, Judson, that the term "open-source" is inaccurate as it pertains to the data, as open-source refers to the source code. But, the project is "open-access." The term "open-access" should be used instead.)* |
 | <br><br><br> |
 | **What the ATD Team is Doing** | | | developing | Verb to describe the building of ATD |
 | <br><br><br> |
-| **References to Users** | community advocates <br><br> *(**Consistency issue:** <br> Same thing referred to different ways. <br><br> "advocates" was Matt's word. May be removed for consistency purposes.)* | Reference to target audience |
-| | community activists <br><br> *(**Consistency issue:** <br> Same thing referred to different ways.)* | Reference to target audience |
+| **References to Users** | community advocates <br><br> *(**Consistency Issue:** <br> Same thing referred to different ways. <br><br> "advocates" was Matt's word. May be removed for consistency purposes.)* | Reference to target audience |
+| | community activists <br><br> *(**Consistency Issue:** <br> Same thing referred to different ways.)* | Reference to target audience |
 | | communities | what users are impacting |
 | <br><br><br> |
 | **What Users are Doing** | advocacy | as in, the work community advocates are doing | interactions with data |
@@ -148,8 +148,8 @@ Source: [ATD: Screener Survey Recruitment](https://docs.google.com/document/d/1I
 | | community work | synonym advocacy |
 | <br><br><br> |
 | **How the ATD Project Can Help Users** | data-drive decisions | What we are claiming can be accomplished with the data | access open-source data |
-| | desired skills <br><br> *(**Accuracy issue:** <br> No longer going to provide modules. Should we be alluding to educational resources? It seems that we aren't going to provide those anymore.)* | | support | Reference to how data can be used to "support your initiatives" |
-| | literacy <br><br> *(**Accuracy issue:** <br> No longer going to provide modules. Should we be alluding to educational resources? It seems that we aren't going to provide those anymore.)* |
+| | desired skills <br><br> *(**Accuracy Issue:** <br> No longer going to provide modules. Should we be alluding to educational resources? It seems that we aren't going to provide those anymore.)* | | support | Reference to how data can be used to "support your initiatives" |
+| | literacy <br><br> *(**Accuracy Issue:** <br> No longer going to provide modules. Should we be alluding to educational resources? It seems that we aren't going to provide those anymore.)* |
 | | | | collection | as in, data collection |
 | | | | analysis | as in, data analysis |
 | | | | use | as in, using data |
@@ -172,11 +172,11 @@ Source: [Access The Data - Hack for LA](https://www.hackforla.org/projects/acces
 | | All-Time Contributors |
 | <br><br><br> |
 | **What the ATD Project is** | project <br><br> *(**Consistency is Good:** <br> Same thing referred to the same each time.)* | "The Access the Data project" | accessing | accessing modules and self-teaching content |
-| | modules <br><br> *(**Accuracy issue:** <br> No longer going to provide modules.)* | to address data literacy needs | self-teaching |
+| | modules <br><br> *(**Accuracy Issue:** <br> No longer going to provide modules.)* | to address data literacy needs | self-teaching |
 | | website <br><br> *(**Consistency is Good:** <br> Same thing referred to the same each time.)* | | find |
 | | | | use |
 | <br><br><br> |
-| **What the ATD Team is Doing** | data literacy education <br><br> *(**Accuracy issue:** <br> Remove term "data literacy" from all text. Agreed at 08-31-22 meeting.)* | | identify where data literacy education is most needed |
+| **What the ATD Team is Doing** | data literacy education <br><br> *(**Accuracy Issue:** <br> Remove term "data literacy" from all text. Agreed at 08-31-22 meeting.)* | | identify where data literacy education is most needed |
 
 <br>
 <br>
@@ -196,11 +196,11 @@ Source: [Access the Data One Sheet](https://docs.google.com/document/d/17yzHv1Jx
 | **What the ATD Project is** | MVP (minimum viable product) | | centralized | "centralized space" | important | it is important to increase citizens' access... |
 | | space | "centralized space" | help |
 | | open government data <br><br> *(**Consistency is Good:** <br> Same thing referred to the same each time.)* | | use |
-| | educational resources <br><br> *(**Accuracy issue:** <br> No longer going to provide modules. Should we be alluding to educational resources? It seems that we aren't going to provide those anymore.)* | | host |
+| | educational resources <br><br> *(**Accuracy Issue:** <br> No longer going to provide modules. Should we be alluding to educational resources? It seems that we aren't going to provide those anymore.)* | | host |
 | | data |
 | | tool <br><br> *(**Consistency is Good:** <br> Same thing referred to the same each time.)* |
 | | project <br><br> *(**Consistency is Good:** <br> Same thing referred to the same each time.)* |
-| | catalog of digital resources |
+| | catalog of digital resources <br><br> *(**Clarity Issue:** <br> Term may be seen as vague.)* |
 | | website <br><br> *(**Consistency is Good:** <br> Same thing referred to the same each time.)* |
 | <br><br><br> |
 | **What the ATD Team is Doing** | local government data <br><br> *(**Consistency is Good:** <br> Same thing referred to the same each time.)* | affording access to and understanding of | identified | | effective |
@@ -212,7 +212,7 @@ Source: [Access the Data One Sheet](https://docs.google.com/document/d/17yzHv1Jx
 | | persona development | | knowledge transfer |
 | | interviews | | growth |
 | | development team | | pivoted |
-| | resource catalog | | guiding |
+| | resource catalog <br><br> *(**Clarity Issue:** <br> The term "resource catalog" is vague. <br><br> **Suggestion:** "open-access data catalog" or "open-data catalog" for brevity.)*  | | guiding |
 | | user testing | | designed |
 | | product | | recruit |
 | | | | onboard |
@@ -245,7 +245,7 @@ Source: [Access the Data One Sheet](https://docs.google.com/document/d/17yzHv1Jx
 | | applications |
 | | knowledge | increase knowledge |
 | | engagement |
-| | open-source code/data |
+| | open-source code / data |
 | | existing resources | what people can find via ATD |
 
 <br>
