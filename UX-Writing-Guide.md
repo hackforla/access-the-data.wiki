@@ -381,7 +381,7 @@ Source: [Access the Data Main Figma](https://www.figma.com/file/nS5IqnutUT2FuPww
 | Open Data Success Story: See What Others Are Doing |
 | <br><br><br> |
 | **Titles on Pop-Up Windows** |
-| Opening external page | sentence case. |
+| Opening external page | Sentence case. |
 | <br><br><br> |
 | **Buttons** |
 | Learn More | Used 3 times |
