@@ -6,7 +6,7 @@
 
 ***
 
-## Research By:    
+## Research By    
 
 ### Year 
 * 2023
@@ -21,7 +21,7 @@
 ***
 
 
-### UX Research Guides 
+## UX Research Guides 
 * Website tracking
 * Benchmarking
 * Usability testing (see if the CoP has one already)
