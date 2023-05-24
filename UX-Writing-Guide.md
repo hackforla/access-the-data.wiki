@@ -41,7 +41,7 @@ Version date: 09-07-2022 by Matt Kushin
 | Grammar | Simple sentences or phrases. Verb-object, imperative clause ("Find data;" "Get Help"). | Past tense when discussing history & accomplishments. Present or future tense when discussing identity, ongoing or future projects and possibilities. <br><br> Complex and compound sentences okay. Active or passive voice is okay. Complete sentences or phrases okay. | Present and future tense. Affirmative sentences or phrases. Active voice when discussing the user. | Complete sentences. |
 | Punctuation | Use periods, commas. Avoid question marks. Avoid terminal punctuation for instructions. | Use periods, commas. Avoid question marks. Avoid terminal punctuation for instructions. | Question marks, commas, periods, parentheses. Dashes instead of colons. | Question marks, commas, parentheses. Dashes instead of colons. |
 | Capitalization | Title case for titles, buttons, headings. | Title Case. Capitalize proper nouns. | Title case. | Sentence case. |
-| Tips | Emphasize action: <br> - "do" <br> - "find" <br><br> Emphasize results: <br> - "impact" <br> - "change" <br><br> Emphasize ease of use: <br> - "easy" <br> - "available" <br><br> Choose the simpler term: <br> - "use" not "utilize" <br> - "curious" not "inquisitive" | | Emphasize collective efforts & impact: <br> - "teamwork" <br> - "with" <br> - "together" <br><br> Put the user in the driver’s seat: <br> - "you can" <br> - "your community" <br> - "learn" <br> - "grow" <br> - "influence" <br> - "change" <br> - "power up" <br> - "help" <br> - "learn" <br> - "goals" <br> - "achieve" <br><br> Emphasize joy of learning: <br> - "build" <br> - "learn" <br> - "discover" <br> - "practice" <br><br> **Note:** <br> Avoid "citizen" – not all who use ATD are native or naturalized citizens. | |
+| Tips | Emphasize action: <br> - "do" <br> - "find" <br><br> Emphasize results: <br> - "impact" <br> - "change" <br><br> Emphasize ease of use: <br> - "easy" <br> - "available" <br><br> Choose the simpler term: <br> - "use" not "utilize" <br> - "curious" not "inquisitive" | | Emphasize collective efforts & impact: <br> - "teamwork" <br> - "with" <br> - "together" <br><br> Put the user in the driver’s seat: <br> - "you can" <br> - "your community" <br> - "learn" <br> - "grow" <br> - "influence" <br> - "change" <br> - "power up" <br> - "help" <br> - "learn" <br> - "goals" <br> - "achieve" <br><br> Emphasize joy of learning: <br> - "build" <br> - "learn" <br> - "discover" <br> - "practice" <br><br> **Note:** <br> Avoid "citizen" – not all who use ATD are native or naturalized U.S. citizens. | |
 
 <br>
 
@@ -143,7 +143,7 @@ Source: [ATD: Screener Survey Recruitment](https://docs.google.com/document/d/1I
 | <br><br><br> |
 | **What Users are Doing** | advocacy | as in, the work community advocates are doing | interactions with data |
 | | initiatives | What users are trying to support | impact | "use data to impact your community" |
-| | involvement | Term to describe actions users are taking; synonym for advocacy; "community involvement;" "involvement in any LA local communities" | helping | Describes the user's ability to help the project |
+| | involvement | - Term to describe actions users are taking <br><br> - synonym for advocacy <br><br> - "community involvement" <br><br> - "involvement in any LA local communities" | helping | Describes the user's ability to help the project |
 | | work | synonym advocacy | advocating | Verb to describe actions users take |
 | | community work | synonym advocacy |
 | <br><br><br> |
