@@ -4,18 +4,18 @@
 ## Introduction
 
 
-## RESEARCH BY   
+## Research BY   
 
-## YEAR 
+## Year 
 ### 2023
 ### 2022
 
-## TYPE : Generative (Discovery) & Evaluative
+## Type : Generative (Discovery) & Evaluative
 ### Personas 
 ### Benchmarking
 ### Usability Testing - Moderated & Unmoderated
 
-## UX RESEARCH GUIDES 
+## UX Research Guides 
 ### Website tracking
 ### User testing (see if the CoP has one already)
 ### Benchmarking
