@@ -124,7 +124,7 @@ Source: [ATD: Screener Survey Recruitment](https://docs.google.com/document/d/1I
 
 | | Noun Phrases  | Notes | Verb Phrases Notes | Notes | Additional Noteworthy Adjectives | Notes |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| **Who ATD is - the people** | Hack for LA  | described as a "brigade of Code for America" |
+| **Who ATD is - <br> the People** | Hack for LA  | described as a "brigade of Code for America" |
 | | brigade of Code for America | What Hack for LA is described as |
 | | volunteer | ATD UX Researchers describing selves as volunteers |
 | | Access the Data |
@@ -166,7 +166,7 @@ Source: [Access The Data - Hack for LA](https://www.hackforla.org/projects/acces
 
 | | Noun Phrases  | Notes | Verb Phrases Notes | Notes | Additional Noteworthy Adjectives | Notes |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| **Who ATD is - the people** | Access The Data | in page title |
+| **Who ATD is - <br> the People** | Access The Data | in page title |
 | | Access the Data |
 | | Current Project Team |
 | | All-Time Contributors |
@@ -190,7 +190,7 @@ Source: [Access the Data One Sheet](https://docs.google.com/document/d/17yzHv1Jx
 
 | | Noun Phrases  | Notes | Verb Phrases Notes | Notes | Additional Noteworthy Adjectives | Notes |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| **Who ATD is - the people** | Access the Data |
+| **Who ATD is - <br> the People** | Access the Data |
 | | Hack for LA | icon noted at bottom |
 | <br><br><br> |
 | **What the ATD Project is** | MVP (minimum viable product) | | centralized | "centralized space" | important | it is important to increase citizens' access... |
@@ -260,7 +260,7 @@ Source: [Access the Data GitHub](https://github.com/hackforla/access-the-data)
 
 | | Noun Phrases  | Notes | Verb Phrases Notes | Notes | Additional Noteworthy Adjectives | Notes |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| **Who ATD is - the people** | Access the Data |
+| **Who ATD is - <br> the People** | Access the Data |
 | | Hack for LA |
 | | brigade of Code for America |
 | | H4LA | short hand for Hack for LA |
@@ -398,7 +398,7 @@ Source: [Access the Data Main Figma](https://www.figma.com/file/nS5IqnutUT2FuPww
 
 | | Noun Phrases  | Notes | Verb Phrases Notes | Notes | Additional Noteworthy Adjectives | Notes |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| **Who ATD is - the people** | Access the Data |
+| **Who ATD is - <br> the People** | Access the Data |
 | | Our team |
 | | Hack for LA |
 | | a team of volunteers |
