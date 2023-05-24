@@ -518,8 +518,31 @@ Source: [Access the Data Sitemap](https://docs.google.com/spreadsheets/d/1BV3TJ-
 | | | Join the Hack for LA Data Science Community of Practice |
 
 <br>
-<br>
 
+## Hack for LA - Carousel A/B Testing
+
+![Hack for LA - Carousel A_B testing 1](https://github.com/hackforla/access-the-data/assets/117793784/d7e381b7-9848-4682-8dc7-f1ce780325dc)
+![Hack for LA - Carousel A_B testing 2](https://github.com/hackforla/access-the-data/assets/117793784/db554369-9532-4a16-86ac-64699b39bc21)
+![Hack for LA - Carousel A_B testing 3](https://github.com/hackforla/access-the-data/assets/117793784/9960be67-abe7-4803-978d-4ed98d24bbd4)
+![Hack for LA - Carousel A_B testing 4](https://github.com/hackforla/access-the-data/assets/117793784/1dba471a-e6f4-4f9c-b7b8-14cb394aef14)
+![Hack for LA - Carousel A_B testing 5](https://github.com/hackforla/access-the-data/assets/117793784/6e5760cf-b6ff-4457-a569-b2dcd59c07a8)
+![Hack for LA - Carousel A_B testing 6](https://github.com/hackforla/access-the-data/assets/117793784/662bd440-a3a6-4ca1-8b46-eedb2b5fffda)
+![Hack for LA - Carousel A_B testing 7](https://github.com/hackforla/access-the-data/assets/117793784/47a11f31-f412-41d4-a51a-37a3767e4f56)
+![Hack for LA - Carousel A_B testing 8](https://github.com/hackforla/access-the-data/assets/117793784/1e876622-546d-41b8-9594-888172c58c1b)
+![Hack for LA - Carousel A_B testing 9](https://github.com/hackforla/access-the-data/assets/117793784/4b343166-bbbf-4b94-9b7f-68c8e2943c1d)
+![Hack for LA - Carousel A_B testing 10](https://github.com/hackforla/access-the-data/assets/117793784/55155ba2-4204-4b2d-b3e4-7a8a5566bcdd)
+![Hack for LA - Carousel A_B testing 11](https://github.com/hackforla/access-the-data/assets/117793784/0b3605fd-b03f-43d2-be1e-fcc47a4dcc26)
+![Hack for LA - Carousel A_B testing 12](https://github.com/hackforla/access-the-data/assets/117793784/690450cf-50aa-470c-8554-b0d2e4397966)
+![Hack for LA - Carousel A_B testing 13](https://github.com/hackforla/access-the-data/assets/117793784/a1e7495d-d82f-4320-9c0b-3fe46c94a5e4)
+![Hack for LA - Carousel A_B testing 14](https://github.com/hackforla/access-the-data/assets/117793784/90ef5e8a-533b-45dc-a40b-ffcd54ef1109)
+![Hack for LA - Carousel A_B testing 15](https://github.com/hackforla/access-the-data/assets/117793784/bc55dcb0-c5f2-4b1b-9967-9d8b146b0d49)
+![Hack for LA - Carousel A_B testing 16](https://github.com/hackforla/access-the-data/assets/117793784/9bee0687-3fba-4a03-9a72-9940228ffbbb)
+![Hack for LA - Carousel A_B testing 17](https://github.com/hackforla/access-the-data/assets/117793784/7c1617e2-041c-417b-bea0-cc7567bbc2cf)
+![Hack for LA - Carousel A_B testing 18](https://github.com/hackforla/access-the-data/assets/117793784/b9fc6541-99fa-4d0f-8581-5406b57a8325)
+![Hack for LA - Carousel A_B testing 19](https://github.com/hackforla/access-the-data/assets/117793784/2831ff0b-a146-43f6-8ab1-631b92a9b44a)
+![Hack for LA - Carousel A_B testing 20](https://github.com/hackforla/access-the-data/assets/117793784/58383ebb-d465-40ea-8535-7ac45e4080a1)
+
+<br>
 
 
 
