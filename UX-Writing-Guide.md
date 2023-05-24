@@ -1,7 +1,7 @@
 # **Welcome to Access the Data's UX Writing Guide**
 Please write UI text content for ATD according to the rules outlined below.
 
-<br>
+<br><br>
 
 ## Here's what you will find in this wiki:
 
@@ -11,7 +11,7 @@ Please write UI text content for ATD according to the rules outlined below.
 * [Nomenclature Audit](https://github.com/hackforla/access-the-data/wiki/UX-Writing-Guide#nomenclature-audit)
 * A section for previous work and research
 
-<br>
+<br><br>
 
 ## Brand Voice Tone
 The ATD brand writing tone has been described as:
@@ -26,7 +26,7 @@ The ATD brand writing tone has been described as:
 * Respectful
 * Enthusiastic
 
-<br>
+<br><br>
 
 ## Brand Voice Chart (includes Example Text)
 Version date: 09-07-2022 by Matt Kushin
@@ -67,7 +67,7 @@ Source: [Access the Data Voice Chart - Example Text](https://docs.google.com/pre
 ![Access the Data Voice Chart - Example Text 11](https://github.com/hackforla/access-the-data/assets/117793784/c7bc6727-2498-46f9-96fc-03f995d93c8d)
 ![Access the Data Voice Chart - Example Text 12](https://github.com/hackforla/access-the-data/assets/117793784/facf3180-08b4-440e-b48c-c03875c74404)
 
-<br>
+<br><br>
 
 ## Glossary of Terms
 A working document to catalog terms to use and to avoid in ATD UX Writing. This will help create consistency in UX Writing for ATD.
@@ -97,7 +97,7 @@ A working document to catalog terms to use and to avoid in ATD UX Writing. This 
 | tutorial | Reference to tutorials for learning data literacy. | [none: avoid] | No longer providing education on ATD. |
 | workshop | Reference to educational workshops for learning data literacy. | [none: avoid] | No longer providing education on ATD. |
 
-<br>
+<br><br>
 
 ## Nomenclature Audit
 
@@ -136,8 +136,7 @@ Version date: 09-20-2022 by Matt Kushin
 | *Priority:* | Low |
 | *Completed?* | In progress |
 
-<br>
-<br>
+<br><br>
 
 ### UX Recruitment Language
 Version date: 09-12-2022 by Matt Kushin
@@ -178,8 +177,7 @@ Source: [ATD: Screener Survey Recruitment](https://docs.google.com/document/d/1I
 | | | | analysis | as in, data analysis |
 | | | | use | as in, using data |
 
-<br>
-<br>
+<br><br>
 
 ### Hack for LA Page
 Version date: 09-13-2022 by Matt Kushin
@@ -202,8 +200,7 @@ Source: [Access The Data - Hack for LA](https://www.hackforla.org/projects/acces
 | <br><br><br> |
 | **What the ATD Team is Doing** | data literacy education <br><br> *(**Accuracy Issue:** <br> Remove term "data literacy" from all text. Agreed at 08-31-22 meeting.)* | | identify where data literacy education is most needed |
 
-<br>
-<br>
+<br><br>
 
 ### ATD One Sheet
 Version date: 09-13-2022 by Matt Kushin
@@ -272,8 +269,7 @@ Source: [Access the Data One Sheet](https://docs.google.com/document/d/17yzHv1Jx
 | | open-source code / data |
 | | existing resources | what people can find via ATD |
 
-<br>
-<br>
+<br><br>
 
 ### GitHub Main Page
 Version date: 09-13-2022 by Matt Kushin
@@ -367,8 +363,7 @@ Source: [Access the Data GitHub](https://github.com/hackforla/access-the-data)
 | | readme |
 | | Jessica Sand | reference to a readme |
 
-<br>
-<br>
+<br><br>
 
 ### Website
 Version date: 09-14-2022 by Matt Kushin
@@ -494,8 +489,7 @@ Source: [Access the Data Main Figma](https://www.figma.com/file/nS5IqnutUT2FuPww
 | | Hack for LA website |
 | | details |
 
-<br>
-<br>
+<br><br>
 
 ### Website Architecture
 Version date: 09-13-2022 by Matt Kushin
@@ -517,7 +511,7 @@ Source: [Access the Data Sitemap](https://docs.google.com/spreadsheets/d/1BV3TJ-
 | | | Join the ATD Team |
 | | | Join the Hack for LA Data Science Community of Practice |
 
-<br>
+<br><br>
 
 ## Hack for LA - Carousel A/B Testing
 
