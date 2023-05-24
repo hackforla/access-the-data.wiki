@@ -212,7 +212,7 @@ Source: [Access the Data One Sheet](https://docs.google.com/document/d/17yzHv1Jx
 | | persona development | | knowledge transfer |
 | | interviews | | growth |
 | | development team | | pivoted |
-| | resource catalog <br><br> *(**Clarity Issue:** <br> The term "resource catalog" is vague. <br><br> **Suggestion:** "open-access data catalog" or "open-data catalog" for brevity.)*  | | guiding |
+| | resource catalog <br><br> *(**Clarity Issue:** <br> The term "resource catalog" is vague. <br><br> **Suggestion:** <br> "open-access data catalog" or "open-data catalog" for brevity.)*  | | guiding |
 | | user testing | | designed |
 | | product | | recruit |
 | | | | onboard |
