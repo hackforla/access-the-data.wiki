@@ -14,7 +14,7 @@ Please write UI text content for ATD according to the rules outlined below.
   * [Findings and Recommendations](https://github.com/hackforla/access-the-data/wiki/UX-Writing-Guide#findings-and-recommendations)
   * [UX Recruitment Language](https://github.com/hackforla/access-the-data/wiki/UX-Writing-Guide#ux-recruitment-language)
   * [Hack for LA Page](https://github.com/hackforla/access-the-data/wiki/UX-Writing-Guide#hack-for-la-page)
-  * [ATD One Sheet]()
+  * [ATD One Sheet](https://github.com/hackforla/access-the-data/wiki/UX-Writing-Guide#atd-one-sheet)
   * [GitHub Main Page]()
   * [Website]()
   * [Website Architecture]()
