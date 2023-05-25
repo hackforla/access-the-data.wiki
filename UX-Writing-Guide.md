@@ -12,7 +12,12 @@ Please write UI text content for ATD according to the rules outlined below.
   * [Language to Avoid](https://github.com/hackforla/access-the-data/wiki/UX-Writing-Guide#language-to-avoid)
 * [Nomenclature Audit](https://github.com/hackforla/access-the-data/wiki/UX-Writing-Guide#nomenclature-audit)
   * [Findings and Recommendations](https://github.com/hackforla/access-the-data/wiki/UX-Writing-Guide#findings-and-recommendations)
-  * [UX Recruitment Language]()
+  * [UX Recruitment Language](https://github.com/hackforla/access-the-data/wiki/UX-Writing-Guide#ux-recruitment-language)
+  * [Hack for LA Page]()
+  * [ATD One Sheet]()
+  * [GitHub Main Page]()
+  * [Website]()
+  * [Website Architecture]()
 * A section for previous work and research
 
 <br><br>
