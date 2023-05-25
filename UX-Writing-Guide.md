@@ -8,7 +8,7 @@ Please write UI text content for ATD according to the rules outlined below.
 * [Brand Voice Tone](https://github.com/hackforla/access-the-data/wiki/UX-Writing-Guide#brand-voice-tone)
 * [Brand Voice Chart](https://github.com/hackforla/access-the-data/wiki/UX-Writing-Guide#brand-voice-chart-includes-example-text) (includes [Example Text](https://github.com/hackforla/access-the-data/wiki/UX-Writing-Guide#example-text))
 * [Glossary of Terms](https://github.com/hackforla/access-the-data/wiki/UX-Writing-Guide#glossary-of-terms)
-  * [Language to Use]()
+  * [Language to Use](https://github.com/hackforla/access-the-data/wiki/UX-Writing-Guide#language-to-use)
   * [Language to Avoid]()
 * [Nomenclature Audit](https://github.com/hackforla/access-the-data/wiki/UX-Writing-Guide#nomenclature-audit)
 * A section for previous work and research
