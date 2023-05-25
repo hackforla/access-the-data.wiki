@@ -10,13 +10,13 @@ Project Introduction, Research Introduction etc.
 ## Research By    
 
 ### Year 
-  * 2023
-  * 2022
+* 2023
+* 2022
 
 ### Type
-  * Personas 
-  * Benchmarking
-  * Usability Testing - Moderated & Unmoderated
+* Personas 
+* Benchmarking
+* Usability Testing - Moderated & Unmoderated
 
 
 ***
