@@ -1,22 +1,22 @@
-# Access the Data's Research Home Page! 
+## Welcome to Access the Data's Research Wiki! 
 
 
-# Introduction
+## Introduction
 Project Introduction, Research Introduction etc.
 
 
 ***
 
-# Research By    
+## Research By    
 
-## Year 
-* 2023
-* 2022
+  ### Year 
+    * 2023
+    * 2022
 
-## Type
-* Personas 
-* Benchmarking
-* Usability Testing - Moderated & Unmoderated
+  ### Type
+    * Personas 
+    * Benchmarking
+    * Usability Testing - Moderated & Unmoderated
 
 
 ***
