@@ -14,7 +14,7 @@ Project Introduction, Research Introduction etc.
 * [2022](https://github.com/hackforla/access-the-data/wiki/Research-By:-Year:-2022)
 
 ### Type
-* Personas 
+* [Personas](https://github.com/hackforla/access-the-data/wiki/Research-By:-Type:-Personas) 
 * Benchmarking
 * Usability Testing - Moderated & Unmoderated
 
