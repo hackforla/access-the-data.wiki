@@ -2,12 +2,8 @@
 
 
 # Introduction
-* [PLACEHOLDER][Project Introduction, Research Introduction etc.] 
-* [PLACEHOLDER]
-* [PLACEHOLDER]
-* [PLACEHOLDER]
-* [PLACEHOLDER]
-* [PLACEHOLDER]
+Project Introduction, Research Introduction etc.
+
 
 ***
 
