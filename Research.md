@@ -16,7 +16,7 @@ Project Introduction, Research Introduction etc.
 ### Type
 * [Personas](https://github.com/hackforla/access-the-data/wiki/Research-By:-Type:-Personas) 
 * [Benchmarking](https://github.com/hackforla/access-the-data/wiki/Research-By:-Type:-Benchmarking)
-* [Usability Testing - Moderated & Unmoderated](https://github.com/hackforla/access-the-data/wiki/Research-By:-Type:-Usability-Testing---Moderated-&-Unmoderated)
+* [Usability Testing - Moderated & Unmoderated](https://github.com/hackforla/access-the-data/wiki/Research-By:-Type:-Usability-Testing-(Moderated-&-Unmoderated))
 
 
 ***
