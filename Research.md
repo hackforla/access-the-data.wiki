@@ -11,7 +11,7 @@ Project Introduction, Research Introduction etc.
 
 ### Year 
 * [2023](https://github.com/hackforla/access-the-data/wiki/Research-By:-Year:-2023)
-* 2022
+* [2022](https://github.com/hackforla/access-the-data/wiki/Research-By:-Year:-2022)
 
 ### Type
 * Personas 
