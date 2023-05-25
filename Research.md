@@ -1,7 +1,7 @@
 # Access the Data's Research Home Page! 
 
 
-## Introduction
+# Introduction
 * [PLACEHOLDER][Project Introduction, Research Introduction etc.] 
 * [PLACEHOLDER]
 * [PLACEHOLDER]
@@ -11,13 +11,13 @@
 
 ***
 
-## Research By    
+# Research By    
 
-### Year 
+## Year 
 * 2023
 * 2022
 
-### Type
+## Type
 * Personas 
 * Benchmarking
 * Usability Testing - Moderated & Unmoderated
@@ -32,8 +32,6 @@
 * Usability testing (see if the CoP has one already)
 * Consent Forms (see if the CoP has one already)
 
-
-***
 
 
 
