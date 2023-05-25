@@ -1,4 +1,4 @@
-# Benchmarking task flows of data points [by conducting a comparative analysis of CKAN websites]
+# Identifying the Information Architecture (IA) for the Search Bar feature, using CKAN benchmarking
 
 ## Research Date 
 April - May 2023
