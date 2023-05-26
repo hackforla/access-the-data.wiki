@@ -1,6 +1,6 @@
 # Usability Testing
 
-Researcher reviewed and documented all guides currently within the UI/UX CoP related to Usability Testing 
+Researcher reviewed & documented all guides currently available within the UI/UX CoP, related to Usability Testing 
 
 * [Effective practices for user testing](https://github.com/hackforla/UI-UX/issues/29)
 * [A/B Testing for two images](https://github.com/hackforla/UI-UX/issues/44)
