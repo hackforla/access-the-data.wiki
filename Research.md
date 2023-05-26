@@ -24,7 +24,7 @@ Project Introduction, Research Introduction etc.
 
 ## UX Research Guides 
 * [Website tracking](https://github.com/hackforla/access-the-data/wiki/Research-Guides:-Website-Tracking)
-* [Usability testing](https://github.com/hackforla/UI-UX/issues/118)
+* [Usability testing](https://github.com/hackforla/access-the-data/wiki/Research-Guides:-Usability-Testing)
 * Consent Forms (UI/UX CoP currently working on this - to update once done)
 
 
