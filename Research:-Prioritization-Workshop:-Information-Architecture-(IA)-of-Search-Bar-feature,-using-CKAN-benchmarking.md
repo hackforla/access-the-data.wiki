@@ -21,6 +21,7 @@ How do the product features on the benchmarked CKAN websites align with the team
 Conducted collaborative participatory action research workshops. The workshops were _iterative_ wherein research findings from Step 1 led to Step 2. 
 - Step 1: [Prioritization Workshops](https://www.nngroup.com/articles/5-ux-workshops/) with cross-functional Team
 - Step 2: [Forced Ranking](https://www.nngroup.com/articles/workshop-activities/) with cross-functional Team
+Content Analysis was utilised across Step 1 & Step 2 to analyse & quantify the data
 
 Definitions
 * Prioritization workshops: Build consensus on which features customers (or other stakeholders) value most and prioritize them
