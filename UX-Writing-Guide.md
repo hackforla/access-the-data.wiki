@@ -80,7 +80,7 @@ Source: [Access the Data Voice Chart - Example Text](https://docs.google.com/pre
 <br><br>
 
 ## Glossary of Terms
-A working document to catalog terms to use and to avoid in ATD UX Writing. This will help create consistency in UX Writing for ATD.
+A working document to catalog terms to use and avoid in ATD UX Writing. This will help create consistency in UX Writing for ATD.
 
 <br>
 
