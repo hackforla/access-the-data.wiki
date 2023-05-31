@@ -1,1 +1,0 @@
-This Wiki is a working document. Please compile any questions and suggestions you may have and bring it up during our weekly meetings. Thank you!
