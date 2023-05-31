@@ -1,0 +1,1 @@
+This is a working document, please compile any questions and suggestions and bring it up during our meetings. Thank you!
