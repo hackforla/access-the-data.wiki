@@ -37,8 +37,8 @@ That being said, welcome! And here’s what you need to know.
 ***
 
 
-## UX Research Consent Form
-* [Consent Forms](https://github.com/hackforla/access-the-data/wiki/Research-Guides:-Consent-Forms)
+## UX Research Consent Form Template
+* [Consent Forms & Template](https://github.com/hackforla/access-the-data/wiki/Research-Guides:-Consent-Forms)
 
 
 ***
