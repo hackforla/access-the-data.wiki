@@ -8,7 +8,6 @@
 > *  Source : [Usability Testing 101](https://www.nngroup.com/articles/usability-testing-101/)  
 
 
-***
 
 
 * [Unmoderated Usability Testing (Competitive analysis of CKAN websites)](https://github.com/hackforla/access-the-data/wiki/Research:-Unmoderated-Usability-Testing-(Competitive-analysis-of-CKAN-websites))
