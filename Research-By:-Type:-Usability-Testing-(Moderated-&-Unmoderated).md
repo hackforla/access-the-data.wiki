@@ -1,11 +1,11 @@
 # Usability Testing - Moderated & Unmoderated
 
-* Definition: UX researchers use this popular observational methodology to uncover problems and opportunities in designs
-* Types of Usability Testing: 
-    * Qualitative vs. Quantitative
-    * Remote vs. In-Person Testing 
-    * Remote usability tests can be moderated or unmoderated 
-- Source : [Usability Testing 101](https://www.nngroup.com/articles/usability-testing-101/)  
+> * Definition: UX researchers use this popular observational methodology to uncover problems and opportunities in designs
+> * Types of Usability Testing: 
+>     * Qualitative vs. Quantitative
+>     * Remote vs. In-Person Testing 
+>     * Remote usability tests can be moderated or unmoderated 
+> *  Source : [Usability Testing 101](https://www.nngroup.com/articles/usability-testing-101/)  
 
 
 ***
