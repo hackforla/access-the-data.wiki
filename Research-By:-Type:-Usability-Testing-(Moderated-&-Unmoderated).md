@@ -4,7 +4,7 @@
 > * Types of Usability Testing: 
 >     * Qualitative vs. Quantitative
 >     * Remote vs. In-Person Testing 
->     * Remote usability tests can be moderated or unmoderated 
+>     * Remote usability testing can be Moderated or Unnmoderated 
  
 
 
