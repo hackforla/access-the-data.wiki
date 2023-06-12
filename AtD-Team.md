@@ -5,7 +5,7 @@ GitHub: [@mxajprice](https://github.com/mxajPrice) <br>
 Slack: [@ajPrice](https://hackforla.slack.com/team/U02UZ5BK8UB) <br>
 LinkedIn: https://www.linkedin.com/in/mxajprice/ <br>
 
-### Jason Yung, Project Manager <br>
+### Jason Yung (he/him), Project Manager <br>
 GitHub: [@merlinsmagic](https://github.com/merlinsmagic) <br>
 Slack: [@Jason Yung](https://hackforla.slack.com/team/U059W9P96C8) <br>
 LinkedIn: https://www.linkedin.com/in/jason-yung-io/ <br>
