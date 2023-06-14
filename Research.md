@@ -1,5 +1,4 @@
 ## Welcome to Access the Data's Research Wiki! 
-_Parts of this page are still being edited_
 
 
 ## Introduction
