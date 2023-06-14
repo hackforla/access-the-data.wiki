@@ -1,6 +1,10 @@
 Use the role descriptions below as a template for posting open roles on the [AtD open roles wiki](https://github.com/hackforla/access-the-data/wiki/Open-Roles).
 
 [Project Manager](https://github.com/hackforla/access-the-data/wiki/Project-Role-Descriptions/#project-manager)
+UX Researcher
+UX Writer
+Designer
+Software Developer
 
 ## Project Manager
 ```
@@ -35,3 +39,9 @@ Time commitment: 5-6 hours a week
 Please reach out to [aj price](https://hackforla.slack.com/team/U02UZ5BK8UB) on Slack if you are interested.
 
 ```
+
+
+## UX Researcher
+## UX Writer
+## Designer
+## Software Developer
