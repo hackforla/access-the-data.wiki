@@ -1,6 +1,6 @@
 Use the role descriptions below as a template for posting open roles on the [AtD open roles wiki](https://github.com/hackforla/access-the-data/wiki/Open-Roles).
 
-[Project Manager](https://github.com/hackforla/access-the-data/wiki/Project-Role-Descriptions/_edit#project-manager)
+[Project Manager](https://github.com/hackforla/access-the-data/wiki/Project-Role-Descriptions/#project-manager)
 
 ## Project Manager
 ```
