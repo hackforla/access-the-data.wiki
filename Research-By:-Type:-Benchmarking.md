@@ -2,6 +2,8 @@
 
 > Definition: UX benchmarking is the process of evaluating a product or service’s user experience by using metrics to gauge its relative performance against a meaningful standard. - Source: [7 Steps to Benchmark Your Product’s UX](https://www.nngroup.com/articles/product-ux-benchmarks/)
 
+
+**All benchmarking research conducted**
 * [Benchmarking task flows of data points [by conducting a comparative analysis of CKAN websites]](https://github.com/hackforla/access-the-data/issues/192)
 * [Prioritization Workshop - Identifying the Information Architecture (IA) for Search Bar feature, using CKAN benchmarking](https://github.com/hackforla/access-the-data/wiki/Research:-Prioritization-Workshop:-Information-Architecture-(IA)-of-Search-Bar-feature,-using-CKAN-benchmarking)
 * [Tree Testing IA of Search Bar feature, using CKAN benchmarking](https://github.com/hackforla/access-the-data/issues/282)
