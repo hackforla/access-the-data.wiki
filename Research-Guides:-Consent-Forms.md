@@ -10,3 +10,5 @@
 ### Consent Form Template
 
 * [Research Consent Forms Template from TWE Project, ReOps Best Practices](https://github.com/hackforla/UI-UX/issues/427)- IN PROGRESS, TO BE UPDATED AFTER INTERACTIVE ReOps WORKSHOP COMPLETED BY GUEST SPEAKERS ON 2023-06-14
+This template was developed specifically for guest speakers. This template can be further customised for individual projects as per needs. 
+* The Tech Work Experience has consent form templates developed. Please contact Tech Work Experience Team for these templates. 
