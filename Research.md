@@ -8,7 +8,7 @@ Hello and welcome to Access the Data’s UX Research Wiki! We really believe in 
 This wiki document is a resource for UX Researchers in Access the Data. Please note that all projects are different, so how each project is approached will be different. If you are new to UX Research, please know that the way we conduct research for this project will be different from how you approach other kinds of research projects.
 
 That being said, here's what is in this research wiki:
-- Research By:
+- Research By
    - Year 
    - Type 
 - UX Research Guides 
