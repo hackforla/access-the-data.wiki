@@ -1,40 +1,41 @@
 ## Meet the team!
 
 ### AJ Price (xe/xem), Product Manager<br>
-GitHub: [@mxajprice](https://github.com/mxajPrice) <br>
-Slack: [@ajPrice](https://hackforla.slack.com/team/U02UZ5BK8UB) <br>
-LinkedIn: https://www.linkedin.com/in/mxajprice/ <br>
+[<img src="https://user-images.githubusercontent.com/107153148/175784204-a8670631-aa79-4465-8a69-56e6862ab565.png" width=30px>](https://github.com/mxajPrice) 
+[<img src="https://user-images.githubusercontent.com/107153148/175784128-d61b2e10-e2b6-496a-8cfc-0fe0903dad61.png" width=30px>](https://hackforla.slack.com/team/U02UZ5BK8UB) 
+[<img src="https://github.com/hackforla/access-the-data/assets/98370780/c4843f76-3532-40ff-8467-ae4eebfd7e8c" width=30px>](https://www.linkedin.com/in/mxajprice/)
 
 ### Jason Yung (he/him), Project Manager <br>
-GitHub: [@merlinsmagic](https://github.com/merlinsmagic) <br>
-Slack: [@Jason Yung](https://hackforla.slack.com/team/U059W9P96C8) <br>
-LinkedIn: https://www.linkedin.com/in/jason-yung-io/ <br>
+[<img src="https://user-images.githubusercontent.com/107153148/175784204-a8670631-aa79-4465-8a69-56e6862ab565.png" width=30px>](https://github.com/merlinsmagic) 
+[<img src="https://user-images.githubusercontent.com/107153148/175784128-d61b2e10-e2b6-496a-8cfc-0fe0903dad61.png" width=30px>](https://hackforla.slack.com/team/U059W9P96C8) 
+[<img src="https://github.com/hackforla/access-the-data/assets/98370780/c4843f76-3532-40ff-8467-ae4eebfd7e8c" width=30px>](https://www.linkedin.com/in/jason-yung-io/)
 
 ### Aparna Gopal (she/her), UX Research<br>
-GitHub: [@Aparna1Gopal](https://github.com/Aparna1Gopal) <br>
-Slack: [@Aparna Gopal](https://hackforla.slack.com/team/U0245UJP868) <br>
-LinkedIn: https://www.linkedin.com/in/aparnagopal/ <br>
-Professional Page: https://www.aparnagopal.com/ <br>
+https://www.aparnagopal.com/ <br>
+[<img src="https://user-images.githubusercontent.com/107153148/175784204-a8670631-aa79-4465-8a69-56e6862ab565.png" width=30px>](https://github.com/Aparna1Gopal) 
+[<img src="https://user-images.githubusercontent.com/107153148/175784128-d61b2e10-e2b6-496a-8cfc-0fe0903dad61.png" width=30px>](https://hackforla.slack.com/team/U0245UJP868) 
+[<img src="https://github.com/hackforla/access-the-data/assets/98370780/c4843f76-3532-40ff-8467-ae4eebfd7e8c" width=30px>](https://www.linkedin.com/in/aparnagopal/)
+ 
 
 ### Deepa Mohan (she/her), UX Design<br>
-GitHub: [@deepamohan22](https://github.com/deepamohan22) <br>
-Slack: [@Deepa Mohan](https://hackforla.slack.com/team/U033H9HT0P2) <br>
-LinkedIn: https://www.linkedin.com/in/deepa-mohan-140257139/<br>
+[<img src="https://user-images.githubusercontent.com/107153148/175784204-a8670631-aa79-4465-8a69-56e6862ab565.png" width=30px>](https://github.com/deepamohan22) 
+[<img src="https://user-images.githubusercontent.com/107153148/175784128-d61b2e10-e2b6-496a-8cfc-0fe0903dad61.png" width=30px>](https://hackforla.slack.com/team/U033H9HT0P2) 
+[<img src="https://github.com/hackforla/access-the-data/assets/98370780/c4843f76-3532-40ff-8467-ae4eebfd7e8c" width=30px>](https://www.linkedin.com/in/deepa-mohan-140257139/)
 
 ### Leslie Luk (she/her), UX Writer<br>
-GitHub: [@lesUXW](https://github.com/lesUXW) <br>
-Slack: [@Leslie](https://hackforla.slack.com/team/U04960088CV) <br>
-LinkedIn: https://www.linkedin.com/in/leslie-luk-ux/<br>
+[<img src="https://user-images.githubusercontent.com/107153148/175784204-a8670631-aa79-4465-8a69-56e6862ab565.png" width=30px>](https://github.com/lesUXW) 
+[<img src="https://user-images.githubusercontent.com/107153148/175784128-d61b2e10-e2b6-496a-8cfc-0fe0903dad61.png" width=30px>](https://hackforla.slack.com/team/U04960088CV) 
+[<img src="https://github.com/hackforla/access-the-data/assets/98370780/c4843f76-3532-40ff-8467-ae4eebfd7e8c" width=30px>](https://www.linkedin.com/in/leslie-luk-ux/)
 
 ### Judson Lester (he/him), Developer
-GitHub: [@nyarly](https://github.com/nyarly) <br>
-Slack: [@Judson](https://hackforla.slack.com/team/U9NFW84QK) <br>
-LinkedIn: https://www.linkedin.com/in/judsonlester/<br>
+[<img src="https://user-images.githubusercontent.com/107153148/175784204-a8670631-aa79-4465-8a69-56e6862ab565.png" width=30px>](https://github.com/nyarly) 
+[<img src="https://user-images.githubusercontent.com/107153148/175784128-d61b2e10-e2b6-496a-8cfc-0fe0903dad61.png" width=30px>](https://hackforla.slack.com/team/U9NFW84QK) 
+[<img src="https://github.com/hackforla/access-the-data/assets/98370780/c4843f76-3532-40ff-8467-ae4eebfd7e8c" width=30px>](https://www.linkedin.com/in/judsonlester/)
 
 ### Tony Delgado (he/him), Developer
-GitHub: [@TonyDelgadoWillis](https://github.com/TonyDelgadoWillis) <br>
-Slack: [@TonyDW](https://hackforla.slack.com/team/U05422GPUQ2) <br>
-LinkedIn: https://www.linkedin.com/in/tony-delgado-willis/<br>
+[<img src="https://user-images.githubusercontent.com/107153148/175784204-a8670631-aa79-4465-8a69-56e6862ab565.png" width=30px>](https://github.com/TonyDelgadoWillis) 
+[<img src="https://user-images.githubusercontent.com/107153148/175784128-d61b2e10-e2b6-496a-8cfc-0fe0903dad61.png" width=30px>](https://hackforla.slack.com/team/U05422GPUQ2) 
+[<img src="https://github.com/hackforla/access-the-data/assets/98370780/c4843f76-3532-40ff-8467-ae4eebfd7e8c" width=30px>](https://www.linkedin.com/in/tony-delgado-willis/)
 
 ***
 
