@@ -12,7 +12,7 @@ That being said, here's what is in this research wiki:
    - Year 
    - Type 
 - UX Research Guides 
-- UX Research Consent Form Templates
+- UX Research Consent Form Template
      
 
 ***
