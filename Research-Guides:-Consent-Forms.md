@@ -12,13 +12,11 @@
 This Research Consent Form Template is housed within the UI/UX Community of Practice (CoP) & can be replicated across teams.
  
 - [Guest Speaker Consent New Issue Template](https://github.com/hackforla/UI-UX/issues/new/choose)
+<img width="1345" alt="Screenshot 2023-06-21 at 12 30 50 pm" src="https://github.com/hackforla/access-the-data/assets/86335455/d8e87c73-95fa-4e1a-8dcc-3a3ce0edfc19">
+
 - [Test Template](https://github.com/hackforla/UI-UX/issues/471)
 
 This template was developed specifically for guest speakers. This template can be further customised for individual projects, as per needs. 
 
 
- 
-<img width="1345" alt="Screenshot 2023-06-21 at 12 30 50 pm" src="https://github.com/hackforla/access-the-data/assets/86335455/2c1986c6-521e-4a62-91f7-1ae6bad08f53">
 
-
-                                   Guest Speaker Consent New Issue Template
