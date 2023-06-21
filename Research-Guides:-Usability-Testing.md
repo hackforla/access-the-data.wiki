@@ -10,10 +10,10 @@ Researcher reviewed & documented all guides currently available within the UI/UX
 
 **Usability Testing at the UI/UX Community of Practice**
 
-Kanban project board for all guides at the UI/UX Community of Practice (CoP)
+- Kanban project board for all guides at the UI/UX Community of Practice (CoP)
 * [UI/UX Templates and Guides](https://github.com/hackforla/UI-UX/projects/1)
 
-All Usability Testing Guides currently in progress at the UI/UX Community of Practice (CoP)
+- All Usability Testing Guides currently in progress at the UI/UX Community of Practice (CoP)
 * [Effective practices for user testing](https://github.com/hackforla/UI-UX/issues/29)
 * [A/B Testing for two images](https://github.com/hackforla/UI-UX/issues/44)
 * [Tree Testing](https://github.com/hackforla/UI-UX/issues/59)
