@@ -18,5 +18,7 @@ This template was developed specifically for guest speakers. This template can b
 
 
  
-<img width="1029" alt="Screenshot 2023-06-21 at 12 07 16 pm" src="https://github.com/hackforla/access-the-data/assets/86335455/2d23918f-fcb0-44a9-b367-186f33410a4e">
+<img width="1345" alt="Screenshot 2023-06-21 at 12 30 50 pm" src="https://github.com/hackforla/access-the-data/assets/86335455/2c1986c6-521e-4a62-91f7-1ae6bad08f53">
+
+
                                    Guest Speaker Consent New Issue Template
