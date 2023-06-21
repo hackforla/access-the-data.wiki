@@ -15,4 +15,8 @@ This Research Consent Form Template is housed within the UI/UX Community of Prac
 - [Test Template](https://github.com/hackforla/UI-UX/issues/471)
 
 This template was developed specifically for guest speakers. This template can be further customised for individual projects, as per needs. 
+
+
  
+<img width="1029" alt="Screenshot 2023-06-21 at 12 07 16 pm" src="https://github.com/hackforla/access-the-data/assets/86335455/2d23918f-fcb0-44a9-b367-186f33410a4e">
+                                   Guest Speaker Consent New Issue Template
