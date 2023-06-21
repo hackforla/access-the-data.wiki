@@ -33,8 +33,8 @@ That being said, here's what is in this research wiki:
 
 
 ## UX Research Guides 
-* [Website tracking](https://github.com/hackforla/access-the-data/wiki/Research-Guides:-Website-Tracking)
-* [Usability testing](https://github.com/hackforla/access-the-data/wiki/Research-Guides:-Usability-Testing)
+* [Website tracking Guide](https://github.com/hackforla/access-the-data/wiki/Research-Guides:-Website-Tracking)
+* [Usability testing Guide](https://github.com/hackforla/access-the-data/wiki/Research-Guides:-Usability-Testing)
 
 
 
