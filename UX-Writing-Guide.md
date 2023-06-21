@@ -1,7 +1,9 @@
 # **Welcome to Access the Data's UX Writing Guide**
 Please write UI text content for ATD according to the rules outlined below.
 
-The sections in this Wiki have a specific order from top to bottom. Each section serves as a foundation of knowledge for the next section. This way, you can easily learn about how we write. To jump to a specific section, click on one of the links below. There is a "Back to Top" button after each complete section to make your life easier.
+The sections in this Wiki have a specific order from top to bottom. Each section serves as a foundation of knowledge for the next section. This way, you can easily learn about how we write, and easily go to any section as a resource when needed.
+
+To jump to a specific section, click on one of the links below. There is a "Back to Top" button after each complete section to make your life easier.
 
 <br><br>
 
@@ -21,7 +23,7 @@ The sections in this Wiki have a specific order from top to bottom. Each section
   * [GitHub Main Page](https://github.com/hackforla/access-the-data/wiki/UX-Writing-Guide#github-main-page)
   * [Website](https://github.com/hackforla/access-the-data/wiki/UX-Writing-Guide#website)
   * [Website Architecture](https://github.com/hackforla/access-the-data/wiki/UX-Writing-Guide#website-architecture)
-* A section for previous work and research
+* [Research](https://github.com/hackforla/access-the-data/wiki/UX-Writing-Guide#nomenclature-audit)
 
 <br><br>
 
