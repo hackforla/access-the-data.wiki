@@ -36,6 +36,8 @@ The ATD brand writing tone has been described as:
 * Respectful
 * Enthusiastic
 
+[Back to top](#)
+
 <br><br>
 
 ## Brand Voice Chart (includes Example Text)
@@ -76,6 +78,7 @@ Source: [Access the Data Voice Chart - Example Text](https://docs.google.com/pre
 ![Access the Data Voice Chart - Example Text 10](https://github.com/hackforla/access-the-data/assets/117793784/1a5c00e5-127c-4439-bd5e-f728915f7c89)
 ![Access the Data Voice Chart - Example Text 11](https://github.com/hackforla/access-the-data/assets/117793784/c7bc6727-2498-46f9-96fc-03f995d93c8d)
 ![Access the Data Voice Chart - Example Text 12](https://github.com/hackforla/access-the-data/assets/117793784/facf3180-08b4-440e-b48c-c03875c74404)
+[Back to top](#)
 
 <br><br>
 
@@ -106,6 +109,8 @@ A working document to catalog terms to use and avoid in ATD UX Writing. This wil
 | resource catalog | Reference to the ATD data catalog. | open-access data catalog; <br> open-data catalog | ***Clarification Issue:** the term "resource catalog" is vague.* |
 | tutorial | Reference to tutorials for learning data literacy. | [none: avoid] | No longer providing education on ATD. |
 | workshop | Reference to educational workshops for learning data literacy. | [none: avoid] | No longer providing education on ATD. |
+
+[Back to top](#)
 
 <br><br>
 
@@ -145,6 +150,8 @@ Version date: 09-20-2022 by Matt Kushin
 | *Suggestion:* | Start an Access the Data glossary of terms to use (e.g., open-data catalog, government data sources) and to avoid (e.g., data literacy, open-source data, citizens) |
 | *Priority:* | Low |
 | *Completed?* | In progress |
+
+[Back to top](#)
 
 <br><br>
 
@@ -187,6 +194,8 @@ Source: [ATD: Screener Survey Recruitment](https://docs.google.com/document/d/1I
 | | | | analysis | as in, data analysis |
 | | | | use | as in, using data |
 
+[Back to top](#)
+
 <br><br>
 
 ### Hack for LA Page
@@ -209,6 +218,8 @@ Source: [Access The Data - Hack for LA](https://www.hackforla.org/projects/acces
 | | | | use |
 | <br><br><br> |
 | **What the ATD Team is Doing** | data literacy education <br><br> *(**Accuracy Issue:** <br> Remove term "data literacy" from all text. Agreed at 08-31-22 meeting.)* | | identify where data literacy education is most needed |
+
+[Back to top](#)
 
 <br><br>
 
@@ -278,6 +289,8 @@ Source: [Access the Data One Sheet](https://docs.google.com/document/d/17yzHv1Jx
 | | engagement |
 | | open-source code / data |
 | | existing resources | what people can find via ATD |
+
+[Back to top](#)
 
 <br><br>
 
@@ -372,6 +385,8 @@ Source: [Access the Data GitHub](https://github.com/hackforla/access-the-data)
 | | [accessthedata@hackforla.org](mailto:accessthedata@hackforla.org). |
 | | readme |
 | | Jessica Sand | reference to a readme |
+
+[Back to top](#)
 
 <br><br>
 
@@ -499,6 +514,8 @@ Source: [Access the Data Main Figma](https://www.figma.com/file/nS5IqnutUT2FuPww
 | | Hack for LA website |
 | | details |
 
+[Back to top](#)
+
 <br><br>
 
 ### Website Architecture
@@ -523,13 +540,15 @@ Source: [Access the Data Sitemap](https://docs.google.com/spreadsheets/d/1BV3TJ-
 | | | Join the ATD Team |
 | | | Join the Hack for LA Data Science Community of Practice |
 
+[Back to top](#)
+
 <br><br>
 
 ## Website Copy
 
 <br>
 
-[Back to top](#)
+
 
 
 ## A section for previous work and research
