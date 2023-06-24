@@ -589,6 +589,11 @@ Paragraphs
 
 <br>
 
+Images
+* Only upload images in SVG format. Any other format will not be high enough quality, and will also not be big enough.
+
+<br>
+
 For additional resources on how to use Markdown:
 * [Organizing Information with Tables](https://docs.github.com/en/get-started/writing-on-github/working-with-advanced-formatting/organizing-information-with-tables)
 * [GitHub Docs Basic Writing and Formatting Syntax](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax)
