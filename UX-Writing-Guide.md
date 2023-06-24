@@ -24,7 +24,7 @@ To jump to a specific section, click on one of the links below. There is a "Back
   * [Website](https://github.com/hackforla/access-the-data/wiki/UX-Writing-Guide#website)
   * [Website Architecture](https://github.com/hackforla/access-the-data/wiki/UX-Writing-Guide#website-architecture)
 * [Research](https://github.com/hackforla/access-the-data/wiki/UX-Writing-Guide#research)
-* [Markdown Code for this Wiki]()
+* [Markdown Tips for this Wiki]()
 
 <br><br>
 
@@ -576,11 +576,16 @@ Tables:
 <br>
 
 Line Breaks
-* These add a row of space.
+* These add a "for sure" row of space. Pressing enter however many times may not add the space you want.
 * They are helpful in maintaining cleanliness, organization, and legibility.
 * Leave space before and after each `<br>` for organization and legibility.
 * Add one line break `<br>` after each paragraph and after any section where you only need that much space to differentiate between sections. (like before and after this section)
 * Add two line breaks `<br><br>` after each complete section to give some breathing room before the next new section.
+
+<br>
+
+Paragraphs
+* Press `enter` twice at the end of each paragraph to add space and start a new line of text. If you only press `enter` once, it continues as part of the previous paragraph with no space in-between.
 
 <br>
 
@@ -590,3 +595,5 @@ For additional resources on how to use Markdown:
 * [Markdown Cheatsheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet) (similar to the one below)
 * [Markdown Here Cheatsheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Here-Cheatsheet) (similar to the one above)
 * [Some Random Resource](https://gist.github.com/nikhilnayyar002/7a35e653d3d590e317c829243e73b110)
+
+[Back to Top](#)
