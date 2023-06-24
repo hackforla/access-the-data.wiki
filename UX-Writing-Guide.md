@@ -573,26 +573,26 @@ Tables:
 | Content Cell  | Content Cell  |
 | Content Cell  | Content Cell  |
 
-<br>
+<br><br>
 
 Line Breaks
 * These add a "for sure" row of space. Pressing enter however many times may not add the space you want.
 * They are helpful in maintaining cleanliness, organization, and legibility.
 * Leave space before and after each `<br>` for organization and legibility.
-* Add one line break `<br>` after each paragraph and after any section where you only need that much space to differentiate between sections. (like before and after this section)
-* Add two line breaks `<br><br>` after each complete section to give some breathing room before the next new section.
+* Add one line break `<br>` after each paragraph and after any section where you only need that much space to differentiate between sections.
+* Add two line breaks `<br><br>` after each complete section to give some breathing room before the next new section so that they're easier to differentiate and read.
 
-<br>
+<br><br>
 
 Paragraphs
 * Press `enter` twice at the end of each paragraph to add space and start a new line of text. If you only press `enter` once, it continues as part of the previous paragraph with no space in-between.
 
-<br>
+<br><br>
 
 Images
 * Only upload images in SVG format. Any other format will not be high enough quality, and will also not be big enough.
 
-<br>
+<br><br>
 
 For additional resources on how to use Markdown:
 * [Organizing Information with Tables](https://docs.github.com/en/get-started/writing-on-github/working-with-advanced-formatting/organizing-information-with-tables)
