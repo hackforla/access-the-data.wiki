@@ -24,7 +24,7 @@ To jump to a specific section, click on one of the links below. There is a "Back
   * [Website](https://github.com/hackforla/access-the-data/wiki/UX-Writing-Guide#website)
   * [Website Architecture](https://github.com/hackforla/access-the-data/wiki/UX-Writing-Guide#website-architecture)
 * [Research](https://github.com/hackforla/access-the-data/wiki/UX-Writing-Guide#research)
-* [Markdown Tips for this Wiki](https://github.com/hackforla/access-the-data/wiki/UX-Writing-Guide#markdown-code-for-this-wiki)
+* [Markdown Tips for this Wiki](https://github.com/hackforla/access-the-data/wiki/UX-Writing-Guide#markdown-tips-for-this-wiki)
 
 <br><br>
 
@@ -562,7 +562,7 @@ For research information related to UX Writing, go to our [Research Wiki](https:
 
 <br><br>
 
-## Markdown Code for this Wiki
+## Markdown Tips for this Wiki
 
 Tables:
 * Add a space before and after each `|` for cleanliness and legibility. It becomes hard to read the code when every letter and character is clumped together.
