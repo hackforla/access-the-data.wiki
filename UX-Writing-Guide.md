@@ -24,7 +24,7 @@ To jump to a specific section, click on one of the links below. There is a "Back
   * [Website](https://github.com/hackforla/access-the-data/wiki/UX-Writing-Guide#website)
   * [Website Architecture](https://github.com/hackforla/access-the-data/wiki/UX-Writing-Guide#website-architecture)
 * [Research](https://github.com/hackforla/access-the-data/wiki/UX-Writing-Guide#research)
-* [Markdown Tips for this Wiki]()
+* [Markdown Tips for this Wiki](https://github.com/hackforla/access-the-data/wiki/UX-Writing-Guide#markdown-code-for-this-wiki)
 
 <br><br>
 
