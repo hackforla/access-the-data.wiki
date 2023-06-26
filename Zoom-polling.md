@@ -1,8 +1,8 @@
 ## How to Create a Poll in Zoom
 
 There are two ways to create a poll in Zoom.  You can
-1. Create a poll from the Zoom room setup page
-1. Create a poll while you have the Zoom room open
+1. [Create a poll from the Zoom room setup page](https://github.com/hackforla/access-the-data/wiki/Zoom-polling/_#creating-a-zoom-poll-from-the-zoom-room-setup-page)
+1. [Create a poll while you have the Zoom room open](https://github.com/hackforla/access-the-data/wiki/Zoom-polling/_#creating-a-poll-inside-of-the-zoom-room)
 
 Personally, I prefer to create Zoom polls ahead of time where possible so that I don't take up time during the meeting writing out all of the options and don't have to spend time 'figuring it out.'
 
@@ -31,3 +31,18 @@ Personally, I prefer to create Zoom polls ahead of time where possible so that I
 <kbd>
 <img width="1064" alt="Screen Shot 2023-06-26 at 14 54 51" src="https://github.com/hackforla/access-the-data/assets/98370780/787fa1e1-ebd9-4212-8e20-a74e5ed3e3af">
 </kbd>
+
+<br><br>
+### Creating a poll inside of the Zoom room
+
+1. Open the Zoom room
+1. **Click** on the "Polls" button on the bottom of the screen <br>
+<img width="1210" alt="Screen Shot 2023-06-26 at 16 01 32" src="https://github.com/hackforla/access-the-data/assets/98370780/1f824cc8-b6df-4bcb-8d8d-9246cf13f46c">
+
+<br><br>
+3. **Click** "Create" <br>
+<img width="403" alt="Screen Shot 2023-06-26 at 16 01 49" src="https://github.com/hackforla/access-the-data/assets/98370780/c11eef1f-c584-4abf-bd4d-f1035b89abbe">
+
+<br><br>
+4. Fill in the information <br>
+<img width="399" alt="Screen Shot 2023-06-26 at 16 02 43" src="https://github.com/hackforla/access-the-data/assets/98370780/1750eb7c-edbb-4ee1-b5d1-e6f12a7ccf3f">
