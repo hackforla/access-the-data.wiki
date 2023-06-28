@@ -1,5 +1,5 @@
 # **Welcome to Access the Data's UX Writing Guide**
-Please write UI text content for ATD according to the rules outlined below.
+Please write UI text content for AtD according to the rules outlined below.
 
 The sections in this Wiki have a specific order from top to bottom. Each section serves as a foundation of knowledge for the next section. This way, you can easily learn about how we write, and easily go to any section as a resource when needed.
 
@@ -19,7 +19,7 @@ To jump to a specific section, click on one of the links below. There is a "Back
   * [Findings and Recommendations](https://github.com/hackforla/access-the-data/wiki/UX-Writing-Guide#findings-and-recommendations)
   * [UX Recruitment Language](https://github.com/hackforla/access-the-data/wiki/UX-Writing-Guide#ux-recruitment-language)
   * [Hack for LA Page](https://github.com/hackforla/access-the-data/wiki/UX-Writing-Guide#hack-for-la-page)
-  * [ATD One Sheet](https://github.com/hackforla/access-the-data/wiki/UX-Writing-Guide#atd-one-sheet)
+  * [AtD One Sheet](https://github.com/hackforla/access-the-data/wiki/UX-Writing-Guide#atd-one-sheet)
   * [GitHub Main Page](https://github.com/hackforla/access-the-data/wiki/UX-Writing-Guide#github-main-page)
   * [Website](https://github.com/hackforla/access-the-data/wiki/UX-Writing-Guide#website)
   * [Website Architecture](https://github.com/hackforla/access-the-data/wiki/UX-Writing-Guide#website-architecture)
@@ -29,7 +29,7 @@ To jump to a specific section, click on one of the links below. There is a "Back
 <br><br>
 
 ## Brand Voice Tone
-The ATD brand writing tone has been described as:
+The AtD brand writing tone has been described as:
 * trustworthy and simple language
 * Talking to - you
 * 3rd grade / children’s book-short sentences, conversational
@@ -60,12 +60,12 @@ Version date: 09-07-2022 by Matt Kushin
 | Product Principles | SIMPLE | TRUSTWORTHY | EMPOWERING | FRIENDLY |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
 | Concepts | Useful. <br> Clear. <br> Efficient. <br> Easy. | Data transparency. <br> Data access. <br> Community-driven. | Data can help every community member learn, grow, hold government accountable, and make change. | Accessible & inclusive. <br> Welcoming. <br> Inviting. |
-| Vocabulary | Plain, non-expert descriptions that emphasize action, results, and ease of use. | Professional, objective, serious. A community hub (catalog of open-access data), not a data broker (filter). Refer to ATD and Hack for LA in third person. | Possibilities and empowerment for all skill & knowledge levels. The joy of learning. Collective efforts & impact. The user drives the experience. | Inclusive, language that is encouraging and supportive. Community, not bureaucracy. Refer to ATD and Hack for LA in first person, not third person. Don’t assume English proficiency. |
+| Vocabulary | Plain, non-expert descriptions that emphasize action, results, and ease of use. | Professional, objective, serious. A community hub (catalog of open-access data), not a data broker (filter). Refer to AtD and Hack for LA in third person. | Possibilities and empowerment for all skill & knowledge levels. The joy of learning. Collective efforts & impact. The user drives the experience. | Inclusive, language that is encouraging and supportive. Community, not bureaucracy. Refer to AtD and Hack for LA in first person, not third person. Don’t assume English proficiency. |
 | Verbosity | Less is more. Avoid adjectives & adverbs. | Enough words to have accurate information. | {not specific} | Conversational. |
 | Grammar | Simple sentences or phrases. Verb-object, imperative clause ("Find data;" "Get Help"). | Past tense when discussing history & accomplishments. Present or future tense when discussing identity, ongoing or future projects and possibilities. <br><br> Complex and compound sentences okay. Active or passive voice is okay. Complete sentences or phrases okay. | Present and future tense. Affirmative sentences or phrases. Active voice when discussing the user. | Complete sentences. |
 | Punctuation | Use periods, commas. Avoid question marks. Avoid terminal punctuation for instructions. | Use periods, commas. Avoid question marks. Avoid terminal punctuation for instructions. | Question marks, commas, periods, parentheses. Dashes instead of colons. | Question marks, commas, parentheses. Dashes instead of colons. |
 | Capitalization | Title case for titles, buttons, headings. | Title Case. Capitalize proper nouns. | Title case. | Sentence case. |
-| Tips | Emphasize action: <br> - "do" <br> - "find" <br><br> Emphasize results: <br> - "impact" <br> - "change" <br><br> Emphasize ease of use: <br> - "easy" <br> - "available" <br><br> Choose the simpler term: <br> - "use" not "utilize" <br> - "curious" not "inquisitive" | | Emphasize collective efforts & impact: <br> - "teamwork" <br> - "with" <br> - "together" <br><br> Put the user in the driver’s seat: <br> - "you can" <br> - "your community" <br> - "learn" <br> - "grow" <br> - "influence" <br> - "change" <br> - "power up" <br> - "help" <br> - "learn" <br> - "goals" <br> - "achieve" <br><br> Emphasize joy of learning: <br> - "build" <br> - "learn" <br> - "discover" <br> - "practice" <br><br> **Note:** <br> Avoid "citizen" – not all who use ATD are native or naturalized U.S. citizens. | |
+| Tips | Emphasize action: <br> - "do" <br> - "find" <br><br> Emphasize results: <br> - "impact" <br> - "change" <br><br> Emphasize ease of use: <br> - "easy" <br> - "available" <br><br> Choose the simpler term: <br> - "use" not "utilize" <br> - "curious" not "inquisitive" | | Emphasize collective efforts & impact: <br> - "teamwork" <br> - "with" <br> - "together" <br><br> Put the user in the driver’s seat: <br> - "you can" <br> - "your community" <br> - "learn" <br> - "grow" <br> - "influence" <br> - "change" <br> - "power up" <br> - "help" <br> - "learn" <br> - "goals" <br> - "achieve" <br><br> Emphasize joy of learning: <br> - "build" <br> - "learn" <br> - "discover" <br> - "practice" <br><br> **Note:** <br> Avoid "citizen" – not all who use AtD are native or naturalized U.S. citizens. | |
 
 <br>
 
@@ -88,7 +88,7 @@ Source: [Access the Data Voice Chart - Example Text](https://docs.google.com/pre
 <br><br>
 
 ## Glossary of Terms
-A working document to catalog terms to use and avoid in ATD UX Writing. This will help create consistency in UX Writing for ATD.
+A working document to catalog terms to use and avoid in AtD UX Writing. This will help create consistency in UX Writing for AtD.
 
 <br>
 
@@ -96,8 +96,8 @@ A working document to catalog terms to use and avoid in ATD UX Writing. This wil
 | Language | When We Use It | Why it Matters | Example |
 | ------------- | ------------- | ------------- | ------------- |
 | government data; <br> government data sources | Optional description of the type of data offered on the open-data catalog. | **Note:** <br> Synonym for "public data" and "open-access data" | Access the Data has identified that it is imperative to increase citizen’s access and understanding of ***local government data*** in order to be effective advocates for their communities. |
-| open-access data; <br> open data | Reference to the accessibility of data being offered on ATD. | **Note:** <br> Synonym for "government" and "public data" | Access the Data is a free catalog of ***open-access data***. |
-| open-data catalog | Reference to the ATD data catalog of open-access data. | | Explore our ***open-data catalog***. |
+| open-access data; <br> open data | Reference to the accessibility of data being offered on AtD. | **Note:** <br> Synonym for "government" and "public data" | Access the Data is a free catalog of ***open-access data***. |
+| open-data catalog | Reference to the AtD data catalog of open-access data. | | Explore our ***open-data catalog***. |
 | open | To describe public data or government data. | | The MVP will consist of a website that hosts a catalog of ***open government data sources***. |
 | public data; <br> public data sources | Short optional description of the type of data offered on the open-data catalog. | **Note:** <br> Synonym for "government data" and "open-access data" | | So we built Access the Data, where you can find lots of ***public data*** all in one place. |
 
@@ -108,12 +108,12 @@ A working document to catalog terms to use and avoid in ATD UX Writing. This wil
 | ------------- | ------------- | ------------- | ------------- |
 | citizen | Reference to users. | community member | The term "citizens" was being used to refer to users. To ensure inclusive language, it is important to avoid assuming that all users are native or naturalized U.S. citizens. |
 | data literacy | Originally, Access the Data was going to have an educational module. This is on hold. In our current iteration, we do not want to imply that Access the Data is a place. | [none: avoid] | Agreed at 08-31-22 meeting that the term should be discontinued because project no longer is focusing on providing data literacy. |
-| education; <br> educational resources | Reference to ATD providing educational information that enhances data literacy. | [none: avoid] | No longer providing education on ATD. |
-| modules | Reference to educational data literacy modules. | [none: avoid] | No longer going to provide modules on ATD. |
-| open source data; <br> open-source data; <br> Open-data sources | Descriptor of the type of data one is accessing via ATD. | open-access data; <br> public data; <br> open data; <br> open government data; <br> open government data sources; <br> public data sources | It was stated by a project team developer, Judson, that the term "open-source" is inaccurate as it pertains to the data, as open-source refers to the source code. But, the project is "open-access." ***The term "open-access data" should be used instead.*** |
-| resource catalog | Reference to the ATD data catalog. | open-access data catalog; <br> open-data catalog | ***Clarification Issue:** the term "resource catalog" is vague.* |
-| tutorial | Reference to tutorials for learning data literacy. | [none: avoid] | No longer providing education on ATD. |
-| workshop | Reference to educational workshops for learning data literacy. | [none: avoid] | No longer providing education on ATD. |
+| education; <br> educational resources | Reference to AtD providing educational information that enhances data literacy. | [none: avoid] | No longer providing education on AtD. |
+| modules | Reference to educational data literacy modules. | [none: avoid] | No longer going to provide modules on AtD. |
+| open source data; <br> open-source data; <br> Open-data sources | Descriptor of the type of data one is accessing via AtD. | open-access data; <br> public data; <br> open data; <br> open government data; <br> open government data sources; <br> public data sources | It was stated by a project team developer, Judson, that the term "open-source" is inaccurate as it pertains to the data, as open-source refers to the source code. But, the project is "open-access." ***The term "open-access data" should be used instead.*** |
+| resource catalog | Reference to the AtD data catalog. | open-access data catalog; <br> open-data catalog | ***Clarification Issue:** the term "resource catalog" is vague.* |
+| tutorial | Reference to tutorials for learning data literacy. | [none: avoid] | No longer providing education on AtD. |
+| workshop | Reference to educational workshops for learning data literacy. | [none: avoid] | No longer providing education on AtD. |
 
 [Back to Top](#)
 
@@ -163,24 +163,24 @@ Version date: 09-20-2022 by Matt Kushin
 ### UX Recruitment Language
 Version date: 09-12-2022 by Matt Kushin
 
-Source: [ATD: Screener Survey Recruitment](https://docs.google.com/document/d/1IXu9rG2X-5Jx01zxp6MuSpZwQzJ09HYMvgdQGA-2hXQ/edit?pli=1&skip_itp2_check=true)
+Source: [AtD: Screener Survey Recruitment](https://docs.google.com/document/d/1IXu9rG2X-5Jx01zxp6MuSpZwQzJ09HYMvgdQGA-2hXQ/edit?pli=1&skip_itp2_check=true)
 
 <br>
 
 | | Noun Phrases  | Notes | Verb Phrases Notes | Notes | Additional Noteworthy Adjectives | Notes |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| **Who ATD is - the People** | Hack for LA  | described as a "brigade of Code for America" |
+| **Who AtD is - the People** | Hack for LA  | described as a "brigade of Code for America" |
 | | brigade of Code for America | What Hack for LA is described as |
-| | volunteer | ATD UX Researchers describing selves as volunteers |
+| | volunteer | AtD UX Researchers describing selves as volunteers |
 | | Access the Data |
 | <br><br><br> |
-| **What the ATD Project is** | resource of information and training | Reference to what ATD is | | | Transparent | describes project |
-| | workflow | How ATD is completing this project | | | open-source | describes project |
-| | project | Descriptor of what ATD is; "this project" |
-| | free resource | ATD is described as a free resource |
+| **What the AtD Project is** | resource of information and training | Reference to what AtD is | | | Transparent | describes project |
+| | workflow | How AtD is completing this project | | | open-source | describes project |
+| | project | Descriptor of what AtD is; "this project" |
+| | free resource | AtD is described as a free resource |
 | | [open-source data](https://github.com/hackforla/access-the-data/wiki/UX-Writing-Guide#glossary-of-terms) <br><br> *(**Accuracy Issue:** <br> It was stated by a project team developer, Judson, that the term "open-source" is inaccurate as it pertains to the data, as open-source refers to the source code. But, the project is "open-access." The term "open-access" should be used instead.)* |
 | <br><br><br> |
-| **What the ATD Team is Doing** | | | developing | Verb to describe the building of ATD |
+| **What the AtD Team is Doing** | | | developing | Verb to describe the building of AtD |
 | <br><br><br> |
 | **References to Users** | community advocates <br><br> *(**Consistency Issue:** <br> Same thing referred to in different ways. <br><br> "advocates" was Matt's word. May be removed for consistency purposes.)* | Reference to target audience |
 | | community activists <br><br> *(**Consistency Issue:** <br> Same thing referred to in different ways.)* | Reference to target audience |
@@ -192,7 +192,7 @@ Source: [ATD: Screener Survey Recruitment](https://docs.google.com/document/d/1I
 | | work | synonym advocacy | advocating | Verb to describe actions users take |
 | | community work | synonym advocacy |
 | <br><br><br> |
-| **How the ATD Project Can Help Users** | data-drive decisions | What we are claiming can be accomplished with the data | access open-source data |
+| **How the AtD Project Can Help Users** | data-drive decisions | What we are claiming can be accomplished with the data | access open-source data |
 | | desired skills <br><br> *(**Accuracy Issue:** <br> No longer going to provide modules. Should we be alluding to educational resources? It seems that we aren't going to provide those anymore.)* | | support | Reference to how data can be used to "support your initiatives" |
 | | literacy <br><br> *(**Accuracy Issue:** <br> No longer going to provide modules. Should we be alluding to educational resources? It seems that we aren't going to provide those anymore.)* |
 | | | | collection | as in, data collection |
@@ -212,23 +212,23 @@ Source: [Access The Data - Hack for LA](https://www.hackforla.org/projects/acces
 
 | | Noun Phrases  | Notes | Verb Phrases Notes | Notes | Additional Noteworthy Adjectives | Notes |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| **Who ATD is - the People** | Access The Data | in page title |
+| **Who AtD is - the People** | Access The Data | in page title |
 | | Access the Data |
 | | Current Project Team |
 | | All-Time Contributors |
 | <br><br><br> |
-| **What the ATD Project is** | project <br><br> *(**Consistency is Good:** <br> Same thing referred to the same thing each time.)* | "The Access the Data project" | accessing | accessing modules and self-teaching content |
+| **What the AtD Project is** | project <br><br> *(**Consistency is Good:** <br> Same thing referred to the same thing each time.)* | "The Access the Data project" | accessing | accessing modules and self-teaching content |
 | | modules <br><br> *(**Accuracy Issue:** <br> No longer going to provide modules.)* | to address data literacy needs | self-teaching |
 | | website <br><br> *(**Consistency is Good:** <br> Same thing referred to the same thing each time.)* | | find |
 | | | | use |
 | <br><br><br> |
-| **What the ATD Team is Doing** | data literacy education <br><br> *(**Accuracy Issue:** <br> Remove term "data literacy" from all text. Agreed at 08-31-22 meeting.)* | | identify where data literacy education is most needed |
+| **What the AtD Team is Doing** | data literacy education <br><br> *(**Accuracy Issue:** <br> Remove term "data literacy" from all text. Agreed at 08-31-22 meeting.)* | | identify where data literacy education is most needed |
 
 [Back to Top](#)
 
 <br><br>
 
-### ATD One Sheet
+### AtD One Sheet
 Version date: 09-13-2022 by Matt Kushin
 
 Source: [Access the Data One Sheet](https://docs.google.com/document/d/17yzHv1Jx5Vf_QAHtgBZ0slU3no9BXneEB8GJscyKlpE/edit)
@@ -237,10 +237,10 @@ Source: [Access the Data One Sheet](https://docs.google.com/document/d/17yzHv1Jx
 
 | | Noun Phrases  | Notes | Verb Phrases Notes | Notes | Additional Noteworthy Adjectives | Notes |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| **Who ATD is - the People** | Access the Data |
+| **Who AtD is - the People** | Access the Data |
 | | Hack for LA | icon noted at bottom |
 | <br><br><br> |
-| **What the ATD Project is** | MVP (minimum viable product) | | centralized | "centralized space" | important | it is important to increase citizens' access... |
+| **What the AtD Project is** | MVP (minimum viable product) | | centralized | "centralized space" | important | it is important to increase citizens' access... |
 | | space | "centralized space" | help |
 | | open government data <br><br> *(**Consistency is Good:** <br> Same thing referred to the same thing each time.)* | | use |
 | | educational resources <br><br> *(**Accuracy Issue:** <br> No longer going to provide modules. Should we be alluding to educational resources? It seems that we aren't going to provide those anymore.)* | | host |
@@ -250,12 +250,12 @@ Source: [Access the Data One Sheet](https://docs.google.com/document/d/17yzHv1Jx
 | | catalog of digital resources <br><br> *(**Clarity Issue:** <br> Term may be seen as vague.)* |
 | | website <br><br> *(**Consistency is Good:** <br> Same thing referred to the same thing each time.)* |
 | <br><br><br> |
-| **What the ATD Team is Doing** | local government data <br><br> *(**Consistency is Good:** <br> Same thing referred to the same thing each time.)* | affording access to and understanding of | identified | | effective |
+| **What the AtD Team is Doing** | local government data <br><br> *(**Consistency is Good:** <br> Same thing referred to the same thing each time.)* | affording access to and understanding of | identified | | effective |
 | | public website / website | | increase | citizens' access | involved |
 | | community | who the public website is for | access | of govt data |
 | | learning | what the public website helps people do | understanding |
 | | open source civic tech community | | envision |
-| | key target personas | what ATD has identified | create |
+| | key target personas | what AtD has identified | create |
 | | persona development | | knowledge transfer |
 | | interviews | | growth |
 | | development team | | pivoted |
@@ -278,7 +278,7 @@ Source: [Access the Data One Sheet](https://docs.google.com/document/d/17yzHv1Jx
 | | | | navigate |
 | | | | understand |
 | <br><br><br> |
-| **How the ATD Project Can Help Users** | government policies | deal with issue of | elevate | | effective | "effective advocates" |
+| **How the AtD Project Can Help Users** | government policies | deal with issue of | elevate | | effective | "effective advocates" |
 | | data | deal with issue of | increase |
 | | data analysis | deal with issue of | encourage |
 | | advocates | be "effective advocates" | find |
@@ -293,7 +293,7 @@ Source: [Access the Data One Sheet](https://docs.google.com/document/d/17yzHv1Jx
 | | knowledge | increase knowledge |
 | | engagement |
 | | open-source code / data |
-| | existing resources | what people can find via ATD |
+| | existing resources | what people can find via AtD |
 
 [Back to Top](#)
 
@@ -308,7 +308,7 @@ Source: [Access the Data GitHub](https://github.com/hackforla/access-the-data)
 
 | | Noun Phrases  | Notes | Verb Phrases Notes | Notes | Additional Noteworthy Adjectives | Notes |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| **Who ATD is - the People** | Access the Data |
+| **Who AtD is - the People** | Access the Data |
 | | Hack for LA |
 | | brigade of Code for America |
 | | H4LA | short hand for Hack for LA |
@@ -316,7 +316,7 @@ Source: [Access the Data GitHub](https://github.com/hackforla/access-the-data)
 | | we |
 | | community | reference to team working on project |
 | <br><br><br> |
-| **What the ATD Project is** | hypothesis | | having |
+| **What the AtD Project is** | hypothesis | | having |
 | | centralized space | | help |
 | | open government data <br><br> *(**Consistency is Good:** <br> Same thing referred to the same thing each time.)* | | hosts |
 | | educational resources <br><br> *(**Accuracy Issue:** <br> No longer going to provide modules. Should we be alluding to educational resources? It seems that we aren't going to provide those anymore.)* |
@@ -331,7 +331,7 @@ Source: [Access the Data GitHub](https://github.com/hackforla/access-the-data)
 | | tool <br><br> *(**Consistency is Good:** <br> Same thing referred to the same thing each time.)* |
 | | project <br><br> *(**Consistency is Good:** <br> Same thing referred to the same thing each time.)* |
 | <br><br><br> |
-| **What the ATD Team is Doing** | local government data | affording access to and understanding of | increase | citizens' access | imperative |
+| **What the AtD Team is Doing** | local government data | affording access to and understanding of | increase | citizens' access | imperative |
 | | MVP | | access | of govt data |
 | | city of Los Angeles | | envision |
 | | Sustainable Development Goals | helping LA achieve these | testing |
@@ -352,12 +352,12 @@ Source: [Access the Data GitHub](https://github.com/hackforla/access-the-data)
 | | local government data | | navigate |
 | | | | understand |
 | <br><br><br> |
-| **How the ATD Project Can Help Users** | government policies | deal with issue of | | | effective | "effective advocates" |
+| **How the AtD Project Can Help Users** | government policies | deal with issue of | | | effective | "effective advocates" |
 | | data | deal with issue of |
 | | data analysis | deal with issue of |
 | | advocates | be "effective advocates" |
 | <br><br><br> |
-| **How the Public Can Participate in Building ATD** | GitHub | reference to tools being used | explore | | inactive |
+| **How the Public Can Participate in Building AtD** | GitHub | reference to tools being used | explore | | inactive |
 | | Slack | reference to tools being used | read |
 | | Figma | reference to tools being used | see |
 | | Google Suite | reference to tools being used | reach out |
@@ -447,20 +447,20 @@ Source: [Access the Data Main Figma](https://www.figma.com/file/nS5IqnutUT2FuPww
 
 | | Noun Phrases  | Notes | Verb Phrases Notes | Notes | Additional Noteworthy Adjectives | Notes |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| **Who ATD is - the People** | Access the Data |
+| **Who AtD is - the People** | Access the Data |
 | | Our team |
 | | Hack for LA |
 | | a team of volunteers |
 | | Hack for LA website |
 | <br><br><br> |
-| **What the ATD Project is** | community | | grounded |
+| **What the AtD Project is** | community | | grounded |
 | | data | | powered |
 | | collaboration |
 | | Los Angeles Department of Neighborhood Empowerment |
 | | Neighborhood Councils |
 | | Los Angeles Mayor's Office |
 | <br><br><br> |
-| **What the ATD Team is Doing** | areas where data literacy education within our communities <br><br> *(**Accuracy Issue:** <br> Remove term "data literacy" from all text. Agreed at 08-31-22 meeting.)* | | aim |
+| **What the AtD Team is Doing** | areas where data literacy education within our communities <br><br> *(**Accuracy Issue:** <br> Remove term "data literacy" from all text. Agreed at 08-31-22 meeting.)* | | aim |
 | | government policies | | identify |
 | | data | | address |
 | | data analysis | | needed |
@@ -477,7 +477,7 @@ Source: [Access the Data Main Figma](https://www.figma.com/file/nS5IqnutUT2FuPww
 | <br><br><br> |
 | **What Users are Doing** | You | As in "You can see the team at..." |
 | <br><br><br> |
-| **How the ATD Project Can Help Users** | change | | bring | | out there |
+| **How the AtD Project Can Help Users** | change | | bring | | out there |
 | | community | | care |
 | | skills | | gain |
 | | public data | | using |
@@ -508,7 +508,7 @@ Source: [Access the Data Main Figma](https://www.figma.com/file/nS5IqnutUT2FuPww
 | | Email |
 | | Subject Message |
 | <br><br><br> |
-| **How the Public Can Participate in Building ATD** | data skills | | itching |
+| **How the Public Can Participate in Building AtD** | data skills | | itching |
 | | data project | | newly developed |
 | | Hack for LA's projects | | join |
 | | network | | Get involved |
@@ -542,7 +542,7 @@ Source: [Access the Data Sitemap](https://docs.google.com/spreadsheets/d/1BV3TJ-
 | | Data Catalog |
 | <br> |
 | | Volunteer |
-| | | Join the ATD Team |
+| | | Join the AtD Team |
 | | | Join the Hack for LA Data Science Community of Practice |
 
 [Back to Top](#)
@@ -567,6 +567,7 @@ For research information related to UX Writing, go to our [Research Wiki](https:
 Tables:
 * Add a space before and after each `|` for cleanliness and legibility. It becomes hard to read the code when every letter and character is clumped together.
 * Press enter twice after the last row before adding text or images to give a line break (which means a row of space) below the table. Otherwise it will be included as part of the table.
+* To copy the code for the table below, go to "Edit" on this Wiki, scroll down, and copy the code.
 
 | First Header  | Second Header |
 | ------------- | ------------- |
