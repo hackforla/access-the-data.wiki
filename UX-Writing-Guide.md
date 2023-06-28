@@ -67,6 +67,8 @@ Version date: 09-07-2022 by Matt Kushin
 | Capitalization | Title case for titles, buttons, headings. | Title Case. Capitalize proper nouns. | Title case. | Sentence case. |
 | Tips | Emphasize action: <br> - "do" <br> - "find" <br><br> Emphasize results: <br> - "impact" <br> - "change" <br><br> Emphasize ease of use: <br> - "easy" <br> - "available" <br><br> Choose the simpler term: <br> - "use" not "utilize" <br> - "curious" not "inquisitive" | | Emphasize collective efforts & impact: <br> - "teamwork" <br> - "with" <br> - "together" <br><br> Put the user in the driver’s seat: <br> - "you can" <br> - "your community" <br> - "learn" <br> - "grow" <br> - "influence" <br> - "change" <br> - "power up" <br> - "help" <br> - "learn" <br> - "goals" <br> - "achieve" <br><br> Emphasize joy of learning: <br> - "build" <br> - "learn" <br> - "discover" <br> - "practice" <br><br> **Note:** <br> Avoid "citizen" – not all who use AtD are native or naturalized U.S. citizens. | |
 
+[Back to Top](#)
+
 <br>
 
 ### **Example Text:**
