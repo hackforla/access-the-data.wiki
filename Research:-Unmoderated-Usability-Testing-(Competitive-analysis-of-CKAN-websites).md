@@ -49,4 +49,3 @@ The goal of the unmoderated usability testing was to identify the user flows of 
 
 
 ---
-This page is a subset of our [Research Overview](https://github.com/hackforla/access-the-data/wiki/ATD-Team-Research-Plans) page
