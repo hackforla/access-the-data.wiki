@@ -67,4 +67,3 @@ Last phase of the synthesis is the persona.
 
 
 ---
-This page is a subset of our [Research Overview](https://github.com/hackforla/access-the-data/wiki/Research) page
