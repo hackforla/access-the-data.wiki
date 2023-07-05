@@ -38,4 +38,3 @@ ON HOLD
 
 ### Action Items Spreadsheet
 ---
-This page is a subset of our [Research Overview](https://github.com/hackforla/access-the-data/wiki/ATD-Team-Research-Plans) page
