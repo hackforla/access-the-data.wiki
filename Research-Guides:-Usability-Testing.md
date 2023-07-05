@@ -2,12 +2,12 @@
 
 Researcher reviewed & documented all guides currently available within the UI/UX Community of Practice (CoP), related to Usability Testing 
 
-**Usability Testing - GUIDES**
+### Usability Testing - GUIDES
 * [A Beginner's Guide to Usability Testing](https://maze.co/guides/usability-testing/)
 * [Usability Testing 101](https://www.nngroup.com/articles/usability-testing-101/)
 * [Usability testing: your 101 introduction](https://www.hotjar.com/usability-testing/)
 
 
-**Usability Testing Guides at the UI/UX Community of Practice (CoP)**
+### Usability Testing Guides at the UI/UX Community of Practice (CoP)
 * Kanban project board for all guides at the UI/UX Community of Practice (CoP): [UI/UX Templates and Guides](https://github.com/hackforla/UI-UX/projects/1)
     
