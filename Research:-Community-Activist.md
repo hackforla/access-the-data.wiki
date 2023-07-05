@@ -58,4 +58,3 @@ Interview script: https://docs.google.com/document/d/19T9jE_Fd4nkppnUUchV29mqOjJ
 
 ### Action Items Spreadsheet
 ---
-This page is a subset of our [Research Overview](https://github.com/hackforla/access-the-data/wiki/ATD-Team-Research-Plans) page
