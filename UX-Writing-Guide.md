@@ -38,7 +38,7 @@ Version date: 09-29-2022 by Matt Kushin
 The AtD brand writing tone has been described as:
 * trustworthy and simple language
 * Talking to - you
-* 3rd grade / children’s book-short sentences, conversational
+* 3rd grade/children’s book-short sentences, conversational
 
 [Back to Top](#)
 
@@ -62,7 +62,7 @@ Version date: 09-07-2022 by Matt Kushin
 | Vocabulary | Plain, non-expert descriptions that emphasize action, results, and ease of use. | Professional, objective, serious. A community hub (catalog of open-access data), not a data broker (filter). Refer to AtD and Hack for LA in third person. | Possibilities and empowerment for all skill & knowledge levels. The joy of learning. Collective efforts & impact. The user drives the experience. | Inclusive, language that is encouraging and supportive. Community, not bureaucracy. Refer to AtD and Hack for LA in first person, not third person. Don’t assume English proficiency. |
 | Verbosity | Less is more. Avoid adjectives & adverbs. | Enough words to have accurate information. | {not specific} | Conversational. |
 | Grammar | Simple sentences or phrases. Verb-object, imperative clause ("Find data;" "Get Help"). | Past tense when discussing history & accomplishments. Present or future tense when discussing identity, ongoing or future projects and possibilities. <br><br> Complex and compound sentences okay. Active or passive voice is okay. Complete sentences or phrases okay. | Present and future tense. Affirmative sentences or phrases. Active voice when discussing the user. | Complete sentences. |
-| Punctuation | Use periods, commas. Avoid question marks. Avoid terminal punctuation for instructions. <br><br> Use colons for "Note" items. | Use periods, commas. Avoid question marks. Avoid terminal punctuation for instructions. | Question marks, commas, periods, parentheses. Dashes instead of colons. | Question marks, commas, parentheses. Dashes instead of colons. |
+| Punctuation | Use periods, commas. Avoid question marks. Avoid terminal punctuation for instructions. <br><br> Use colons for "Note" items and note-like items. | Use periods, commas. Avoid question marks. Avoid terminal punctuation for instructions. | Question marks, commas, periods, parentheses. Dashes instead of colons. | Question marks, commas, parentheses. Dashes instead of colons. |
 | Capitalization | Title case for titles, buttons, headings. | Title Case. Capitalize proper nouns. | Title case. | Sentence case. |
 | Tips | Emphasize action: <br> - "do" <br> - "find" <br><br> Emphasize results: <br> - "impact" <br> - "change" <br><br> Emphasize ease of use: <br> - "easy" <br> - "available" <br><br> Choose the simpler term: <br> - "use" not "utilize" <br> - "curious" not "inquisitive" | | Emphasize collective efforts & impact: <br> - "teamwork" <br> - "with" <br> - "together" <br><br> Put the user in the driver’s seat: <br> - "you can" <br> - "your community" <br> - "learn" <br> - "grow" <br> - "influence" <br> - "change" <br> - "power up" <br> - "help" <br> - "learn" <br> - "goals" <br> - "achieve" <br><br> Emphasize joy of learning: <br> - "build" <br> - "learn" <br> - "discover" <br> - "practice" <br><br> **Note:** <br> Avoid "citizen" – not all who use AtD are native or naturalized U.S. citizens. | |
 
@@ -579,7 +579,7 @@ Tables:
 
 <br><br>
 
-Line Breaks
+Line Breaks:
 * These add a "for sure" row of space. Pressing enter however many times may not add the space you want.
 * They are helpful in maintaining cleanliness, organization, and legibility.
 * Leave space before and after each `<br>` for organization and legibility.
@@ -588,17 +588,12 @@ Line Breaks
 
 <br><br>
 
-Paragraphs
+Paragraphs:
 * Press `enter` twice at the end of each paragraph to add space and start a new line of text. If you only press `enter` once, it continues as part of the previous paragraph with no space in-between.
 
 <br><br>
 
-Date Format in Wiki
-* MM-DD-YYYY
-
-<br><br>
-
-Images
+Images:
 * Only upload images in SVG format. Any other format will not be high enough quality, and will also not be big enough.
 
 <br><br>
@@ -613,3 +608,15 @@ For additional resources on how to use Markdown:
 <br>
 
 [Back to Top](#)
+
+<br><br>
+
+## Formats in this Wiki
+
+Date Format:
+* MM-DD-YYYY
+
+<br><br>
+
+Slash Format (also applies for all AtD writing):
+* Use _/_ with no spaces before and after the slashes
