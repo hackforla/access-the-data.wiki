@@ -3,6 +3,8 @@ Please write UI text content for AtD according to the rules outlined below.
 
 The sections in this Wiki have a specific order from top to bottom. Each section serves as a foundation of knowledge for the next section. This way, you can easily learn about how we write, and easily go to any section as a resource when needed.
 
+Please update "Version Date: MM-DD-YYYY by -Name-" if there's a new update. All changes can be seen through "Page history" if needed.
+
 To jump to a specific section, click on one of the links below. There is a "Back to Top" button after each complete section to make your life easier.
 
 <br><br>
@@ -29,17 +31,14 @@ To jump to a specific section, click on one of the links below. There is a "Back
 <br><br>
 
 ## Brand Voice Tone
+Version date: 09-29-2022 by Matt Kushin
+
+<br>
+
 The AtD brand writing tone has been described as:
 * trustworthy and simple language
 * Talking to - you
 * 3rd grade / children’s book-short sentences, conversational
-
-<br>
- 
-* Funny (Example: Medium. Guides for laymen. Conversational tone; straightforward story-telling. Not funny but not too serious; super inviting to beginners; but still professional)
-* Casual
-* Respectful
-* Enthusiastic
 
 [Back to Top](#)
 
@@ -594,6 +593,11 @@ Paragraphs
 
 <br><br>
 
+Date Format in Wiki
+* MM-DD-YYYY
+
+<br><br>
+
 Images
 * Only upload images in SVG format. Any other format will not be high enough quality, and will also not be big enough.
 
@@ -605,5 +609,7 @@ For additional resources on how to use Markdown:
 * [Markdown Cheatsheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet) (similar to the one below)
 * [Markdown Here Cheatsheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Here-Cheatsheet) (similar to the one above)
 * [Some Random Resource](https://gist.github.com/nikhilnayyar002/7a35e653d3d590e317c829243e73b110)
+
+<br>
 
 [Back to Top](#)
