@@ -22,11 +22,6 @@ https://www.aparnagopal.com/ <br>
 [<img src="https://user-images.githubusercontent.com/107153148/175784128-d61b2e10-e2b6-496a-8cfc-0fe0903dad61.png" width=30px>](https://hackforla.slack.com/team/U033H9HT0P2) 
 [<img src="https://github.com/hackforla/access-the-data/assets/98370780/c4843f76-3532-40ff-8467-ae4eebfd7e8c" width=30px>](https://www.linkedin.com/in/deepa-mohan-140257139/)
 
-### Leslie Luk (she/her), UX Writer<br>
-[<img src="https://user-images.githubusercontent.com/107153148/175784204-a8670631-aa79-4465-8a69-56e6862ab565.png" width=30px>](https://github.com/lesUXW) 
-[<img src="https://user-images.githubusercontent.com/107153148/175784128-d61b2e10-e2b6-496a-8cfc-0fe0903dad61.png" width=30px>](https://hackforla.slack.com/team/U04960088CV) 
-[<img src="https://github.com/hackforla/access-the-data/assets/98370780/c4843f76-3532-40ff-8467-ae4eebfd7e8c" width=30px>](https://www.linkedin.com/in/leslie-luk-ux/)
-
 ### Judson Lester (he/him), Developer
 [<img src="https://user-images.githubusercontent.com/107153148/175784204-a8670631-aa79-4465-8a69-56e6862ab565.png" width=30px>](https://github.com/nyarly) 
 [<img src="https://user-images.githubusercontent.com/107153148/175784128-d61b2e10-e2b6-496a-8cfc-0fe0903dad61.png" width=30px>](https://hackforla.slack.com/team/U9NFW84QK) 
@@ -61,6 +56,7 @@ Katelyn Nguyen, UX Designer <br>
 Kaylena Nguyen, Design Lead <br>
 Kevin Chu, Design Lead <br>
 Kimberly Tellez, UX Researcher <br>
+Leslie Luk, UX Writer <br>
 Louis Chan, UX Researcher <br>
 Malak Hmimy, Data Architect <br>
 Mano Sakayan, UX Researcher <br>
