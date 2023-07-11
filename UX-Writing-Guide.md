@@ -553,9 +553,43 @@ Source: [Access the Data Sitemap](https://docs.google.com/spreadsheets/d/1BV3TJ-
 
 <br><br>
 
-## Website Copy?
+## Website Copy
 
-asdf
+Version date: 10-10-2022 by Matt Kushin
+
+Source: [Website Copy - Draft - Oct 2022](https://docs.google.com/document/d/1E2uneJMj5Xtrw1icHTy-f_wV4bozPx-OaF8hDqgJ7Ic/edit)
+
+<br>
+
+| Left Column  | Right Column |
+| ------------- | ------------- |
+| Previous version copy from "Hi Fi Wireframes (Desktop)," <br> under the section “Revised 5/25/22: Updated Copy read for new prototype” | New copy written by Matt Kushin |
+
+<br>
+
+### Page: Landing (Home page)
+
+| Old  | New (proposed) |
+| ------------- | ------------- |
+| ![Left Column 1](https://github.com/hackforla/access-the-data/assets/117793784/684a6a2e-2c6f-480a-800b-21ed22aa9c65) | <br> **Access the** LA County Government **Data** all in one place <br><br> Find data. Improve your community. <br><br><br> *The concept here is that the text that refers to the product name **Access the Data** is bold or a different color than the rest of the text. <br><br> Then, if this product is adopted by another municipality the phrase "LA County Government" would be exchanged for the name of that municipality. <br><br> Example: "City of Boston"* <br><br> |
+| ![Left Column 2](https://github.com/hackforla/access-the-data/assets/117793784/05fae261-430c-4c5e-85a5-c795940c57de) <br><br> **Goal:** Allow return users to get to the database. <br><br> **Target User(s):** Return users - Data Experts and Community Activists. <br><br> **Purpose:** Get them to use ATD searchable database. <br><br> **Emotions:** Motivated to find data. Hopeful. <br><br> **Actions:** Needs to click button to get to catalog so can start searching. <br><br> **Style & Tone:** Simple. <br><br> **Success Criteria:** User arrives at database search page. <br><br> **Character Limit:** <br> *Header:* 21 characters <br> *Body text:* 93 characters <br><br> | **Start Your Search** <br><br> Search our open-access data catalog to find LA County government data. <br><br><br> Button Text: **Get Started** <br> Button Action: Button takes them to data catalog. |
+| ![Left Column 3](https://github.com/hackforla/access-the-data/assets/117793784/a01beeb6-99d9-4ed4-a4e5-efefb6d58864) <br><br> **Goal:** Inform about volunteering. <br><br> **Target User(s):** Volunteers. <br><br> **Purpose:** Get them to look into volunteering. <br><br> **Emotions:** Nervous (trepidation) about getting involved, but excited about possibilities. <br><br> **Actions:** Needs to click button to learn about volunteering (goes to volunteer page) opportunities. <br><br> **Style & Tone:** Empowering. Simple (clear). <br><br> **Success Criteria:** Increase in volunteer sign-ups. <br><br> **Character Limit:** <br> *Header:* 21 characters <br> *Body text:* 93 characters <br><br> | **Get Involved** <br><br> Join a Hack for LA project to build your network and your skills while helping your community. <br><br><br> Button text: **Volunteer** <br> Button Action: Button takes them to the volunteer page. |
+| ![Left Column 4](https://github.com/hackforla/access-the-data/assets/117793784/d9577368-4263-4555-9eef-aeeb56545b66) <br><br> **Goal:** Get to join HfLA Data Science Community of Practice (CoP). <br><br> **Target User(s):** Volunteers. <br><br> **Purpose:** Get them to join HfLA Data Science Community of Practice (CoP). <br><br> **Emotions:** Curious about data science as a tool to improve communities. Confident that this could be a good fit for them. <br><br> **Actions:** Needs to click button to learn about community of practice. <br><br> **Style & Tone:** Empowering. Simple (clear). <br><br> **Success Criteria:** Increase in volunteer sign-ups. <br><br> **Character Limit:** <br> *Header:* 21 characters <br> *Body text:* 93 characters <br><br> | **Explore Data Science** <br><br> Explore data science resources by joining our Hack for LA Community of Practice. <br><br><br> Button Text: **Join** <br> Button Action: Button takes them to page “Join the Hack for LA Data Science Community of Practice” <br><br><br> *If we want this to point to the Community of Practice. <br><br> If we'd rather have it point elsewhere, options are: <br><br> 1. Contact Us* |
+| ![Left Column 5](https://github.com/hackforla/access-the-data/assets/117793784/919a741c-d957-40da-afcf-1cebe4a64b2d) | <br> **About Us** <br><br> Want to better your Los Angeles community in today’s data-driven world? You need access to local government data – the kind of data used to craft policies and set budgets. <br><br> Access the Data is an open-access data catalog that community activists can rely on to find government data sources. We believe that access and transparency to public data are vital to participating in our democracy. <br><br> |
+
+<br><br>
+
+### Page: About
+
+| Old  | New (proposed) |
+| ------------- | ------------- |
+| ![Left Column 6](https://github.com/hackforla/access-the-data/assets/117793784/c38ea400-76ae-4768-834e-d3439f0a2a0b) <br><br> **Brand Principle:** Empowering. | <br> **Why We Built Access the Data** <br> <br> LA County government organizations rely on data and data analysis to craft policies. Much of this data is made public. That means community members could access it, analyze it, and use it to advocate for their communities. <br><br> The problem is that LA County government data can be hard to find. <br><br> We’re on a mission to change that. <br><br> We’re building Access the Data – a one-stop search tool where community members can find available LA county government data. <br><br> Our goal is to empower more community members to engage in data-driven community advocacy. <br><br> |
+| ![Left Column 7](https://github.com/hackforla/access-the-data/assets/117793784/0ce37c0b-80d7-487c-829f-22ff6dd94064) <br><br> **Brand Principle:** Simple, Trustworthy. | <br> **How it Works** <br><br> Step 1 – The LA County government makes government data public by publishing it on one of many government websites <br><br> Step 2 –  We make that data easy to find through our one-stop search tool <br><br> Step 3 – Community members search Access <br><br><br> *This edit requires new graphics made, replacing the existing graphics. We would need a total of 3; one for each step.* <br><br> |
+| ![Left Column 8](https://github.com/hackforla/access-the-data/assets/117793784/539bdb0a-6932-4156-b8e0-2b4795cb3678) <br><br> **Brand Principle:** Trustworthy. | <br> *For now: Delete* <br><br><br> *Long-term possibility, once the CKAN website is built: <br><br> This section could be turned into a brief elaboration on easier to more difficult ways in which the data can be used. <br><br> Maps <br> Data for data experts to download & analyze* <br><br> |
+| ![Left Column 9](https://github.com/hackforla/access-the-data/assets/117793784/de4e5e05-085f-48c5-a4ca-9697dbce81a5) <br><br> **Brand Principle:** Friendly. | *No change to text. <br> Remove underline on header and body text.* |
+| ![Left Column 10](https://github.com/hackforla/access-the-data/assets/117793784/0c2fd82b-8b65-4605-aee4-7f3376309584) <br><br> **Brand Principle:** Friendly. | *Remove exclamation point. <br> Remove underline on the button text.* |
+
+[Back to Top](#)
 
 <br><br>
 
