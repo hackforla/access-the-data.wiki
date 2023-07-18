@@ -80,6 +80,7 @@ If an issue requires that another issue be complete before work can start, those
 
 For a more in-depth information check out the (draft) [Hack for LA Kanban guide](https://docs.google.com/document/d/11Fe7mNdmPBP5bD_yLJ1C0_I1TmoK47AuHHrdhdDyWCs/edit#heading=h.ixgh0sbwabmt).
 
+[Back to Top](#)
 
 
 
@@ -118,6 +119,7 @@ Once you have given your issue a descriptive title and filled in the information
 
 Don’t worry about milestones right now, we are not using them for the project MVP as we are still in an exploratory space.
 
+[Back to Top](#)
 
 
 <br><br>
@@ -134,6 +136,7 @@ If the issue is complete, leave a comment and CLOSE AS COMPLETED.
 
 If the issue is no longer needed, leave a comment why and CLOSE AS NOT PLANNED.
 
+[Back to Top](#)
 
 
 <br><br>
@@ -171,6 +174,7 @@ _If you are CREATING an issue:<br>_
    1. Scroll up and click “Propose changes
    1. Make a note about changes that were made and click “Commit changes”
 
+[Back to Top](#)
 
 <br><br>
 ### 1.2 Project Planning
@@ -200,6 +204,7 @@ This little bullet point list is our roadmap, and it outlines our plans for the 
 1. Replace the old one sheet for the new one on the [Hack for LA product one master list](https://github.com/hackforla/product-management/tree/master/project-one-sheets)
 1. Update the [AtD project page](https://www.hackforla.org/projects/access-the-data) by creating a [ticket for VRMS](https://www.vrms.io/login)
 
+[Back to Top](#)
 
 
 
@@ -234,6 +239,7 @@ At the meeting, you want to
 
 After the meeting be sure to save and follow-up on any notes and action items.
 
+[Back to Top](#)
 
 
 <br><br>
@@ -242,6 +248,7 @@ Out in the world, you have probably heard of the term “sprints” in regards t
 
 Every Wednesday when we meet, we look at the current issues, discuss where we are on the project, and determine what needs to happen next.
 
+[Back to Top](#)
 
 
 
@@ -266,6 +273,7 @@ One sheets (every six months)
    * Scroll to the bottom and either edit a meeting or “Create new event”
 _If you are having issues logging in, check out the [VRMS guide on editing meeting times](https://docs.google.com/presentation/d/1bv9QH-d5qKtFCaecgCvsv608IoeLIpHfW7cEEqijHyE/preview?slide=id.g20628192ba7_0_93)._
 
+[Back to Top](#)
 
 <br><br>
 ### 1.3 Managing Meetings
@@ -315,6 +323,7 @@ Recurring meetings are a bit more involved, so I will list out steps for this:
    1. Then add invitees and send
 1. Update the cadence information as described [above](#meeting-times)
 
+[Back to Top](#)
 
 
 <br><br>
@@ -325,6 +334,7 @@ Please look to these as templates if you need to start another agenda issue.  A 
 
 Some good hygiene tips for creating agenda issues is to add an “agenda” label and to add a link at the top of the issue to the most recent agenda.
 
+[Back to Top](#)
 
 
 <br><br>
@@ -338,6 +348,7 @@ Here are some tips:
 - Make sure one topic isn't dwelled on for too long, everyone has issues they are working on.  If a topic seems important enough to spend significant time on, suggest to the team that a separate meeting be scheduled to address it.
 - TRY TO KEEP TO 50 MINUTES OR LESS.  A lot of meetings get put back-to-back and people appreciate it when they can breathe a little between.
 
+[Back to Top](#)
 
 
 
@@ -368,6 +379,7 @@ To help move this process along more swiftly here are some issue templates for o
  | [Offboard Developer](https://github.com/hackforla/access-the-data/issues/new?assignees=&labels=feature%3A+administrative%2C+role%3A+project+management%2C+size%3A+1+pt&template=offboard-developer.md&title=Offboard+%5BDeveloper+name%5D)
  | [Offboard UX/UI](https://github.com/hackforla/access-the-data/issues/new?assignees=&labels=feature%3A+administrative%2C+role%3A+project+management%2C+size%3A+1+pt&template=offboard-ux-ui.md&title=Offboard+%5BUX%2FUI+name%5D)
 
+[Back to Top](#)
 
 
 <br><br>
@@ -433,6 +445,7 @@ If it's a good match, start up an onboarding issue and give them a tour of the p
 
 If you have gotten to this far in the process and are feeling confident about your new recruit, got back to the open positions board and move your recruitment card from the role column to the 'filled' column.
 
+[Back to Top](#)
 
 <br><br><br>
 ## 2. TEAM LAYOUT
@@ -464,7 +477,7 @@ Meetings:
 Design:
 * Figma
 
-
+[Back to Top](#)
 
 
 <br><br><br>
@@ -477,3 +490,5 @@ Design:
 * [How to update Issue templates](https://docs.github.com/en/communities/using-templates-to-encourage-useful-issues-and-pull-requests/configuring-issue-templates-for-your-repository)
 * EXAMPLE TEMPLATE: [Research Roadmap](https://docs.google.com/document/d/1ywAYj0NMXQy53kVuEOmtVUdvGy51HqT67xak0EJrFXE)
 * [Product Roadmap guide](https://docs.google.com/document/d/1sZHHfqXoui4zsMQ2l_O3TRIJcXQnyOO-bF-KY9jl4qM)
+
+[Back to Top](#)
