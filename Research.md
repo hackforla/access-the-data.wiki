@@ -5,14 +5,14 @@
 
 Hello and welcome to Access the Data’s UX Research Wiki! We really believe in the power of data and its ability to assist communities working towards equity. Huzzah for activism!
 
-This wiki document is a resource for UX Researchers in Access the Data. Please note that all projects are different, so how each project is approached will be different. If you are new to UX Research, please know that the way we conduct research for this project will be different from how you approach other kinds of research projects.
+This wiki document is a resource for UX Researchers in Access the Data. Please note that all projects are different, so how each project is approached will be different.
 
 That being said, here's what is in this research wiki:
 - Research By
-   - Year 
-   - Type 
-- UX Research Guides 
-- UX Research Consent Form Template
+   - [Year](https://github.com/hackforla/access-the-data/wiki/Research#year) 
+   - [Type](https://github.com/hackforla/access-the-data/wiki/Research#type)
+- [UX Research Guides](https://github.com/hackforla/access-the-data/wiki/Research#ux-research-guides) 
+- [UX Research Consent Form Template](https://github.com/hackforla/access-the-data/wiki/Research#ux-research-consent-form-templates)
      
 
 ***
