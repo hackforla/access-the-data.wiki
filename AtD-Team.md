@@ -5,11 +5,6 @@
 [<img src="https://user-images.githubusercontent.com/107153148/175784128-d61b2e10-e2b6-496a-8cfc-0fe0903dad61.png" width=30px>](https://hackforla.slack.com/team/U02UZ5BK8UB) 
 [<img src="https://github.com/hackforla/access-the-data/assets/98370780/c4843f76-3532-40ff-8467-ae4eebfd7e8c" width=30px>](https://www.linkedin.com/in/mxajprice/)
 
-### Jason Yung (he/him), Project Manager <br>
-[<img src="https://user-images.githubusercontent.com/107153148/175784204-a8670631-aa79-4465-8a69-56e6862ab565.png" width=30px>](https://github.com/merlinsmagic) 
-[<img src="https://user-images.githubusercontent.com/107153148/175784128-d61b2e10-e2b6-496a-8cfc-0fe0903dad61.png" width=30px>](https://hackforla.slack.com/team/U059W9P96C8) 
-[<img src="https://github.com/hackforla/access-the-data/assets/98370780/c4843f76-3532-40ff-8467-ae4eebfd7e8c" width=30px>](https://www.linkedin.com/in/jason-yung-io/)
-
 ### Aparna Gopal (she/her), UX Research<br>
 https://www.aparnagopal.com/ <br>
 [<img src="https://user-images.githubusercontent.com/107153148/175784204-a8670631-aa79-4465-8a69-56e6862ab565.png" width=30px>](https://github.com/Aparna1Gopal) 
@@ -44,6 +39,7 @@ Eevin Jennings, UX Writer <br>
 Hannah Sangra, UX Researcher <br>
 Henry Wang, UX Designer <br>
 Jaisah Jaylo, UX Designer <br>
+Jason Yung, Project Manager <br>
 Jeremy DeCarvalho, Data Architect <br>
 Joanna Pham, UX Designer <br>
 Joyce Yang, UX Researcher <br>
