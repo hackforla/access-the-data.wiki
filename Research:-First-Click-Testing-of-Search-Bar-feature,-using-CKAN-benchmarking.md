@@ -1,0 +1,1 @@
+# First Click Testing of Search Bar feature, using CKAN benchmarking
