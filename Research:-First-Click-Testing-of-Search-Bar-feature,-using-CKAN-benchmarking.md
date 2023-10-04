@@ -22,7 +22,7 @@ Definitions
 
 
 ## All Issues
-- Label: 
+- Label: [Research: Benchmarking](https://github.com/hackforla/access-the-data/issues?q=benchmarking)
 - [First Click Testing of Search Bar feature, using CKAN benchmarking](https://github.com/hackforla/access-the-data/issues/282)
 - Impact of this UXR Project
 
