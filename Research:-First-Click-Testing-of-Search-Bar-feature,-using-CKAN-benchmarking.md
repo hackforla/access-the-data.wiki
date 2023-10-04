@@ -4,7 +4,9 @@
 July - September 2023
 
 ## Summary of Research
+- The Information Architecture (IA) of the 'Search Bar feature' has been built based on CKAN benchmarking & the team's collaborative prioritisation workshops
 
+- The Search Bar features currently prioritised are documented in this [Wiki](https://github.com/hackforla/access-the-data/wiki/Research:-Prioritization-Workshop:-Information-Architecture-(IA)-of-Search-Bar-feature,-using-CKAN-benchmarking)
 
 ### Question
 
