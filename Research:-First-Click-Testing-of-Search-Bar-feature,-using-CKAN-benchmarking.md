@@ -1,7 +1,7 @@
 # First Click Testing of Search Bar feature, using CKAN benchmarking
 
 ## Research Date 
-
+July - September 2023
 
 ## Summary of Research
 
@@ -20,7 +20,11 @@ Definitions
 ## Current Status
 
 
+
 ## All Issues
+- Label: 
+- [First Click Testing of Search Bar feature, using CKAN benchmarking](https://github.com/hackforla/access-the-data/issues/282)
+- Impact of this UXR Project
 
 
 ## Outstanding task items
@@ -28,7 +32,7 @@ Definitions
 ## Assets
 
 ### Google Drive Folders
-
+[First Click Testing IA of Search Bar feature, using CKAN benchmarking](https://drive.google.com/drive/folders/1GQBU9DZz_h4cb8GndLoaj8gMGxN9t2rZ?usp=share_link)
 
 ### Research Plan  
 
@@ -52,3 +56,4 @@ Definitions
 
 ---
 ### Related Wiki Pages
+[Research: Prioritization Workshop: Information Architecture (IA) of Search Bar feature, using CKAN benchmarking](https://github.com/hackforla/access-the-data/wiki/Research:-Prioritization-Workshop:-Information-Architecture-(IA)-of-Search-Bar-feature,-using-CKAN-benchmarking)
