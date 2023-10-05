@@ -9,4 +9,4 @@ _Find out how to contribute [here](https://github.com/hackforla/access-the-data/
 We are a team of researchers, designers, software engineers, and project managers volunteering at Hack for LA.  As volunteers of Hack for LA, we have committed ourselves to improving our community and ourselves through product exploration and teamwork.  Find us on the [Our Team](https://github.com/hackforla/access-the-data/wiki/AtD-Team) page!
 
 ## Read about our project
-Read our [Project One Sheet](https://docs.google.com/document/d/17yzHv1Jx5Vf_QAHtgBZ0slU3no9BXneEB8GJscyKlpE/edit) to understand more about our mission and goals. 
+Read our [Project One Sheet](https://drive.google.com/file/d/1TaAzhq6AeSacbjfIE5yUE-k6E1mFYOQj/view?usp=sharing) to understand more about our mission and goals. 
