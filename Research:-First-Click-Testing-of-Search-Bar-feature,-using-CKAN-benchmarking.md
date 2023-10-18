@@ -9,6 +9,8 @@ July - September 2023
 - The Search Bar features currently prioritised are documented in this [Wiki](https://github.com/hackforla/access-the-data/wiki/Research:-Prioritization-Workshop:-Information-Architecture-(IA)-of-Search-Bar-feature,-using-CKAN-benchmarking)
 
 ### Question
+- What are the most efficient task flows based on CKAN benchmarking?  
+- Do the task flows vary for a data expert versus data novice? What are the similarities and/or differences?
 
 ### Purpose
 
