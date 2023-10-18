@@ -19,16 +19,17 @@ This first click testing aims to identify if there are any gaps in the informati
 
 Reference - [User Interviews](https://www.userinterviews.com/ux-research-field-guide-chapter/first-click-testing) 
 "_Why is the first click important?_
-The first click dictates overall session success. Getting the first click right is a critical milestone in designing a user-friendly site. 
-‍
-In 2006, Bob Bailey and Cari Wolfson conducted [one of the most influential usability studies](http://webusability.com/firstclick-usability-testing/) out there. Their findings are still relevant today, and will probably stay relevant for years to come. Their study revealed that when users had trouble executing the very first thing they wanted to do on a website, “they frequently had problems finding the overall correct answer for the entire task scenario.”
-‍
-Meaning when the first click fails, the rest of the session tends to tank as well. More specifically, when the first click is incorrect, the chance of eventually getting the overall scenario correct is about 50/50. Participants are about twice as likely to succeed in the overall mission when they select the correct response on their first click.
-‍
-This finding has been validated in a variety of other studies as well:
-When people get their first click right on a website, they’re [2–3 times more likely](https://www.optimalworkshop.com/learn/101s/first-click-testing/#writeTasks) to find what they’re looking for than if their first click was incorrect.
-Participants who click down the right path on the first click [will complete their task successfully 87% of the time](https://www.usability.gov/how-to-and-tools/methods/first-click-testing.html), whereas participants who click down the wrong path tend to only complete their task 46% of the time. 
-If the first click is correct, the chances of getting the whole scenario correct is 70%—but if the first click is incorrect, [those chances drop to 24%](https://blog.optimalworkshop.com/does-the-first-click-really-matter-treejack-says-yes/)".
+
+> The first click dictates overall session success. Getting the first click right is a critical milestone in designing a user-friendly site. 
+> ‍
+> In 2006, Bob Bailey and Cari Wolfson conducted [one of the most influential usability studies](http://webusability.com/firstclick-usability-testing/) out there. Their findings are still relevant today, and will probably stay relevant for years to come. Their study revealed that when users had trouble executing the very first thing they wanted to do on a website, “they frequently had problems finding the overall correct answer for the entire task scenario.”
+> ‍
+> Meaning when the first click fails, the rest of the session tends to tank as well. More specifically, when the first click is incorrect, the chance of eventually getting the overall scenario correct is about 50/50. Participants are about twice as likely to succeed in the overall mission when they select the correct response on their first click.
+> ‍
+> This finding has been validated in a variety of other studies as well:
+> - When people get their first click right on a website, they’re [2–3 times more likely](https://www.optimalworkshop.com/learn/101s/first-click-testing/#writeTasks) to find what they’re looking for than if their first click was incorrect.
+> - Participants who click down the right path on the first click [will complete their task successfully 87% of the time](https://www.usability.gov/how-to-and-tools/methods/first-click-testing.html), whereas participants who click down the wrong path tend to only complete their task 46% of the time. 
+> - If the first click is correct, the chances of getting the whole scenario correct is 70%—but if the first click is incorrect, [those chances drop to 24%](https://blog.optimalworkshop.com/does-the-first-click-really-matter-treejack-says-yes/)".
 
 
 Hence, based on the limitations & also available resources within the free plans of the usability testing tools, the first click testing was tweaked accordingly. Lesser research participants were recruited, but the first click- tests were overlapped with other open-ended & close-ended survey questions as part of the test - to triangulate the data.
