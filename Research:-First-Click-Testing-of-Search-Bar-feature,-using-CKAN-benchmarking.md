@@ -17,10 +17,9 @@ This first click testing aims to identify if there are any gaps in the informati
 
 ### Methods
 
-Reference - [User Interviews](https://www.userinterviews.com/ux-research-field-guide-chapter/first-click-testing) 
-"_Why is the first click important?_
+_Why is the first click important?_ Reference - [User Interviews](https://www.userinterviews.com/ux-research-field-guide-chapter/first-click-testing) 
 
-> The first click dictates overall session success. Getting the first click right is a critical milestone in designing a user-friendly site. 
+> "The first click dictates overall session success. Getting the first click right is a critical milestone in designing a user-friendly site. 
 > ‍
 > In 2006, Bob Bailey and Cari Wolfson conducted [one of the most influential usability studies](http://webusability.com/firstclick-usability-testing/) out there. Their findings are still relevant today, and will probably stay relevant for years to come. Their study revealed that when users had trouble executing the very first thing they wanted to do on a website, “they frequently had problems finding the overall correct answer for the entire task scenario.”
 > ‍
@@ -44,8 +43,12 @@ Hence, based on the limitations & also available resources within the free plans
 - Label: [Research: Benchmarking](https://github.com/hackforla/access-the-data/issues?q=benchmarking)
 - [First Click Testing of Search Bar feature, using CKAN benchmarking](https://github.com/hackforla/access-the-data/issues/282)
 - Impact of this UXR Project: 
-
-
+  - Provides support to the development team's current requirements as they build & deploy the landing and navigation pages of Access the Data
+  - Promotion and advertisement of Access the Data's tools & services. Identifying and working with future partners/users within the communities of practice (example: data science). Better understanding needs of these users. 
+  - Value generation by increasing user sign-ups & attrition of Access the Data's tools & services 
+  - Provides a framework for future testing of other individual features as they are added & developed within Access the Data
+  - Guides & benchmarks for future products & features that need to be shipped
+  
 ## Outstanding task items
 
 ## Assets
