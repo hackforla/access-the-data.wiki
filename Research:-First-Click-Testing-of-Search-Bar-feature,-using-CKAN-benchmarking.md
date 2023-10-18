@@ -16,21 +16,22 @@ July - September 2023
 This first click testing aims to identify if there are any gaps in the information architecture of the currently benchmarked CKAN website. The Search Bar feature has been benchmarked based on the prevalent best practices & standards used across other CKAN websites. This first click test aims to identify if the task flow & user flow identified leads to successful navigation and task completion . This will determine whether additional tweaks/iterations need to be made for Access the Data’s MVP -  in order to deliver an efficient navigation & task completion experience.
 
 ### Methods
-Based on the limitations & also available resources within the free plans of the usability testing tools, the testing was tweaked accordingly. Lesser research participants were recruited, but the first click- tests were overlapped with other open-ended & close-ended survey questions as part of the test - to triangulate the data.
 
-Challenge: Various testing tools with the free plans were explored. All had some constraint or the other with the free version (as per current budget). Weighing all the pros & cons and based on the requirements of this project, Optimal Workshop was selected as it provided the most features as required to conduct this test. With the free plan of Optimal Workshop & existing constraints it was most conducive to conduct first click tests (as this provided more options) as opposed to tree tests.
+Reference - [User Interviews](https://www.userinterviews.com/ux-research-field-guide-chapter/first-click-testing) 
+_"Why is the first click testing important? _
+_The first click dictates overall session success. Getting the first click right is a critical milestone in designing a user-friendly site. _
+_‍_
+_In 2006, Bob Bailey and Cari Wolfson conducted [one of the most influential usability studies](http://webusability.com/firstclick-usability-testing/) out there. Their findings are still relevant today, and will probably stay relevant for years to come. Their study revealed that when users had trouble executing the very first thing they wanted to do on a website, “they frequently had problems finding the overall correct answer for the entire task scenario.”_
+_‍_
+_Meaning when the first click fails, the rest of the session tends to tank as well. More specifically, when the first click is incorrect, the chance of eventually getting the overall scenario correct is about 50/50. Participants are about twice as likely to succeed in the overall mission when they select the correct response on their first click._
+_‍_
+_This finding has been validated in a variety of other studies as well:_
+_When people get their first click right on a website, they’re [2–3 times more likely](https://www.optimalworkshop.com/learn/101s/first-click-testing/#writeTasks) to find what they’re looking for than if their first click was incorrect._
+_Participants who click down the right path on the first click [will complete their task successfully 87% of the time](https://www.usability.gov/how-to-and-tools/methods/first-click-testing.html), whereas participants who click down the wrong path tend to only complete their task 46% of the time. _
+_If the first click is correct, the chances of getting the whole scenario correct is 70%—but if the first click is incorrect, [those chances drop to 24%](https://blog.optimalworkshop.com/does-the-first-click-really-matter-treejack-says-yes/)"._
 
-**Participants **
+Hence, based on the limitations & also available resources within the free plans of the usability testing tools, the first click testing was tweaked accordingly. Lesser research participants were recruited, but the first click- tests were overlapped with other open-ended & close-ended survey questions as part of the test - to triangulate the data.
 
-The number of participants are limited due to the free plan of the usability testing tool. As per this established sample sizes for usability testing with the highest/least error 40-50 research participants will obtain the least difference in the error margin. 
-
-However, due to constraints of the free plan of the usability testing tool (Optimal Workshop), only 10 participants can be recruited for testing. Even though the sample size is small, this first click testing is being utilised as one of the research methods to triangulate the data (other research methods used for triangulation of this feature have included comparative analysis and prioritisation workshops). Since this tree test is overlapped & triangulated with existing data, this small sample size will not be detrimental to the final results, but in fact will enhance the output/results. 
-
-Additionally reiterating as per Optimal Workshop & User Interviews, the leading usability testing tools in the market: 
-
-As per Optimal Workshop “Don’t fret if timing or budget means you can’t get 50+ completed first-click tests. If you can get between 30 and 50 participants, you’ll still see patterns that will lead you in the right direction and kick-start important conversations with stakeholders and designers. And fewer than 30? You’ll be surprised at how much you find out (plus data from a first-click test with 10 participants is way more useful than no first-click test at all).”
-
-As per User Interviews “Aim to recruit roughly 50–100 participants. That’s not to say you can’t gain meaningful insights from tests with fewer people (especially if you’re also collecting qualitative data in surveys or questions during the test), but 50+ completed first-click tests should give you the most reliable data”.
 
 
 ## Current Status
