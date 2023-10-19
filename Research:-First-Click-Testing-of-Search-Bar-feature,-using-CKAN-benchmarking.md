@@ -46,7 +46,7 @@ Hence, based on the limitations & also available resources within the free plans
   - Provides support to the development team's current requirements as they build & deploy the landing and navigation pages of Access the Data
   - Promotion and advertisement of Access the Data's tools & services. Identifying and working with future partners/users within the communities of practice (example: data science). Better understanding needs of these users. 
   - Value generation by increasing user sign-ups & attrition of Access the Data's tools & services 
-  - Provides a framework for future testing of other individual features as they are added & developed within Access the Data
+  - Provides a framework for future testing of other individual features as they are added & developed within Access the Data. This set of replicable processes & templates will enable research to be conducted at a faster pace as new features are continuously added & developed over time. 
   - Guides & benchmarks for future products & features that need to be shipped
   
 ## Outstanding task items
