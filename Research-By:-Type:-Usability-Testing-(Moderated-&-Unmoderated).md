@@ -9,6 +9,6 @@
 
 **All usability testing research conducted**
 * [Unmoderated Usability Testing (Competitive analysis of CKAN websites)](https://github.com/hackforla/access-the-data/wiki/Research:-Unmoderated-Usability-Testing-(Competitive-analysis-of-CKAN-websites))
-* [First Click Testing IA of Search Bar feature, using CKAN benchmarking](https://github.com/hackforla/access-the-data/issues/282)
+* [First Click Testing IA of Search Bar feature, using CKAN benchmarking](https://github.com/hackforla/access-the-data/wiki/Research:-First-Click-Testing-of-Search-Bar-feature,-using-CKAN-benchmarking)
 
 
