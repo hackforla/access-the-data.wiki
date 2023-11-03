@@ -3,9 +3,6 @@
 ### About
 - [Project Overview](Home)
 - [Product Roadmap](https://github.com/hackforla/access-the-data/wiki/AtD-Product-Roadmap)
-- [Project Files: AtD MVP](https://github.com/hackforla/access-the-data/wiki/AtD-Project:-MVP)
-
-### AtD Team
 - [Our Team](https://github.com/hackforla/access-the-data/wiki/AtD-Team)
 - [How to Contribute](https://github.com/hackforla/access-the-data/wiki/How-to-contribute)
    - [Open Roles](https://github.com/hackforla/access-the-data/wiki/Open-Roles)
@@ -14,12 +11,9 @@
 - [MVP](https://github.com/hackforla/access-the-data/wiki/AtD-Project:-MVP)
 - V1: Data Catalog
 
-### Team Assets and Tools 
+### Team Resources
 - [Research](https://github.com/hackforla/access-the-data/wiki/Research)
 - [UX Writing Guide](https://github.com/hackforla/access-the-data/wiki/UX-Writing-Guide) 
 - [Site Design](https://github.com/hackforla/access-the-data/wiki/Design-Guides)
 - Development 
 - [[PM Guide |PM Guide]]
-
-
-
