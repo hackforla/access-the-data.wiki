@@ -1,5 +1,5 @@
 # Access the Data MVP Project
-Status: **ACTIVE**
+Status: **EXECUTION PHASE**
 
 ### Contents:
 [Project Charter](https://github.com/hackforla/access-the-data/wiki/_new#project-charter)<br>
