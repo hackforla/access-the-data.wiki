@@ -15,5 +15,6 @@
 - [Research](https://github.com/hackforla/access-the-data/wiki/Research)
 - [UX Writing Guide](https://github.com/hackforla/access-the-data/wiki/UX-Writing-Guide) 
 - [Site Design](https://github.com/hackforla/access-the-data/wiki/Design-Guides)
-- Development 
+- Software Development
+- Operations Engineering
 - [[PM Guide |PM Guide]]
