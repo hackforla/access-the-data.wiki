@@ -10,8 +10,9 @@
 - [How to Contribute](https://github.com/hackforla/access-the-data/wiki/How-to-contribute)
    - [Open Roles](https://github.com/hackforla/access-the-data/wiki/Open-Roles)
 
-### Products 
-- [[Website / Data Catalog |ATD Website Overview]]
+### Projects
+- [MVP](https://github.com/hackforla/access-the-data/wiki/AtD-Project:-MVP)
+- V1: Data Catalog
 
 ### Team Assets and Tools 
 - [Research](https://github.com/hackforla/access-the-data/wiki/Research)
