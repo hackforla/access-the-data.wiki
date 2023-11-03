@@ -14,17 +14,17 @@ While developing Version 1.0 of AtD, the product manager will have to use user f
 - Deployed test environment
 
 ## Version 1.0 - Data Catalog
-Testing
-QA Testing - Make sure everything works
-User testing - Have Data CoP play around with AtD and give them tasks to do
-User input - Gather feedback form Data CoP to better understand their needs and refine features
-Design
-Refined design - Clean up pages that are lacking design
-Improved feature design - Use user feedback to make design changes as needed
-Development
-Bug fixes / maintenance - Iron out any bugs found in QA testing
-Implement design changes - Make updates based on user feedback
-Deploy V1 - Work with DevOps and Incubator to launch the app
+- Testing
+   - QA Testing - Make sure everything works
+   - User testing - Have Data CoP play around with AtD and give them tasks to do
+   - User input - Gather feedback form Data CoP to better understand their needs and refine features
+- Design
+   - Refined design - Clean up pages that are lacking design
+   - Improved feature design - Use user feedback to make design changes as needed
+- Development
+   - Bug fixes / maintenance - Iron out any bugs found in QA testing
+   - Implement design changes - Make updates based on user feedback
+   - Deploy V1 - Work with DevOps and Incubator to launch the app
 
 ## Version 2.0 - Data Catalog Tutorials
 
