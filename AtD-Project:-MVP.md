@@ -10,7 +10,7 @@ Status: **ACTIVE**
 The MVP project charter can be found on the Access the Data Google Drive [here](https://drive.google.com/drive/u/0/folders/1vvPi-4H6GwmsyLZIRyqW9PdHtiNqpqoa).
 
 ### Kanban
-The project board / Kanban for the MVP can be found [here](https://github.com/hackforla/access-the-data/projects/6).
+The project board / Kanban for the MVP can be found [here](https://github.com/hackforla/access-the-data/projects/6).  For hygene purposes, a separate repo was created to maintain all work on CKAN.  CKAN issues can be found [here](https://github.com/hackforla/accessthedata-ckan/issues) and imported into the project Kanban by posting a link to each issue in a note on the columns.
 
 ### Roadmaps
 At Hack for LA, we use onesheets as outlines for our project roadmaps.  They are located in the Access the Data (AtD) Google Drive: <br>
