@@ -4,7 +4,7 @@
 - [Project Overview](Home)
 - [Product Roadmap](https://github.com/hackforla/access-the-data/wiki/AtD-Product-Roadmap)
 - [Our Team](https://github.com/hackforla/access-the-data/wiki/AtD-Team)
-- [How to Contribute](https://github.com/hackforla/access-the-data/wiki/How-to-contribute)
+   - [How to Contribute](https://github.com/hackforla/access-the-data/wiki/How-to-contribute)
    - [Open Roles](https://github.com/hackforla/access-the-data/wiki/Open-Roles)
 
 ### Projects
