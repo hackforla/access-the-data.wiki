@@ -1,0 +1,16 @@
+# Access the Data MVP Project
+Status: **ACTIVE**
+
+### Contents:
+[Project Charter](https://github.com/hackforla/access-the-data/wiki/_new#project-charter)<br>
+[Roadmaps](https://github.com/hackforla/access-the-data/wiki/_new#roadmaps)<br><br><br>
+
+### Project Charter
+The MVP project charter can be found on the Access the Data Google Drive [here](https://drive.google.com/drive/u/0/folders/1vvPi-4H6GwmsyLZIRyqW9PdHtiNqpqoa).
+
+### Roadmaps
+At Hack for LA, we use onesheets as outlines for our project roadmaps.  They are located in the Access the Data (AtD) Google Drive: <br>
+[2023 Semester 2](https://drive.google.com/file/d/1TaAzhq6AeSacbjfIE5yUE-k6E1mFYOQj/view?usp=drive_link) <br>
+[2023 Semester 1](https://drive.google.com/file/d/1TcqnEDpcvFtT5mDSqBYWN17SKY7hWGJD/view?usp=drive_link) <br>
+[2022 Semester 2](https://drive.google.com/file/d/1uWSqc5jU6feY3XSi9g178qnoOkan6enH/view?usp=drive_link) <br>
+
