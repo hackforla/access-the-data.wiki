@@ -3,10 +3,14 @@ Status: **ACTIVE**
 
 ### Contents:
 [Project Charter](https://github.com/hackforla/access-the-data/wiki/_new#project-charter)<br>
+[Kanban](https://github.com/hackforla/access-the-data/wiki/AtD-Project%3A-MVP/_edit#kanban)<br>
 [Roadmaps](https://github.com/hackforla/access-the-data/wiki/_new#roadmaps)<br><br><br>
 
 ### Project Charter
 The MVP project charter can be found on the Access the Data Google Drive [here](https://drive.google.com/drive/u/0/folders/1vvPi-4H6GwmsyLZIRyqW9PdHtiNqpqoa).
+
+### Kanban
+The project board / Kanban for the MVP can be found [here](https://github.com/hackforla/access-the-data/projects/6).
 
 ### Roadmaps
 At Hack for LA, we use onesheets as outlines for our project roadmaps.  They are located in the Access the Data (AtD) Google Drive: <br>
