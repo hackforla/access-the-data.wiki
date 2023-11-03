@@ -1,5 +1,5 @@
 # SITE DESIGN
-
+_You will need Google Drive and Figma permissions to view these links.  Please reach out to the [current project manager](https://github.com/hackforla/access-the-data/wiki/AtD-Team) for access._<br> <br>
 [Information Architecture](https://github.com/hackforla/access-the-data/wiki/Design-Guides)<br>
 [Design Guides](https://github.com/hackforla/access-the-data/wiki/Design-Guides)<br>
 [Design Assets](https://github.com/hackforla/access-the-data/wiki/Design-Guides)<br>
