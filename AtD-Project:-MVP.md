@@ -26,11 +26,11 @@ We used an hybrid approach, giving the team enough structure to know "what's nex
 ## Next Steps
 
 ## Project Artifacts
-
+_Most of these links will redirect you to the AtD Google Drive or Figma, which is only accessible by team members._
 - [MVP Project Charter](https://drive.google.com/drive/u/0/folders/1vvPi-4H6GwmsyLZIRyqW9PdHtiNqpqoa)
 - [MVP Kanban](https://github.com/hackforla/access-the-data/projects/6)
 - Roadmaps:
-  - [2023 Semester 2](https://drive.google.com/file/d/1TaAzhq6AeSacbjfIE5yUE-k6E1mFYOQj/view?usp=drive_link) <br>
-  - [2023 Semester 1](https://drive.google.com/file/d/1TcqnEDpcvFtT5mDSqBYWN17SKY7hWGJD/view?usp=drive_link) <br>
-  - [2022 Semester 2](https://drive.google.com/file/d/1uWSqc5jU6feY3XSi9g178qnoOkan6enH/view?usp=drive_link) <br>
-
+  - [2023 Semester 2](https://drive.google.com/file/d/1TaAzhq6AeSacbjfIE5yUE-k6E1mFYOQj/view?usp=drive_link)
+  - [2023 Semester 1](https://drive.google.com/file/d/1TcqnEDpcvFtT5mDSqBYWN17SKY7hWGJD/view?usp=drive_link)
+  - [2022 Semester 2](https://drive.google.com/file/d/1uWSqc5jU6feY3XSi9g178qnoOkan6enH/view?usp=drive_link)
+- [Team Retrospectives](https://drive.google.com/drive/u/0/folders/1SEMKPwAqQY4r727eAmKWMKKlnV4OAPFE)
