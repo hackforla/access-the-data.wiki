@@ -8,7 +8,7 @@ While developing Version 1.0 of AtD, the product manager will have to use user f
 
 
 ### MVP - Pre-launch test data catalog 
-**2023 DECEMBER**
+_Expected launch: 2023 December_
 <details>
   <summary><i>Details</i></summary>
 
