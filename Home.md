@@ -1,7 +1,6 @@
 <p align="center">
 <img width="956" alt="Screenshot 2023-11-03 at 17 46 16" src="https://github.com/hackforla/access-the-data/assets/98370780/9c8a78a1-a279-4914-8046-299461d66f31">
 <p>
-<p align="center">Connecting People to Policy Through Open Data<p>
 
 ### Welcome to our Wiki!
 Welcome to the access-the-data wiki, your one stop shop to everything about this project. 
