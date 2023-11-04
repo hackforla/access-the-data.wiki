@@ -1,4 +1,4 @@
-## Welcome to Access the Data's Research Wiki! 
+## RESEARCH
 
 
 ## Introduction
