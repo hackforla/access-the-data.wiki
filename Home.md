@@ -19,10 +19,10 @@ _Access the Data is a tool that any municipality can adopt to make it easy for c
 
 ### Project Context
 Access the Data (AtD) is one of a series of products being created by [Hack for LA](https://www.hackforla.org/#), a child organization of [Civic Tech Structure](https://codeforamerica.org/). These products are part of Hack for LA's  [Citizen Engagement Program Area Initiative](https://www.hackforla.org/citizen-engagement). Each product at Hack for LA focuses on one or more of the [Sustainable Development Goals](https://sdgs.un.org/goals) as set by the [United Nations](https://sdgs.un.org/2030agenda).
-<br><br><br>
+<br><br>
 <p align="center"><img src="https://github.com/hackforla/access-the-data/assets/98370780/c18a1a43-55bf-446f-bf71-2cdce4b3e3b2" width=800px><p>
 <p align="center">Hack for LAs infrastructure within Civic Tech Structure.<p>
-
+<br><br>
 AtD is supporting [target 16.8](https://sdgs.un.org/goals/goal16):
 <p align="center"><img src="https://user-images.githubusercontent.com/10827101/172489326-a057132a-1c6a-4aa6-86c3-73e0c04362b5.JPG" width=800px><p>
 
