@@ -38,7 +38,7 @@ Notes: In our effort to deploy the site, we found that the HfLA deployment proce
 
 ## Project Artifacts
 _Most of these links will redirect you to the AtD Google Drive or Figma, which is only accessible by team members._
-- [MVP Project Charter](https://drive.google.com/drive/u/0/folders/1vvPi-4H6GwmsyLZIRyqW9PdHtiNqpqoa)
+- [MVP Project Charter](https://drive.google.com/file/d/1gB3_SEld6FGTUTJLZUkX9WnLlHXPI0EG/view?usp=drive_link)
 - [MVP Kanban](https://github.com/hackforla/access-the-data/projects/6)
 - Roadmaps:
   - [2023 Semester 2](https://drive.google.com/file/d/1TaAzhq6AeSacbjfIE5yUE-k6E1mFYOQj/view?usp=drive_link)
