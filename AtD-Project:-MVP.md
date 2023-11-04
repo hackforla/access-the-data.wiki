@@ -1,10 +1,26 @@
 # Access the Data MVP Project
-Status: **EXECUTION PHASE**
+Status: **EXECUTION** <br>
+_Phases: Initiation > Planning > Execution > Close_
 
 ### Contents:
 [Project Charter](https://github.com/hackforla/access-the-data/wiki/_new#project-charter)<br>
 [Kanban](https://github.com/hackforla/access-the-data/wiki/AtD-Project%3A-MVP/_edit#kanban)<br>
 [Roadmaps](https://github.com/hackforla/access-the-data/wiki/_new#roadmaps)<br><br><br>
+
+## Project Summary
+It was decided that if we want to improve the LA community's understanding of open data, that the first step is to build a data catalog the community can use and contribute to.  We built the MVP so that we would have a working prototype that stakeholders can interact with to get some idea of what it is we are building so they can give us input on what would best help them going forward.
+
+## Methodology
+We used an hybrid approach, giving the team enough structure to know "what's next" as we would in waterfall, but also using an exploratory, agile mindset by allowing the team to create their own issues, having weekly check-ins, regular demos, and monthly retrospectives.  
+
+## Results
+### Goal Baselines
+
+### Key Accomplishments
+
+## Lessons Learned
+
+## Project Artifacts
 
 ### Project Charter
 The MVP project charter can be found on the Access the Data Google Drive [here](https://drive.google.com/drive/u/0/folders/1vvPi-4H6GwmsyLZIRyqW9PdHtiNqpqoa).
