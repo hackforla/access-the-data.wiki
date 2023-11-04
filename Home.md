@@ -31,4 +31,4 @@ We are a team of researchers, designers, software engineers, and project manager
 
 
 ### Contact Us
-To reach our team with questions or comments, you can slack us on the #access-the-data channel on Slack or email [accessthedata@hackforla.org](mailto:accessthedata@hackforla.org).
+To reach our team with questions or comments, you can slack us on the #access-the-data channel on the Hack for LA Slack or email [accessthedata@hackforla.org](mailto:accessthedata@hackforla.org).
