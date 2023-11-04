@@ -1,4 +1,4 @@
-# Being a PM on Access the Data
+# PM GUIDE
 
 Hey, thanks for volunteering to be a PM on Access the Data.  We really believe in the power of data and its ability to assist communities working towards equity.  Huzzah for activism! 
 
