@@ -19,15 +19,27 @@ We used an hybrid approach, giving the team enough structure to know "what's nex
 ## Results
 ### Goal Baselines
 **Schedule:**
+   - Planned:
+      - Launch test site by June 2023
+   - Actual:
+   - Notes:
+      - In our effort to deploy the site, we found that the HfLA deployment process needed to be updated before we were able to launch the test site which pushed our due date another semester.
 
-Test site launch: <br>
-Planned: June 2023 <br>
-Actual: <br>
-Notes: In our effort to deploy the site, we found that the HfLA deployment process needed to be updated before we were able to launch the test site which pushed our due date another semester. <br>
-
-**Scope:**
-
-
+**Deliverables:**
+   - Planned:
+      - Develop and deploy test website
+      - CKAN Implementation
+      - Integrate website design
+      - Develop data catalog
+      - Create documentation for municipalities to adopt Access the Data
+   - Actual:
+      - New HfLA deployment process created
+      - PM Guide and onboarding/offboarding process created
+      - CKAN repo created and basic MVP created
+      - Design integrated into CKAN site
+      - Documentation created for future AtD teams to continue developing
+   - Notes:
+      - We had to scale back quite a bit on scope.  Our largest obstacle was a hangup with deployment that took about a year to resolve and is still being updated by the [Incubator](https://github.com/hackforla/incubator) team.  We were able to integrate much of the design, but as we implemented CKAN we realized it has it's own site template that includes a wireframe we did not design for.  For the purposes of the MVP, we decided to wait until we had a chance to get feedback from the community before we developed the design any further.  We also decided that, for now, we would only create documentation enough for a new team to be able to navigate the work that has been done, and that further development for municipality adoption would be better off created with the development of V1.
 
 
 ### Key Accomplishments
