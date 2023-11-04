@@ -1,3 +1,5 @@
+# HOW TO CONTRIBUTE
+
 ### Step 1: See if Access the Data has any open positions
 Check out our open positions section [HERE](https://github.com/hackforla/access-the-data/wiki/Open-Roles).
 
