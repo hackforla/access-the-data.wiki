@@ -11,6 +11,7 @@ The wireframe for the Access the Data website can be found on the Google Drive [
 ## Design Guides
 [Typography Guide](https://www.figma.com/file/nS5IqnutUT2FuPwwJObHaY/Access-the-Data-Main-Figma?type=design&node-id=2-8&mode=design)<br>
 [Design System](https://www.figma.com/file/nS5IqnutUT2FuPwwJObHaY/Access-the-Data-Main-Figma?type=design&node-id=2-5&mode=design)<br>
+[UX/UI CoP Accessibility Guide](https://github.com/hackforla/access-the-data/projects/hackforla/UI-UX#16)
 
 ## Design Assets
 [Hi Fi wireframe](https://www.figma.com/file/nS5IqnutUT2FuPwwJObHaY/Access-the-Data-Main-Figma?type=design&node-id=2-27&mode=design)<br>
