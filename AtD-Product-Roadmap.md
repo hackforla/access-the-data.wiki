@@ -7,7 +7,7 @@ While developing Version 1.0 of AtD, the product manager will have to use user f
 >STRONG SUGGESTION: Keep projects small.  When, inevitably, stakeholders start asking for new features, it is better to plan those features for a separate project.  Our volunteers, on average, are with us for 6 months so it is important to stick to 6 month deliverables.  It is better the finish out a project in six months than to train new volunteers mid-project.
 
 
-## MVP - Pre-launch test data catalog 
+### MVP - Pre-launch test data catalog 
 **2023 DECEMBER**
 <details>
   <summary><i>Details</i></summary>
@@ -18,7 +18,7 @@ While developing Version 1.0 of AtD, the product manager will have to use user f
   * Deployed test environment
 </details>
 
-## Version 1.0 - Data Catalog
+### Version 1.0 - Data Catalog
 <details>
   <summary><i>Details</i></summary>
 
@@ -35,8 +35,8 @@ While developing Version 1.0 of AtD, the product manager will have to use user f
     - Deploy V1 - Work with DevOps and Incubator to launch the app
 </details>
 
-## Version 2.0 - Data Catalog Tutorials
+### Version 2.0 - Data Catalog Tutorials
 
-## Version 3.0 - Community Stories
+### Version 3.0 - Community Stories
 
-## Version 4.0 - Educational Modules
+### Version 4.0 - Educational Modules
