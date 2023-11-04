@@ -1,4 +1,4 @@
-# **Welcome to Access the Data's UX Writing Guide**
+# WRITING GUIDE
 Please write UI text content for AtD according to the rules outlined below.
 
 The sections in this Wiki have a specific order from top to bottom. Each section serves as a foundation of knowledge for the next section. This way, you can easily learn about how we write, and easily go to any section as a resource when needed.
