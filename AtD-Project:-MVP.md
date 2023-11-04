@@ -31,10 +31,23 @@ Notes: In our effort to deploy the site, we found that the HfLA deployment proce
 
 
 ### Key Accomplishments
+- A stylish logo was created and key design elements were established.
+- An environment and process was created to onboard new volunteers.
+- A CKAN repo was established, implemented, and most of our design was integrated with it.
+- A new process for deployment was established with our operations engineer and the Hack for LA Ops team.
 
 ## Lessons Learned
+- Six month goals and project roadmaps are ideal as most volunteers stay on a project for about that length of time.
+- It is helpful to check the health status of the incubator project before developing so that you know you will be able to deploy without having to put the project on hold until deployment is possible.
+
 
 ## Next Steps
+_Reference the product roadmap [here](https://github.com/hackforla/access-the-data/wiki/AtD-Product-Roadmap)._
+- If deployment of the test site does not happen by December 2023, that work will need to be planned as part of V1.
+- The current site has been created with CKAN, an open source data catalog application used by many governments such as data.gov.  The new team will need to familiarize themselves with it.
+- Going into this project there was design left over from the previous version of Access the Data which did not include a data catalog.  More design will be needed for parts of the wireframe that previously did not exist and were only discovered with the implementation of CKAN.
+- A Product Manager will need to initiate a new project to create V1 and build a team that includes a project manager, UX designer, UX researcher, software engineer, and operations engineer.
+
 
 ## Project Artifacts
 _Most of these links will redirect you to the AtD Google Drive or Figma, which is only accessible by team members._
