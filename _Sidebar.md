@@ -6,6 +6,7 @@
 - [Our Team](https://github.com/hackforla/access-the-data/wiki/AtD-Team)
    - [How to Contribute](https://github.com/hackforla/access-the-data/wiki/How-to-contribute)
    - [Open Roles](https://github.com/hackforla/access-the-data/wiki/Open-Roles)
+   - [Policies](https://github.com/hackforla/access-the-data/wiki/Policies)
 
 ### Projects
 - [MVP](https://github.com/hackforla/access-the-data/wiki/AtD-Project:-MVP)
