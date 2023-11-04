@@ -1,4 +1,4 @@
-## Meet the team!
+## MEET THE TEAM
 
 ### AJ Price (xe/xem), Product Manager<br>
 [<img src="https://user-images.githubusercontent.com/107153148/175784204-a8670631-aa79-4465-8a69-56e6862ab565.png" width=30px>](https://github.com/mxajPrice) 
