@@ -10,7 +10,7 @@
 
 ### Projects
 - [MVP](https://github.com/hackforla/access-the-data/wiki/AtD-Project:-MVP) - Execution
-- V1: Data Catalog - Initiation
+- [V1: Data Catalog](https://github.com/hackforla/access-the-data/wiki/ACCESS-THE-DATA-V1:-DATA-CATALOG) - Initiation
 
 ### Team Resources
 - [Research](https://github.com/hackforla/access-the-data/wiki/Research)
