@@ -3,12 +3,12 @@ Status: **EXECUTION** <br>
 _Phases: Initiation > Planning > Execution > Close_
 
 ### Contents:
-[Project Summary](https://github.com/hackforla/access-the-data/wiki/AtD-Project%3A-MVP/_edit#project-summary)<br>
-Methodology<br>
-Results<br>
-Lessons Learned<br>
-Next Steps<br>
-Project Artifacts<br>
+[Project Summary](https://github.com/hackforla/access-the-data/wiki/AtD-Project:-MVP#project-summary)<br>
+[Methodology](https://github.com/hackforla/access-the-data/wiki/AtD-Project%3A-MVP#methodology)<br>
+[Results](https://github.com/hackforla/access-the-data/wiki/AtD-Project%3A-MVP#results)<br>
+[Lessons Learned](https://github.com/hackforla/access-the-data/wiki/AtD-Project%3A-MVP#lessons-learned)<br>
+[Next Steps](https://github.com/hackforla/access-the-data/wiki/AtD-Project%3A-MVP#next-steps)<br>
+[Project Artifacts](https://github.com/hackforla/access-the-data/wiki/AtD-Project%3A-MVP#project-artifacts)<br>
 
 ## Project Summary
 It was decided that if we want to improve the LA community's understanding of open data, that the first step is to build a data catalog the community can use and contribute to.  We built the MVP so that we would have a working prototype that stakeholders can interact with to get some idea of what it is we are building so they can give us input on what would best help them going forward.
