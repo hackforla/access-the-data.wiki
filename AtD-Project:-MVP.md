@@ -18,6 +18,17 @@ We used an hybrid approach, giving the team enough structure to know "what's nex
 
 ## Results
 ### Goal Baselines
+**Schedule:**
+
+Test site launch: <br>
+Planned: June 2023 <br>
+Actual: <br>
+Notes: In our effort to deploy the site, we found that the HfLA deployment process needed to be updated before we were able to launch the test site which pushed our due date another semester. <br>
+
+**Scope:**
+
+
+
 
 ### Key Accomplishments
 
