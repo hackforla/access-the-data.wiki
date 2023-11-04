@@ -9,14 +9,14 @@ _You will need Google Drive and Figma permissions to view these links.  Please r
 The wireframe for the Access the Data website can be found on the Google Drive [here](https://docs.google.com/spreadsheets/d/1BV3TJ-tr2QPjij0IUXxTShtnHgDhAlkQAKIUELXAmWA).
 
 ## Design Guides
-[Typography Guide](https://www.figma.com/file/nS5IqnutUT2FuPwwJObHaY/Access-the-Data-Main-Figma?type=design&node-id=2-8&mode=design)<br>
-[Design System](https://www.figma.com/file/nS5IqnutUT2FuPwwJObHaY/Access-the-Data-Main-Figma?type=design&node-id=2-5&mode=design)<br>
+[Typography Guide](https://www.figma.com/file/nS5IqnutUT2FuPwwJObHaY/Access-the-Data-Main-Figma?type=design&node-id=2-8&mode=design) on Figma<br>
+[Design System](https://www.figma.com/file/nS5IqnutUT2FuPwwJObHaY/Access-the-Data-Main-Figma?type=design&node-id=2-5&mode=design) on Figma<br>
 [UX/UI CoP Accessibility Guide](https://github.com/hackforla/access-the-data/projects/hackforla/UI-UX#16)
 
 ## Design Assets
-[Hi Fi wireframe](https://www.figma.com/file/nS5IqnutUT2FuPwwJObHaY/Access-the-Data-Main-Figma?type=design&node-id=2-27&mode=design)<br>
-[Logos on Figma](https://www.figma.com/file/nS5IqnutUT2FuPwwJObHaY/Access-the-Data-Main-Figma?type=design&node-id=3576-11353&mode=design&t=XHPEfD30Di15gzNR-4)<br>
-[Logo files](https://drive.google.com/drive/folders/1Y_kR-GYKpTf55VTPGDo6ZzGkz48x_1q6?usp=sharing)<br>
+[Hi Fi wireframe](https://www.figma.com/file/nS5IqnutUT2FuPwwJObHaY/Access-the-Data-Main-Figma?type=design&node-id=2-27&mode=design) on Figma<br>
+[Logos](https://www.figma.com/file/nS5IqnutUT2FuPwwJObHaY/Access-the-Data-Main-Figma?type=design&node-id=3576-11353&mode=design&t=XHPEfD30Di15gzNR-4) on Figma<br>
+[Logo files](https://drive.google.com/drive/folders/1Y_kR-GYKpTf55VTPGDo6ZzGkz48x_1q6?usp=sharing) on Google Drive<br>
 
 ## Tools
 The Access the Data design team uses Figma as its primary tool.
