@@ -3,7 +3,7 @@ Status: **EXECUTION** <br>
 _Phases: Initiation > Planning > Execution > Close_
 
 ### Contents:
-Project Summary<br>
+[Project Summary](https://github.com/hackforla/access-the-data/wiki/AtD-Project%3A-MVP/_edit#project-summary)<br>
 Methodology<br>
 Results<br>
 Lessons Learned<br>
@@ -22,6 +22,8 @@ We used an hybrid approach, giving the team enough structure to know "what's nex
 ### Key Accomplishments
 
 ## Lessons Learned
+
+## Next Steps
 
 ## Project Artifacts
 
