@@ -9,8 +9,8 @@
    - [Policies](https://github.com/hackforla/access-the-data/wiki/Policies)
 
 ### Projects
-- [MVP](https://github.com/hackforla/access-the-data/wiki/AtD-Project:-MVP)
-- V1: Data Catalog
+- [MVP](https://github.com/hackforla/access-the-data/wiki/AtD-Project:-MVP) - Execution
+- V1: Data Catalog - Initiation
 
 ### Team Resources
 - [Research](https://github.com/hackforla/access-the-data/wiki/Research)
