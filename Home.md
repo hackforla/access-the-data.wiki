@@ -28,3 +28,7 @@ AtD is supporting [target 16.8](https://sdgs.un.org/goals/goal16):
 
 ### About Us
 We are a team of researchers, designers, software engineers, and project managers volunteering at Hack for LA.  As volunteers of Hack for LA, we have committed ourselves to improving our community and ourselves through product exploration and teamwork.  Find us on the [Our Team](https://github.com/hackforla/access-the-data/wiki/AtD-Team) page!
+
+
+### Contact Us
+To reach our team with questions or comments, you can slack us on the #access-the-data channel on Slack or email [accessthedata@hackforla.org](mailto:accessthedata@hackforla.org).
