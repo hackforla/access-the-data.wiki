@@ -1,8 +1,8 @@
 # OPEN ROLES
 
 Current openings:
-- Product Manager
-- Project Manager
+- [Product Manager](https://github.com/hackforla/access-the-data/wiki/Open-Roles#product-manager)
+- [Project Manager](https://github.com/hackforla/access-the-data/wiki/Open-Roles#project-manager)
 
 ### Product Manager
 _Posted on PM Open Roles board [here](https://github.com/hackforla/product-management/projects/8#card-91019502)._
