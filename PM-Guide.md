@@ -15,7 +15,7 @@ That being said, welcome!  And here’s what you need to know.
   - [**Project Planning**](https://github.com/hackforla/access-the-data/wiki/PM-Guide#12-project-planning)
     * [Onesheet / roadmapping](https://github.com/hackforla/access-the-data/wiki/PM-Guide#121-onesheet--roadmapping)
     * [Running retrospectives](https://github.com/hackforla/access-the-data/wiki/PM-Guide#122-running-retrospectives)
-    * [Planning "sprints"](https://github.com/hackforla/access-the-data/wiki/PM-Guide#123-planning-%22sprints%22)
+    * [Planning "sprints"](https://github.com/hackforla/access-the-data/wiki/PM-Guide#123-planning-sprints)
     * [Updating project information](https://github.com/hackforla/access-the-data/wiki/PM-Guide#124-updating-project-information)
   - [**Managing Meetings**](https://github.com/hackforla/access-the-data/wiki/PM-Guide#13-managing-meetings)
     * [Scheduling](https://github.com/hackforla/access-the-data/wiki/PM-Guide#131-scheduling)
