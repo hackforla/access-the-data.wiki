@@ -22,6 +22,8 @@ That being said, welcome!  And here’s what you need to know.
     * [Agendas](https://github.com/hackforla/access-the-data/wiki/PM-Guide#132-agendas)
     * [Leading Meetings](https://github.com/hackforla/access-the-data/wiki/PM-Guide#133-leading-meetings)
   - [**Managing the Team**](https://github.com/hackforla/access-the-data/wiki/PM-Guide#14-managing-the-team)
+    * [Onboarding/offboarding](https://github.com/hackforla/access-the-data/wiki/PM-Guide#141-onboarding/offboarding)
+    * [Posting open roles](https://github.com/hackforla/access-the-data/wiki/PM-Guide#142-posting-open-roles)
 - [**TEAM LAYOUT**](https://github.com/hackforla/access-the-data/wiki/PM-Guide#2-team-layout)
 - [**TOOLS**](https://github.com/hackforla/access-the-data/wiki/PM-Guide#3-tools)
 - [**RESOURCES**](https://github.com/hackforla/access-the-data/wiki/PM-Guide#4-resources)
