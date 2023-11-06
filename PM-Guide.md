@@ -13,7 +13,7 @@ That being said, welcome!  And here’s what you need to know.
     * [Closing Issues](https://github.com/hackforla/access-the-data/wiki/PM-Guide#113-closing-issues)
     * [Issue Templates](https://github.com/hackforla/access-the-data/wiki/PM-Guide#114-issue-templates)
   - [**Project Planning**](https://github.com/hackforla/access-the-data/wiki/PM-Guide#12-project-planning)
-    * [Onesheet / roadmapping](https://github.com/hackforla/access-the-data/wiki/PM-Guide#121-onesheet-/-roadmapping)
+    * [Onesheet / roadmapping](https://github.com/hackforla/access-the-data/wiki/PM-Guide#121-onesheet--roadmapping)
     * [Running retrospectives](https://github.com/hackforla/access-the-data/wiki/PM-Guide#122-running-retrospectives)
     * [Planning "sprints"](https://github.com/hackforla/access-the-data/wiki/PM-Guide#123-planning-%22sprints%22)
     * [Updating project information](https://github.com/hackforla/access-the-data/wiki/PM-Guide#124-updating-project-information)
