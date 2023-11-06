@@ -6,14 +6,18 @@ This document has been written to help serve as a resource for PMs specifically 
 
 That being said, welcome!  And here’s what you need to know.
 
-1. [MAIN DUTIES](https://github.com/hackforla/access-the-data/wiki/PM-Guide#1-main-duties) <br>
-   1.1 [Managing Work](https://github.com/hackforla/access-the-data/wiki/PM-Guide#11-managing-work) <br>
-   1.2 [Project Planning](https://github.com/hackforla/access-the-data/wiki/PM-Guide#12-project-planning) <br>
-   1.3 [Managing Meetings](https://github.com/hackforla/access-the-data/wiki/PM-Guide#13-managing-meetings) <br>
-   1.4 [Managing the Team](https://github.com/hackforla/access-the-data/wiki/PM-Guide#14-managing-the-team) <br>
-2. [TEAM LAYOUT](https://github.com/hackforla/access-the-data/wiki/PM-Guide#2-team-layout)
-3. [TOOLS](https://github.com/hackforla/access-the-data/wiki/PM-Guide#3-tools)
-4. [RESOURCES](https://github.com/hackforla/access-the-data/wiki/PM-Guide#4-resources)
+- [**MAIN DUTIES**](https://github.com/hackforla/access-the-data/wiki/PM-Guide#1-main-duties)
+  - [**Managing Work**](https://github.com/hackforla/access-the-data/wiki/PM-Guide#11-managing-work)
+    * [GitHub and the Kanban Board](https://github.com/hackforla/access-the-data/wiki/PM-Guide#111-github-and-the-kanban-board)
+    * [Creating issues](https://github.com/hackforla/access-the-data/wiki/PM-Guide#112-creating-issues)
+    * [Closing Issues](https://github.com/hackforla/access-the-data/wiki/PM-Guide#113-closing-issues)
+    * [Issue Templates](https://github.com/hackforla/access-the-data/wiki/PM-Guide#114-issue-templates)
+  - [**Project Planning**](https://github.com/hackforla/access-the-data/wiki/PM-Guide#12-project-planning)
+  - [**Managing Meetings**](https://github.com/hackforla/access-the-data/wiki/PM-Guide#13-managing-meetings)
+  - [**Managing the Team**](https://github.com/hackforla/access-the-data/wiki/PM-Guide#14-managing-the-team)
+- [**TEAM LAYOUT**](https://github.com/hackforla/access-the-data/wiki/PM-Guide#2-team-layout)
+- [**TOOLS**](https://github.com/hackforla/access-the-data/wiki/PM-Guide#3-tools)
+- [**RESOURCES**](https://github.com/hackforla/access-the-data/wiki/PM-Guide#4-resources)
 
 
 
