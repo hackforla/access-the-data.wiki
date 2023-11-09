@@ -1,6 +1,8 @@
 # OPEN ROLES
 
-Current openings:
+**THESE ROLES ARE NOT CURRENTLY AVAILABLE BUT WILL BE ONCE THE [INCUBATOR PROJECT](https://github.com/hackforla/incubator) IS UP AND RUNNING AND THE [V1 ATD PROJECT](https://github.com/hackforla/access-the-data/wiki/ACCESS-THE-DATA-V1:-DATA-CATALOG) HAS BEEN APPROVED.**
+
+Future openings:
 - [Product Manager](https://github.com/hackforla/access-the-data/wiki/Open-Roles#product-manager)
 - [Project Manager](https://github.com/hackforla/access-the-data/wiki/Open-Roles#project-manager)
 
