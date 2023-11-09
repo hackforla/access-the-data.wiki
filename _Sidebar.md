@@ -10,7 +10,7 @@
 
 ### Projects
 - [MVP](https://github.com/hackforla/access-the-data/wiki/ACCESS-THE-DATA-MVP-PROJECT) - Execution
-- [V1: Data Catalog](https://github.com/hackforla/access-the-data/wiki/ACCESS-THE-DATA-V1:-DATA-CATALOG) - Initiation
+- [V1: Data Catalog](https://github.com/hackforla/access-the-data/wiki/ACCESS-THE-DATA-V1:-DATA-CATALOG) - ON HOLD
 
 ### Team Resources
 - [Domain Knowledge](https://github.com/hackforla/access-the-data/wiki/DOMAIN-KNOWLEDGE)
