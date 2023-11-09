@@ -1,5 +1,5 @@
 # ACCESS THE DATA V1: DATA CATALOG
-Status: **INITIATION** <br>
+Status: **ON HOLD** <br>
 _Phases: Initiation > Planning > Execution > Close_
 
 ### Contents:
