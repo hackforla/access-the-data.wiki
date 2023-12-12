@@ -8,4 +8,5 @@ _Phases: Initiation > Planning > Execution > Close_
 [Project Artifacts](https://github.com/hackforla/access-the-data/wiki/ACCESS-THE-DATA-V1:-DATA-CATALOG#project-artifacts) 
 
 ## Project Artifacts
+[Project Proposal](https://docs.google.com/document/d/1MhAK5klI2j4dPIOK2kRSB9ac92pAJ3K5iyoLI3JEJ0M/edit?usp=sharing)
 [V1 Kanban](https://github.com/hackforla/access-the-data/projects/8)
