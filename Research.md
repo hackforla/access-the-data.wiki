@@ -48,6 +48,5 @@ That being said, here's what is in this research wiki:
 ***
 
 ## Next Steps
-- Work with Data Science Community of Practice to test the MVP and other product features with the member of the community. 
-- [Initial outreach/introduction conducted](https://github.com/hackforla/access-the-data/issues/292)
+- Work with Data Science Community of Practice to test the MVP and other product features with the member of the community.[Initial outreach/introduction conducted with the Data Science CoP](https://github.com/hackforla/access-the-data/issues/292)
 
