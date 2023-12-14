@@ -5,7 +5,9 @@ Below is a preview of the AtD site.
 * [Homepage](https://github.com/hackforla/access-the-data/wiki/_new#homepage)
    * [About](https://github.com/hackforla/access-the-data/wiki/_new#about)
    * [Data Catalog](https://github.com/hackforla/access-the-data/wiki/_new#data-catalog)
-   * Volunteer - **not yet implemented**
+   * [Volunteer](https://github.com/hackforla/access-the-data/wiki/AtD-Preview/_edit#volunteer) - **not yet implemented - screenshot from Figma**
+   * Login
+   * Register
 
 ### Homepage
 ![Homepage](https://github.com/hackforla/access-the-data/assets/98370780/e045bf57-e075-4464-8957-3de0676a73fc)
@@ -23,4 +25,6 @@ Below is a preview of the AtD site.
 ![DatasetsWithData](https://github.com/hackforla/access-the-data/assets/98370780/72c1d3a5-2105-468d-9e43-187812fe6194)
 
 
-### 
+### Volunteer
+![Screenshot 2023-12-14 at 12 23 41](https://github.com/hackforla/access-the-data/assets/98370780/6291f8ec-8fe7-411c-8e9e-289884c62117)
+
