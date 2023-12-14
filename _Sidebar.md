@@ -17,6 +17,6 @@
 - [Research](https://github.com/hackforla/access-the-data/wiki/Research)
 - [UX Writing Guide](https://github.com/hackforla/access-the-data/wiki/UX-Writing-Guide)
 - [Site Design](https://github.com/hackforla/access-the-data/wiki/Design-Guides)
-- [Software Development](https://github.com/hackforla/accessthedata-ckan/wiki/)
-- [Operations Engineering](https://github.com/hackforla/accessthedata-ckan/wiki/Operations)
+- [Software Development](https://github.com/hackforla/accessthedata-ckan/wiki/) (redirects to CKAN repo)
+- [Operations Engineering](https://github.com/hackforla/accessthedata-ckan/wiki/Operations) (redirects to CKAN repo)
 - [[PM Guide |PM Guide]]
