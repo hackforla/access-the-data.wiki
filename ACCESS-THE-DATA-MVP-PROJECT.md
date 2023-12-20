@@ -3,11 +3,11 @@ Status: **EXECUTION** <br>
 _Phases: Initiation > Planning > Execution > Close_
 
 ### Contents:
-[Project Summary](https://github.com/hackforla/access-the-data/wiki/AtD-Project:-MVP#project-summary)<br>
-[Methodology](https://github.com/hackforla/access-the-data/wiki/AtD-Project%3A-MVP#methodology)<br>
-[Results](https://github.com/hackforla/access-the-data/wiki/AtD-Project%3A-MVP#results)<br>
-[Lessons Learned](https://github.com/hackforla/access-the-data/wiki/AtD-Project%3A-MVP#lessons-learned)<br>
-[Next Steps](https://github.com/hackforla/access-the-data/wiki/AtD-Project%3A-MVP#next-steps)<br>
+[Project Summary](https://github.com/hackforla/access-the-data/wiki/ACCESS-THE-DATA-MVP-PROJECT#project-summary)<br>
+[Methodology](https://github.com/hackforla/access-the-data/wiki/ACCESS-THE-DATA-MVP-PROJECT#methodology)<br>
+[Results](https://github.com/hackforla/access-the-data/wiki/ACCESS-THE-DATA-MVP-PROJECT#results)<br>
+[Lessons Learned](https://github.com/hackforla/access-the-data/wiki/ACCESS-THE-DATA-MVP-PROJECT#lessons-learned)<br>
+[Next Steps](https://github.com/hackforla/access-the-data/wiki/ACCESS-THE-DATA-MVP-PROJECT#next-steps)<br>
 [Project Artifacts](https://github.com/hackforla/access-the-data/wiki/ACCESS-THE-DATA-MVP-PROJECT#project-artifacts)<br>
 
 ## Project Summary
