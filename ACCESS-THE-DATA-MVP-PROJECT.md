@@ -9,6 +9,7 @@ _Phases: Initiation > Planning > Execution > Close_
 [Lessons Learned](https://github.com/hackforla/access-the-data/wiki/ACCESS-THE-DATA-MVP-PROJECT#lessons-learned)<br>
 [Next Steps](https://github.com/hackforla/access-the-data/wiki/ACCESS-THE-DATA-MVP-PROJECT#next-steps)<br>
 [Project Artifacts](https://github.com/hackforla/access-the-data/wiki/ACCESS-THE-DATA-MVP-PROJECT#project-artifacts)<br>
+[DEMO](https://github.com/hackforla/access-the-data/wiki/ACCESS-THE-DATA-MVP-PROJECT#demo)
 
 ## Project Summary
 It was decided that if we want to improve the LA community's understanding of open data, that the first step is to build a data catalog the community can use and contribute to.  We built the MVP so that we would have a working prototype that stakeholders can interact with to get some idea of what it is we are building so they can give us input on what would best help them going forward.
@@ -71,3 +72,8 @@ _Most of these links will redirect you to the AtD Google Drive or Figma, which i
   - [2022 Semester 2](https://drive.google.com/file/d/1uWSqc5jU6feY3XSi9g178qnoOkan6enH/view?usp=drive_link)
 - [Team Retrospectives](https://drive.google.com/drive/u/0/folders/1SEMKPwAqQY4r727eAmKWMKKlnV4OAPFE)
 - [MPV Preview](https://github.com/hackforla/access-the-data/wiki/AtD-Preview)
+
+
+## DEMO
+
+A demo of the MVP can be found [here](https://youtu.be/3jTJgG3t8mE?si=m29XQliV8_qd5HlY).
