@@ -1,5 +1,5 @@
 # ACCESS THE DATA MVP PROJECT
-Status: **EXECUTION** <br>
+Status: **CLOSED** <br>
 _Phases: Initiation > Planning > Execution > Close_
 
 ### Contents:
