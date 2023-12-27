@@ -9,7 +9,7 @@
    - [Policies](https://github.com/hackforla/access-the-data/wiki/Policies)
 
 ### Projects
-- [MVP](https://github.com/hackforla/access-the-data/wiki/ACCESS-THE-DATA-MVP-PROJECT) - Execution
+- [MVP](https://github.com/hackforla/access-the-data/wiki/ACCESS-THE-DATA-MVP-PROJECT) - Closed
 - [V1: Data Catalog](https://github.com/hackforla/access-the-data/wiki/ACCESS-THE-DATA-V1:-DATA-CATALOG) - ON HOLD
 
 ### Team Resources
