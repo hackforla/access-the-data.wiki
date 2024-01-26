@@ -23,6 +23,8 @@ We used an hybrid approach, giving the team enough structure to know "what's nex
    - Planned:
       - Launch test site by June 2023
    - Actual:
+      - Launch to be rescheduled for when the Incubator project is complete
+      - Demo up by December 2023
    - Notes:
       - In our effort to deploy the site, we found that the HfLA deployment process needed to be updated before we were able to launch the test site which pushed our due date another semester.
 
