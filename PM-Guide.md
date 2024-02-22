@@ -498,7 +498,7 @@ Design:
 * [PM Community of Practice](https://github.com/hackforla/product-management)
 * [Guides Tracker](https://github.com/hackforla/product-management/issues/128)
 * [Onesheet Tracker](https://github.com/hackforla/product-management/issues/3)
-* [Glossary](https://docs.google.com/document/d/1wYw4B7-RaY5wkGCJr9HijUP1b6pEUZO2_qbXF8Bj6DE/edit)
+* [Glossary](https://docs.google.com/document/d/1wYw4B7-RaY5wkGCJr9HijUP1b6pEUZO2_qbXF8Bj6DE/edit?usp=sharing)
 * [GitHub Flavored Markdown](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax)
 * [How to update Issue templates](https://docs.github.com/en/communities/using-templates-to-encourage-useful-issues-and-pull-requests/configuring-issue-templates-for-your-repository)
 * EXAMPLE TEMPLATE: [Research Roadmap](https://docs.google.com/document/d/1ywAYj0NMXQy53kVuEOmtVUdvGy51HqT67xak0EJrFXE)
