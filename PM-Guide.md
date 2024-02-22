@@ -2,7 +2,7 @@
 
 Hey, thanks for volunteering to be a PM on Access the Data.  We really believe in the power of data and its ability to assist communities working towards equity.  Huzzah for activism! 
 
-This document has been written to help serve as a resource for PMs specifically working on Access the Data.  It is important to note that no two projects are alike, and you will not manage two projects exactly the same.  If you are new to project/product management know that the way we are managing this volunteer project will be different from how you manage other kinds of projects.  
+This document has been written to help serve as a resource for PMs specifically working on Access the Data.  It is important to note that no two projects are alike, and you will not manage two projects exactly the same.
 
 That being said, welcome!  And here’s what you need to know.
 
