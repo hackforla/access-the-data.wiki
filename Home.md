@@ -3,9 +3,9 @@
 <p>
 
 ### Welcome to our Wiki!
-Welcome to the access-the-data wiki, your one stop shop to everything about this project. 
+Welcome to the Access the Data (AtD) wiki, your one stop shop to everything about this project. 
 
-Access the Data (AtD) is a data catalog being built by volunteers at Hack for LA.  It can be difficult to track down all of the data you need to advocate for your community, but with Access the Data, any municipality can set up their own data catalog where their communities can curate their own collection of local, open-government data.  With this resource it will be easier for communities to understand how government decisions and policies are made on a local level and have the tools they need to participate in that process.
+Access the Data is a data catalog being built by volunteers at Hack for LA.  It can be difficult to track down all of the data you need to advocate for your community, but with Access the Data, any municipality can set up their own data catalog where their communities can curate their own collection of local, open-government data.  With this resource it will be easier for communities to understand how government decisions and policies are made on a local level and have the tools they need to participate in that process.
 
 _Find out how to contribute [here](https://github.com/hackforla/access-the-data/wiki/How-to-contribute)!_
 
