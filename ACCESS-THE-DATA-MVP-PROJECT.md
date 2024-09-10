@@ -67,7 +67,7 @@ _Reference the product roadmap [here](https://github.com/hackforla/access-the-da
 ## Project Artifacts
 _Most of these links will redirect you to the AtD Google Drive or Figma, which is only accessible by team members._
 - [MVP Project Charter](https://docs.google.com/document/d/1hAxvBz3edPBLRFM23r7GSfX8GR11V6yJqyp7kieFczY/edit?usp=sharing&resourcekey=0-MYHK7mTS8WoWNJJCfDcwQw)
-- [MVP Kanban](https://github.com/hackforla/access-the-data/projects/6)
+- [MVP Kanban](https://github.com/orgs/hackforla/projects/124/views/5)
 - Roadmaps:
   - [2023 Semester 2](https://drive.google.com/file/d/1TaAzhq6AeSacbjfIE5yUE-k6E1mFYOQj/view?usp=drive_link)
   - [2023 Semester 1](https://drive.google.com/file/d/1uWSqc5jU6feY3XSi9g178qnoOkan6enH/view?usp=drive_link)
