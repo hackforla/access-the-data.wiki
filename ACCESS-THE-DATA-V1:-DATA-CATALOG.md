@@ -9,4 +9,4 @@ _Phases: Initiation > Planning > Execution > Close_
 
 ## Project Artifacts
 [V1 Project Proposal](https://docs.google.com/document/d/1MhAK5klI2j4dPIOK2kRSB9ac92pAJ3K5iyoLI3JEJ0M/edit?usp=sharing)<br>
-[V1 Kanban](https://github.com/hackforla/access-the-data/projects/8)
+[V1 Kanban](https://github.com/orgs/hackforla/projects/124/views/4)
