@@ -278,7 +278,6 @@ One sheets (every six months)
 
 <a id="meeting-times">Meeting times</a> whenever there are changes to recurring meetings
 * In the calendar (duh)
-* [Website Kanban](https://github.com/hackforla/access-the-data/projects/6#card-87924415)
 * [AtD project page](https://www.hackforla.org/projects/access-the-data)
    * Log onto https://www.vrms.io/
    * Click “Projects” at the top (it looks like a heading, not a button, I don’t know why)
