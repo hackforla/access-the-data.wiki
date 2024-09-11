@@ -69,8 +69,7 @@ You will notice there are boxes inside of those columns with work that needs to 
 
 What the Kanban board looks like will be different on any project you work on.  For Access the Data, we have [one board with multiple views](https://github.com/orgs/hackforla/projects/124/views/1). Each view has different issues, filtered based on one or more criterion.
 
-<img width="1326" alt="Screen Shot 2023-04-19 at 16 11 05" src="https://user-images.githubusercontent.com/98370780/233218844-8a642739-833d-4a59-bc61-91d9a
-92aadf6.png">
+<img width="1326" alt="Screen Shot 2023-04-19 at 16 11 05" src="https://github.com/user-attachments/assets/9e6c7634-18c5-4a6f-9e46-6f31e6ed669d">
 
 For the [Website Kanban](https://github.com/orgs/hackforla/projects/124/views/5) we have seven columns:
 * Documents
