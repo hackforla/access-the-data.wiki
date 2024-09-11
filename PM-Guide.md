@@ -71,9 +71,10 @@ What the Kanban board looks like will be different on any project you work on.  
 
 <img width="1326" alt="Screen Shot 2023-04-19 at 16 11 05" src="https://user-images.githubusercontent.com/98370780/233218844-8a642739-833d-4a59-bc61-91d9a92aadf6.png">
 
-For the [Website Kanban](https://github.com/orgs/hackforla/projects/124/views/3) we have six columns:
+For the [Website Kanban](https://github.com/orgs/hackforla/projects/124/views/5) we have seven columns:
 * Documents
 * New Issue Approval
+* New User Story Approval
 * Prioritized Backlog
 * In Progress
 * Done
@@ -82,6 +83,8 @@ For the [Website Kanban](https://github.com/orgs/hackforla/projects/124/views/3)
 The _Documents_ column is where we put project oriented documents and information so they are easily accessed for the team.  This includes our semester goals, resource links, and our current team.
 
 The _New Issue Approval_ column is where new issues automatically go after being created.  We’ll talk about how to create issues in a bit.  Issues in this column need to be reviewed by a PM to see if the task is well defined enough to be worked on.  If it is, the PM needs to move the issue either to the Prioritized Backlog or the Ice Box.
+
+The _New User Story Approval_ column is where new issues for user stories go after being created.  We’ll talk about how to create issues in a bit.  Issues in this column need to be reviewed by a PM to see if the task is well defined enough to be worked on.  If it is, the PM needs to move the issue either to the Prioritized Backlog or the Ice Box.
 
 The _Prioritized Backlog_ is where all tasks ready to be assigned live.
 
