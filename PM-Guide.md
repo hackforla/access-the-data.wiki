@@ -67,9 +67,10 @@ Developers are not the only people who can use GitHub, though.  GitHub also offe
 
 You will notice there are boxes inside of those columns with work that needs to get done.  In GitHub, these tasks are called **Issues**.  Outside of GitHub you may hear people use the term _ticket_ or even _user story_.  All of these things basically mean the same thing, it is a description of some work that needs to get done.
 
-What the Kanban board looks like will be different on any project you work on.  For Access the Data, we have [two active kanbans](https://github.com/hackforla/access-the-data/projects?query=is%3Aopen+sort%3Aupdated-desc&type=classic), one for the Website we are building, and one for managing the project.
+What the Kanban board looks like will be different on any project you work on.  For Access the Data, we have [one board with multiple views](https://github.com/orgs/hackforla/projects/124/views/1). Each view has different issues, filtered based on one or more criterion.
 
-<img width="1326" alt="Screen Shot 2023-04-19 at 16 11 05" src="https://user-images.githubusercontent.com/98370780/233218844-8a642739-833d-4a59-bc61-91d9a92aadf6.png">
+<img width="1326" alt="Screen Shot 2023-04-19 at 16 11 05" src="https://user-images.githubusercontent.com/98370780/233218844-8a642739-833d-4a59-bc61-91d9a
+92aadf6.png">
 
 For the [Website Kanban](https://github.com/orgs/hackforla/projects/124/views/5) we have seven columns:
 * Documents
