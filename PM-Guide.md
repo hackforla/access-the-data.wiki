@@ -408,14 +408,14 @@ To create a posting in the AtD Open Roles wiki, navigate to the [wiki](https://g
 </p>
 
 Next you will want to post on Open Role card on the Community of Practice board.  The project volunteers come from the various Hack for LA Communities of Practice.  Find to the appropriate Community of Practice GitHub repo, navigate to their project boards, and go into their Open Roles board.  Here is a shortcut to all of the open roles boards:<br><br>
-_[UX/UI Design](https://github.com/hackforla/UI-UX/projects/3)_ <br>
-_[UX/UI Research](https://github.com/hackforla/UI-UX/projects/2)_ <br>
-_[UX/UI Writing](https://github.com/hackforla/UI-UX/projects/7)_ <br>
-_[Product Management](https://github.com/hackforla/product-management/projects/8)_ <br>
-_[Ops](https://github.com/hackforla/ops/projects/1)_ <br>
-_[Marketing](https://github.com/hackforla/marketing/projects/4)_ <br>
-_[Data Science](https://github.com/hackforla/data-science/projects/2)_ <br>
-_[Engineering](https://github.com/hackforla/engineering/projects/2)_ <br>
+_[UX/UI Design](https://github.com/orgs/hackforla/projects/67/views/4)_ <br>
+_[UX/UI Research](https://github.com/orgs/hackforla/projects/67/views/8)_ <br>
+_[UX/UI Writing](https://github.com/orgs/hackforla/projects/67/views/9)_ <br>
+_[Product Management](https://github.com/orgs/hackforla/projects/67/views/5)_ <br>
+_[Ops](https://github.com/orgs/hackforla/projects/67/views/7)_ <br>
+_[Marketing](https://github.com/orgs/hackforla/projects/67/views/10)_ <br>
+_[Data Science](https://github.com/orgs/hackforla/projects/67/views/6)_ <br>
+_[Engineering](https://github.com/orgs/hackforla/projects/67/views/3)_ <br>
 
 You will notice that in each project board, there is a column made out for specific roles with a description of that role.  As a shortcut to making a new position, you can navigate to the "Filled" column and look for a previous Access the Data posting, such as [this one](https://github.com/hackforla/product-management/projects/8#card-76483249).  But to create a brand new position:
 
