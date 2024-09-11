@@ -11,7 +11,6 @@ Operations Engineer<br>
 ## Product Manager
 ```
 ### Product Manager
-_Posted on PM Open Roles board [here](https://github.com/hackforla/product-management/projects/8#card-89116200)._
 
 Access the Data (AtD) is building a data catalog for the Los Angeles community.  We need a Product Manager who can take over the product roadmap and continue working with the community to make sure AtD continues on a path towards helping connect people to policy through open data.  The product manager will need to familiarize themself with the domain of open data and data sharing.  The Product Manager will also need to onboard and work with a project manager to create a project plan and build a team of developers, designers, and researchers to bring AtD to versions 1 and 2.
 
@@ -44,7 +43,6 @@ Please reach out to [aj price](https://hackforla.slack.com/team/U02UZ5BK8UB) on 
 ## Project Manager
 ```
 ### Project Manager
-_Posted on PM Open Roles board [here](https://github.com/hackforla/product-management/projects/8#card-89116200)._
 
 Access the Data is building a test website for its data catalog.  We need a Project Manager who can help keep us and our Product Manager keep this project on track while we cross the finish line.  Our goal is to launch this test site by the end of the semester.  After that, there will be a brief break and planning will need to begin on the next project.
 
