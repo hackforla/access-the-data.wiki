@@ -71,7 +71,7 @@ What the Kanban board looks like will be different on any project you work on.  
 
 <img width="1326" alt="Screen Shot 2023-04-19 at 16 11 05" src="https://user-images.githubusercontent.com/98370780/233218844-8a642739-833d-4a59-bc61-91d9a92aadf6.png">
 
-For the [Website Kanban](https://github.com/hackforla/access-the-data/projects/6) we have six columns:
+For the [Website Kanban](https://github.com/orgs/hackforla/projects/124/views/3) we have six columns:
 * Documents
 * New Issue Approval
 * Prioritized Backlog
