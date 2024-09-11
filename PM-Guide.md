@@ -399,18 +399,17 @@ To help move this process along more swiftly here are some issue templates for o
 
 <br><br>
 #### 1.4.2 Posting open roles
-_A issue template for posting open roles can be found [HERE](https://github.com/hackforla/access-the-data/issues/new?assignees=&labels=feature%3A+administrative%2C+role%3A+project+management%2C+size%3A+1+pt&template=recruit---post-for-new-volunteer.md&title=Recruit+new+%5BROLE%5D)._<br>
 
 There are two places we post open roles for Access the Data:
 1. The [Open Roles wiki](https://github.com/hackforla/access-the-data/wiki/Open-Roles)
-1. The Community of Practice open roles boards 
+1. The [HfLA: Open Roles](https://github.com/orgs/hackforla/projects/67) board 
 
 To create a posting in the AtD Open Roles wiki, navigate to the [wiki](https://github.com/hackforla/access-the-data/wiki/Open-Roles) and click the `edit` button.  Use this example for what needs to be in there:<br>
 <p align="center">
 <img width="732" alt="Screen Shot 2023-05-08 at 14 53 43" src="https://user-images.githubusercontent.com/98370780/236945867-acd401ad-42e8-4b80-97cf-d1a44db9a542.png">
 </p>
 
-Next you will want to post on Open Role card on the Community of Practice board.  The project volunteers come from the various Hack for LA Communities of Practice.  Find to the appropriate Community of Practice GitHub repo, navigate to their project boards, and go into their Open Roles board.  Here is a shortcut to all of the open roles boards:<br><br>
+Next you will want to post on Open Role card on the HfLA: Open Roles board.  The project volunteers come from the various Hack for LA Communities of Practice. Here are shortcuts to all of the open roles, filtered by the community of practice:<br><br>
 _[UX/UI Design](https://github.com/orgs/hackforla/projects/67/views/4)_ <br>
 _[UX/UI Research](https://github.com/orgs/hackforla/projects/67/views/8)_ <br>
 _[UX/UI Writing](https://github.com/orgs/hackforla/projects/67/views/9)_ <br>
@@ -420,33 +419,9 @@ _[Marketing](https://github.com/orgs/hackforla/projects/67/views/10)_ <br>
 _[Data Science](https://github.com/orgs/hackforla/projects/67/views/6)_ <br>
 _[Engineering](https://github.com/orgs/hackforla/projects/67/views/3)_ <br>
 
-You will notice that in each project board, there is a column made out for specific roles with a description of that role.  As a shortcut to making a new position, you can navigate to the "Filled" column and look for a previous Access the Data posting, such as [this one](https://github.com/hackforla/product-management/projects/8#card-76483249).  But to create a brand new position:
+This is a two part process. First, you will use [this template to create a primary issue](https://github.com/hackforla/communities-of-practice/wiki/Open-Roles-Templates#primary-issue) in this repo, only once.
 
-1. Navigate to the appropriate open roles board and column
-2. Click the + sign to create a new card
-3. Add this line to include our logo: ``<img src="https://user-images.githubusercontent.com/10827101/169327862-09c89c93-c002-4436-a6f6-9ded150c3393.jpg" />``
-4. Then fill in this information:
-
-
-```
-**Project Name:** Access the Data
-
-**About the Project**: Access the Data is on an exploratory mission to build a platform for municipalities to make open government data accessible. 
-
-**Volunteer Opportunity:** We are looking for a [ROLE NEEDED] to join Access the Data to help [DESCRIPTION OF WORK NEEDED].
-
-**Duration:** [EITHER SAY 'Open ended' OR WHAT YOU EXPECT THE DURATION NEEDED FOR THE WORK0.
-
-**Who to communicate your interest to:**
-- Slack channel link: [#access-the-data](https://hackforla.slack.com/archives/C01L2ANCG6M)
-- Slack name of person to contact in the channel: [THE CURRENT PROJECT/PRODUCT MANAGER]
-
-**When we meet:**
-Team Meeting: Wednesdays 5-6PM PST
-[IF THERE IS A SUB-TEAM FOR THIS ROLE, PUT THAT MEETING INFO HERE]
-
-[Read more about the project](https://www.hackforla.org/projects/access-the-data)
-```
+Once, the primary issue is in place, use the [secondary issue template](https://github.com/hackforla/communities-of-practice/wiki/Open-Roles-Templates#secondary-issue-draft) to create an issue for any current open role. Once final, add it to the HfLA: Open Roles board, with the `Currently Recruiting` status
 
 A further step you can take is to go onto Community of Practice (CoP) channels for whichever role you need and ask if anyone there is looking for a volunteer opportunity.  The community leads may even be able to direct you to someone they know is not working on a project.
 
