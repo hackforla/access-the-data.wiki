@@ -419,9 +419,7 @@ _[Marketing](https://github.com/orgs/hackforla/projects/67/views/10)_ <br>
 _[Data Science](https://github.com/orgs/hackforla/projects/67/views/6)_ <br>
 _[Engineering](https://github.com/orgs/hackforla/projects/67/views/3)_ <br>
 
-This is a two part process. First, you will use [this template to create a primary issue](https://github.com/hackforla/communities-of-practice/wiki/Open-Roles-Templates#primary-issue) in this repo, only once.
-
-Once, the primary issue is in place, use the [secondary issue template](https://github.com/hackforla/communities-of-practice/wiki/Open-Roles-Templates#secondary-issue-draft) to create an issue for any current open role. Once final, add it to the HfLA: Open Roles board, with the `Currently Recruiting` status
+Go to the [Recruit volunteers for team open roles](https://github.com/hackforla/access-the-data/issues/304) issue and follow the instructions.
 
 A further step you can take is to go onto Community of Practice (CoP) channels for whichever role you need and ask if anyone there is looking for a volunteer opportunity.  The community leads may even be able to direct you to someone they know is not working on a project.
 
