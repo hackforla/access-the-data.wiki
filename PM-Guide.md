@@ -84,7 +84,7 @@ The _Documents_ column is where we put project oriented documents and informatio
 
 The _New Issue Approval_ column is where new issues automatically go after being created.  We’ll talk about how to create issues in a bit.  Issues in this column need to be reviewed by a PM to see if the task is well defined enough to be worked on.  If it is, the PM needs to move the issue either to the Prioritized Backlog or the Ice Box.
 
-The _New User Story Approval_ column is where new issues for user stories go after being created.  We’ll talk about how to create issues in a bit.  Issues in this column need to be reviewed by a PM to see if the task is well defined enough to be worked on.  If it is, the PM needs to move the issue either to the Prioritized Backlog or the Ice Box.
+The _New User Story Approval_ column is where new user stories go after being created.
 
 The _Prioritized Backlog_ is where all tasks ready to be assigned live.
 
